@@ -1,0 +1,17 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const nodes=new Map();
+const node=s=>{if(!nodes.has(s))nodes.set(s,{innerHTML:'',textContent:'',hidden:false,value:'',setAttribute(){},addEventListener(){},classList:{add(){},remove(){}},showModal(){},close(){}});return nodes.get(s)};
+const initial={'0':2,'1':-4,'2':2.5,'3':100,'4':'3','5':3,'999':5};
+const ctx=vm.createContext({document:{body:{dataset:{page:'catalog'}},querySelector:node,addEventListener(){}},window:{addEventListener(){}},location:{search:'',href:''},history:{replaceState(){}},URLSearchParams,localStorage:{getItem:()=>JSON.stringify(initial),setItem(){}},Intl,FormData,setTimeout:()=>0,clearTimeout(){}});
+vm.runInContext(fs.readFileSync(__dirname+'/app.js','utf8'),ctx);
+const run=s=>vm.runInContext(s,ctx);
+assert.equal(run('cartQuantity()'),5);assert.equal(run('cartTotal()'),2*8990+3*5290);
+run('cart={};add(0);add(0);add(1)');assert.equal(run('cartQuantity()'),3);assert.equal(run('cartTotal()'),36970);
+run('cart[0]=99;add(0);add(999)');assert.equal(run('cart[0]'),99);assert.equal(run('cart[999]'),undefined);
+run("query='ресанта';renderProducts()");assert.match(node('#product-grid').innerHTML,/Перфоратор Ресанта/);assert.doesNotMatch(node('#product-grid').innerHTML,/Шуруповёрт WORTEX/);
+run("query='нет такого товара';renderProducts()");assert.equal(node('#empty').hidden,false);
+run("query='';active='Все';sort='asc';renderProducts()");assert.ok(node('#product-grid').innerHTML.indexOf('Строительный фен')<node('#product-grid').innerHTML.indexOf('Торцовочная пила'));
+run('minPrice=5000;maxPrice=10000');assert.equal(run('filteredProducts().length'),3);
+assert.equal(run("positive('-5')"),null);assert.equal(run("positive('oops')"),null);
+assert.equal(run("catalogUrl('Пилы')"),'catalog.html?category='+encodeURIComponent('Пилы'));
+console.log('OK: storage validation, quantities, totals, caps, search, sorting, price filtering, category links');
