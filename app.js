@@ -7,10 +7,50 @@ const page=document.body.dataset.page;
 const params=new URLSearchParams(location.search);
 const pageSize=24;
 let currentPage=Math.max(1,parseInt(params.get('page'),10)||1);
-const facets={pitch:'Шаг, дюймы',gauge:'Толщина звена, мм',links:'Количество звеньев'};
-const selected=Object.fromEntries(Object.keys(facets).map(key=>[key,params.get(key)||'']));
 const positive=v=>v!==null&&v!==''&&Number.isFinite(Number(v))&&Number(v)>=0?Number(v):null;
+const previousCategories={'Газонокосилки Бензиновые':['Газонокосилки','Бензиновая'],'Газонокосилки Электрические':['Газонокосилки','Сетевая'],'Роботы-Газонокосилки':['Газонокосилки','Робот-газонокосилка'],'Мойки':['Мойки высокого давления']};
+const redirectedCategory=Object.hasOwn(previousCategories,params.get('category'))?previousCategories[params.get('category')]:null;
+if(redirectedCategory){params.set('category',redirectedCategory[0]);if(redirectedCategory[1])params.set('powerType',redirectedCategory[1])}
 let active=categories.includes(params.get('category'))?params.get('category'):'Все',query=(params.get('q')||'').slice(0,200).trim().toLocaleLowerCase('ru'),sort=['asc','desc'].includes(params.get('sort'))?params.get('sort'):'popular',minPrice=positive(params.get('min')),maxPrice=positive(params.get('max')),toastTimer;
+const facetLabels={
+ "wheel": "Диаметр колёс, см", "flow": "Расход воды, л/ч", "variant": "Модель", "powerType": "Тип техники",
+ "width": "Ширина кошения, см",
+ "bag": "Травосборник, л",
+ "drive": "Привод",
+ "area": "Площадь кошения, м²",
+ "watts": "Мощность, Вт",
+ "engine": "Объём двигателя, см³",
+ "weight": "Вес, кг",
+ "pressure": "Максимальное давление, бар",
+ "volume": "Объём, л",
+ "mix": "Объём готового замеса, л",
+ "load": "Грузоподъёмность, кг",
+ "reach": "Ширина захвата, см",
+ "pitch": "Шаг, дюймы",
+ "gauge": "Толщина звена, мм",
+ "links": "Количество звеньев",
+ "diam": "Диаметр, мм",
+ "length": "Длина, м",
+ "shape": "Сечение",
+ "size": "Размер",
+ "tool": "Тип изделия",
+ "model": "Совместимая модель",
+ "voltage": "Напряжение серии, В",
+ "barLength": "Длина шины, см",
+ "motor": "Тип двигателя",
+ "thread": "Резьба",
+ "series": "Серия",
+ "material": "Материал венца",
+ "start": "Запуск",
+ "kit": "Комплектация"
+};
+const categoryItems=products.filter(p=>p.category===active);
+const facets=Object.fromEntries(Object.entries(facetLabels).filter(([key])=>
+ new Set(categoryItems.map(p=>p.attrs[key]).filter(Boolean)).size>1));
+const selected=Object.fromEntries(Object.keys(facets).map(key=>{
+ const value=params.get(key);
+ return [key,categoryItems.some(p=>value && p.attrs[key]===value)?value:''];
+}));
 const catalogUrl=c=>'catalog.html'+(c&&c!=='Все'?'?category='+encodeURIComponent(c):'');
 const basketIcon='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h2l2.5 12h11l3-9H6M9 20h.01M18 20h.01"/></svg>';
 let cart={};
@@ -21,8 +61,8 @@ const cartTotal=()=>products.reduce((sum,p)=>sum+p.price*(cart[p.id]||0),0);
 function toast(text){$('#toast').textContent=text;$('#toast').classList.add('visible');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').classList.remove('visible'),2400)}
 function persist(){try{localStorage.setItem('villartec-cart-v1',JSON.stringify(cart))}catch{}$('#cart-count').textContent=cartQuantity();if(page==='cart')renderCart();else renderProducts()}
 function cards(list){return list.map(p=>`<article class="product-card"><a class="product-image" href="product.html?id=${p.id}" aria-label="Подробнее о ${esc(p.name)}">${photo(p)}</a><a class="product-title" href="product.html?id=${p.id}">${esc(p.name)}<span>${esc(p.spec)}</span></a><span class="product-category">Код: <b>${esc(p.sku)}</b></span><div class="product-bottom"><span class="price">${money(p.price)}<small>/${esc(p.unit)}</small></span><button class="add ${cart[p.id]?'added':''}" data-add="${p.id}" aria-label="Добавить в корзину ${esc(p.name)}">${basketIcon}<span>${cart[p.id]?'В корзине: '+cart[p.id]:'В корзину'}</span></button></div><a class="product-foot" href="product.html?id=${p.id}">Характеристики и описание <span>→</span></a></article>`).join('')}
-function filteredProducts(){const list=products.filter(p=>(active==='Все'||p.category===active)&&`${esc(p.name)} ${esc(p.spec)} ${esc(p.category)} ${esc(p.sku)}`.toLocaleLowerCase('ru').includes(query)&&(minPrice===null||(p.price!=null && p.price>=minPrice))&&(maxPrice===null||(p.price!=null && p.price<=maxPrice)));if(active==='Цепи'){
- for(let i=list.length-1;i>=0;i--) if(Object.keys(facets).some(k=>selected[k] && selected[k]!==list[i][k]))list.splice(i,1);
+function filteredProducts(){const list=products.filter(p=>(active==='Все'||p.category===active)&&`${esc(p.name)} ${esc(p.spec)} ${esc(p.category)} ${esc(p.sku)}`.toLocaleLowerCase('ru').includes(query)&&(minPrice===null||(p.price!=null && p.price>=minPrice))&&(maxPrice===null||(p.price!=null && p.price<=maxPrice)));if(Object.keys(facets).length){
+ for(let i=list.length-1;i>=0;i--) if(Object.keys(facets).some(k=>selected[k] && selected[k]!==list[i].attrs[k]))list.splice(i,1);
 }
 if(sort==='popular')list.sort((a,b)=>Number(Boolean(b.image))-Number(Boolean(a.image)));
 else list.sort((a,b)=>sort==='asc'?(a.price??Infinity)-(b.price??Infinity):(b.price??-Infinity)-(a.price??-Infinity));return list}
@@ -55,21 +95,21 @@ function renderCatalogControls(pages){
    '<button type="button" data-page="'+n+'" aria-label="Страница '+n+'" '+(n===currentPage?'aria-current="page"':'')+'>'+n+'</button>').join('');
  }
  nav.onclick=e=>{const b=e.target.closest('[data-page]');if(b){currentPage=Number(b.dataset.page);renderProducts();updateUrl();$('#products').scrollIntoView({block:'start'})}};
- const panel=$('#chain-filters');
- panel.hidden=active!=='Цепи';
+ const panel=$('#category-filters');
+ panel.hidden=!Object.keys(facets).length;
  if(panel.hidden)return;
- const chains=products.filter(p=>p.category==='Цепи');
+ 
  panel.innerHTML=Object.entries(facets).map(([key,label])=>{
-  const others=chains.filter(p=>Object.keys(facets).every(k=>k===key || !selected[k] || selected[k]===p[k]));
-  const values=[...new Set(others.map(p=>p[key]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ru',{numeric:true}));
-  return '<label>'+label+'<select data-facet="'+key+'"><option value="">Все</option>'+values.map(v=>'<option '+(selected[key]===v?'selected ':'')+'value="'+v+'">'+v.replace('.',',')+'</option>').join('')+'</select></label>';
+  const others=categoryItems.filter(p=>Object.keys(facets).every(k=>k===key || !selected[k] || selected[k]===p.attrs[k]));
+  const values=[...new Set(others.map(p=>p.attrs[key]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ru',{numeric:true}));
+  return '<label>'+esc(label)+'<select data-facet="'+key+'"><option value="">Все</option>'+values.map(v=>'<option '+(selected[key]===v?'selected ':'')+'value="'+esc(v)+'">'+esc(v.replace('.',','))+'</option>').join('')+'</select></label>';
  }).join('');
  panel.onchange=e=>{selected[e.target.dataset.facet]=e.target.value;currentPage=1;renderProducts();updateUrl()};
 }
-function updateUrl(){const p=new URLSearchParams();if(active!=='Все')p.set('category',active);if(query)p.set('q',query);if(sort!=='popular')p.set('sort',sort);if(minPrice!==null)p.set('min',minPrice);if(maxPrice!==null)p.set('max',maxPrice);if(currentPage>1)p.set('page',currentPage);if(active==='Цепи')for(const k of Object.keys(facets))if(selected[k])p.set(k,selected[k]);history.replaceState(null,'','catalog.html'+(p.size?'?'+p:''))}
+function updateUrl(){const p=new URLSearchParams();if(active!=='Все')p.set('category',active);if(query)p.set('q',query);if(sort!=='popular')p.set('sort',sort);if(minPrice!==null)p.set('min',minPrice);if(maxPrice!==null)p.set('max',maxPrice);if(currentPage>1)p.set('page',currentPage);for(const k of Object.keys(facets))if(selected[k])p.set(k,selected[k]);history.replaceState(null,'','catalog.html'+(p.size?'?'+p:''))}
 function add(id){if(!products.some(p=>p.id===id))return;if((cart[id]||0)>=99){toast('В прототипе можно добавить до 99 единиц');return}cart[id]=(cart[id]||0)+1;persist();toast('Товар добавлен в корзину')}
 function renderCart(){$('#cart-body').innerHTML=cartQuantity()?'<div class="cart-table-head"><span>Товар</span><span>Количество и сумма</span></div>'+products.filter(p=>cart[p.id]).map(p=>`<article class="cart-item"><a href="product.html?id=${p.id}">${photo(p)}</a><div><a href="product.html?id=${p.id}"><h3>${esc(p.name)}</h3></a><p class="small">Код: ${esc(p.sku)} · ${money(p.price)} / шт.</p><div class="qty"><button data-qty="${p.id}" data-delta="-1" aria-label="Уменьшить количество ${esc(p.name)}">−</button><span>${cart[p.id]}</span><button data-qty="${p.id}" data-delta="1" aria-label="Увеличить количество ${esc(p.name)}">+</button><b>${money(p.price==null?null:p.price*cart[p.id])}</b></div></div><button class="remove" data-remove="${p.id}" aria-label="Удалить ${esc(p.name)}">×</button></article>`).join(''):'<div class="empty"><h2>В корзине пока пусто</h2><p>Откройте каталог и выберите товары.</p><a class="primary" href="catalog.html">Перейти в каталог</a></div>';$('#checkout-area').hidden=!cartQuantity();$('#cart-total').textContent=products.some(p=>cart[p.id]&&p.price==null)?'Уточняется':money(cartTotal())}
-function renderProduct(){const id=params.get('id'),p=id!==null&&/^\d+$/.test(id)?products.find(p=>p.id===Number(id)):null;if(!p){$('#product-page').innerHTML='<div class="empty"><h1>Товар не найден</h1><p>Проверьте ссылку или вернитесь к списку товаров.</p><a class="primary" href="catalog.html">Весь каталог</a></div>';return}document.title=p.name+' — Опора';$('#crumb-product').textContent=p.name;$('#product-page').innerHTML=`<h1 class="page-title">${esc(p.name)}</h1><div class="product-meta">Код товара: ${esc(p.sku)}</div><div class="product-page-grid"><div class="large-product-image">${photo(p)}</div><div class="product-buy"><div class="price">${money(p.price)}<small>/${esc(p.unit)}</small></div><p class="small">Розничный прайс от 01.11.2026</p><button class="primary" data-add="${p.id}">${basketIcon} В корзину</button><h3>Без онлайн оплаты</h3><p>Добавьте товар в корзину и оставьте заявку. Менеджер подтвердит наличие, цену и условия получения.</p><a href="cart.html">Перейти в корзину →</a></div></div><section class="specifications"><h2>Характеристики и комплектация</h2><dl><div><dt>Наименование</dt><dd>${esc(p.name)}</dd></div><div><dt>Категория</dt><dd><a href="${catalogUrl(p.category)}">${esc(p.category)}</a></dd></div><div><dt>Основные данные</dt><dd>${esc(p.spec)}</dd></div><div><dt>Код товара</dt><dd>${esc(p.sku)}</dd></div></dl><p class="small"></p></section>`}
+function renderProduct(){const id=params.get('id'),p=id!==null&&/^\d+$/.test(id)?products.find(p=>p.id===Number(id)):null;if(!p){$('#product-page').innerHTML='<div class="empty"><h1>Товар не найден</h1><p>Проверьте ссылку или вернитесь к списку товаров.</p><a class="primary" href="catalog.html">Весь каталог</a></div>';return}document.title=p.name+' — Опора';$('#crumb-product').textContent=p.name;$('#product-page').innerHTML=`<h1 class="page-title">${esc(p.name)}</h1><div class="product-meta">Код товара: ${esc(p.sku)}</div><div class="product-page-grid"><div class="large-product-image">${photo(p)}</div><div class="product-buy"><div class="price">${money(p.price)}<small>/${esc(p.unit)}</small></div><p class="small">Розничный прайс от 01.11.2026</p><button class="primary" data-add="${p.id}">${basketIcon} В корзину</button><h3>Без онлайн оплаты</h3><p>Добавьте товар в корзину и оставьте заявку. Менеджер подтвердит наличие, цену и условия получения.</p><a href="cart.html">Перейти в корзину →</a></div></div><section class="specifications"><h2>Характеристики и комплектация</h2><dl><div><dt>Наименование</dt><dd>${esc(p.name)}</dd></div><div><dt>Категория</dt><dd><a href="${catalogUrl(p.category)}">${esc(p.category)}</a></dd></div><div><dt>Основные данные</dt><dd>${esc(p.spec)}</dd></div><div><dt>Код товара</dt><dd>${esc(p.sku)}</dd></div>${Object.entries(p.attrs).map(([k,v])=>'<div><dt>'+esc(facetLabels[k])+'</dt><dd>'+esc(v)+'</dd></div>').join('')}</dl><p class="small"></p></section>`}
 const info={delivery:['Доставка и самовывоз','Способ получения, стоимость и сроки доставки уточняются при согласовании заказа. Адрес самовывоза добавим после получения данных магазина.'],business:['Для организаций','В комментарии к заявке можно указать компанию и требования к документам. Условия работы с юридическими лицами согласуем с магазином.'],contacts:['Контакты магазина','Название «Опора» рабочее. Телефон, адрес и реквизиты магазина добавим после согласования. Сейчас это локальный прототип.'],success:['Заявка проверена','Демонстрация завершена: данные никуда не отправлялись. После подключения заявка с составом корзины будет поступать менеджеру. Товары остались в корзине для дальнейшей проверки.']};
 function showInfo(key){const [title,text]=info[key];$('#info-content').innerHTML=`<h2>${title}</h2><p>${text}</p>`;$('#info-dialog').showModal()}
 $('#category-menu').innerHTML=categories.map(c=>`<a href="${catalogUrl(c)}">${c==='Все'?'Весь каталог':esc(c)}<span>→</span></a>`).join('');
