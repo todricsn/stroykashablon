@@ -38,12 +38,13 @@ const products = [
   "category": "Аккумуляторная техника 14V",
   "spec": "в коробке Пила 14,4В с шиной 4 дюйма, цепь 1/4Р, 28 зв.( без АКБ и ЗУ)",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/11.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "14",
    "tool": "Пила"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-14-volt/akkumulyatornye-pily-14v/motopila-akkumulyatornaya-villartec-sa1462-bez-akb-zu"
  },
  {
   "id": 12,
@@ -69,13 +70,14 @@ const products = [
   "category": "Аккумуляторная техника 14V",
   "spec": "14,4В, вес 1кг, прорезиненная рукоятка, торц.натяж.цепи, комплект: кейс +пила с МАСЛОБАКОМ с шиной 4 дюйма, цепь 1/4Р, 28 зв.+2 АКБ+ЗУ+масленка, защитный чехол для шины, отвертка.Сер. номер на упаковке! 60 резов ветки диаметром 40 мм",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/13.webp",
   "attrs": {
    "weight": "1",
    "powerType": "Аккумуляторный",
    "voltage": "14",
    "tool": "Пила"
-  }
+  },
+  "imageSource": "https://villar-shop.ru/product/pila-tsepnaya-akkumulyatornaya-villartec-sa1462c/"
  },
  {
   "id": 14,
@@ -161,13 +163,14 @@ const products = [
   "category": "Аккумуляторная техника 14V SET (наборы без кейсов)",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/20.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "14",
    "kit": "Комплект",
    "tool": "Пила"
-  }
+  },
+  "imageSource": "https://www.prokatis.ru/katalog/sadovaya_tekhnika/pila_tsepnaya_akkumulyatornaya_villartec_sa1462s_set_akb_ac1415_zu_am1415_bez_keysa_kobura/"
  },
  {
   "id": 21,
@@ -193,10 +196,11 @@ const products = [
   "category": "Расходник аккумуляторная техника 14V",
   "spec": "Аккумулятор 14,4 V 1.5 Ah",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/23.webp",
   "attrs": {
    "tool": "Аккумулятор"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-14-volt/akkumulyatory-i-zaryadnye-ustrojstva-14v/akkumulyator-villartec-14-4v-1-5-ach-li-ion-ac1415-ac1415"
  },
  {
   "id": 24,
@@ -206,10 +210,11 @@ const products = [
   "category": "Расходник аккумуляторная техника 14V",
   "spec": "Зарядное устройство 14,4 V 1.5 Ah",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/24.webp",
   "attrs": {
    "tool": "Зарядное"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-14-volt/akkumulyatory-i-zaryadnye-ustrojstva-14v/zaryadnoe-ustrojstvo-villartec-am1415"
  },
  {
   "id": 25,
@@ -219,11 +224,12 @@ const products = [
   "category": "Расходник аккумуляторная техника 14V",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/25.webp",
   "attrs": {
    "model": "PA1462",
    "tool": "Кожух"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/rashodniki-dlya-akkumulyatornoj-tehniki/rashodniki-dlya-akkumulyatornoj-tehniki-villartec/kozhuh-nozha-pa1462"
  },
  {
   "id": 26,
@@ -275,11 +281,12 @@ const products = [
   "category": "Расходник аккумуляторная техника 14V",
   "spec": "Комплект ножей в сборе на HA 1462 ( LJ020047 Нож для кустарника (нижний) HA1462 +LJ020046 Нож для кустарника (верхний) HA1462)",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/29.webp",
   "attrs": {
    "model": "HA1462",
    "tool": "Нож"
-  }
+  },
+  "imageSource": "https://villar-shop.ru/product/nozh-dlya-kustarnika-komplekt-villartec-ha1462/"
  },
  {
   "id": 30,
@@ -303,11 +310,12 @@ const products = [
   "category": "Расходник аккумуляторная техника 14V",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/31.webp",
   "attrs": {
    "model": "HA1462",
    "tool": "Нож"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/nozhi/nozh-dlya-travy-verhnij-ha1462"
  },
  {
   "id": 32,
@@ -331,11 +339,12 @@ const products = [
   "category": "Расходник аккумуляторная техника 14V",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/33.webp",
   "attrs": {
    "model": "HA1462",
    "tool": "Нож"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/nozhi/nozh-dlya-travy-nizhnij-ha1462"
  },
  {
   "id": 34,
@@ -345,10 +354,11 @@ const products = [
   "category": "Расходник аккумуляторная техника 14V",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/34.webp",
   "attrs": {
    "tool": "Основание"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/rashodniki-dlya-akkumulyatornoj-tehniki/rashodniki-dlya-akkumulyatornoj-tehniki-villartec/osnovanie-nozha-villartec-ss20"
  },
  {
   "id": 35,
@@ -358,10 +368,11 @@ const products = [
   "category": "Расходник аккумуляторная техника 14V",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/35.webp",
   "attrs": {
    "tool": "Режущий"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/rashodniki-dlya-akkumulyatornoj-tehniki/rashodniki-dlya-akkumulyatornoj-tehniki-villartec/rezhuschij-nozh-villartec-ss20"
  },
  {
   "id": 36,
@@ -371,11 +382,12 @@ const products = [
   "category": "Расходник аккумуляторная техника 14V",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/36.webp",
   "attrs": {
    "model": "SA1462",
    "tool": "Чехол"
-  }
+  },
+  "imageSource": "https://villartec.su/products/chekhol-dlya-shiny-sa1462"
  },
  {
   "id": 38,
@@ -415,12 +427,13 @@ const products = [
   "category": "Газонокосилки",
   "spec": "Комплект: Газонка +2АКБ 20В/4Ач и ЗУ, БЕСЩЕТОЧНЫЙ мотор, работает от 2АКБ х 20 В (40 В), Ширина кошения - 38 см.Травосборник - 40 л. Регулировка высоты скаш. -от 25 мм до 80 мм",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/40.webp",
   "attrs": {
    "powerType": "Аккумуляторная",
    "width": "38",
    "bag": "40"
-  }
+  },
+  "imageSource": "https://villar-shop.ru/product/akkumulyatornaya-gazonokosilka-villartec-ma2038-2-20v-40v-38sm-set-as204-ac202/"
  },
  {
   "id": 41,
@@ -430,12 +443,13 @@ const products = [
   "category": "Аккумуляторная техника 20V",
   "spec": "мини пила без АКб и ЗУ, Цепь 030\" 1.1 P 27 зв., Шина 12,5 см - Цепи собственного производства VILLARTEC. Удобная прорезиненная рукоятка, Время автономной работы – до 25 резов бруса 100х100 (2А/ч) и до 50 (4А/ч) , Отдельно можно приобрести телескопическую штангу., Подходит только для мини-пилы SA20M. Длина регулируется от 125 до 170 см.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/41.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "20",
    "tool": "Пила"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-20-volt/akkumulyatornye-pily-20v/mini-pila-suchkorez-akkumulyatornaya-villartec-sa-20m"
  },
  {
   "id": 42,
@@ -445,14 +459,15 @@ const products = [
   "category": "Аккумуляторная техника 20V",
   "spec": "Цепь 030\" 1.1 P 27 зв. \"Мощность\" -500 Вт Ёмксоть м/б -30 мл.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/42.webp",
   "attrs": {
    "watts": "500",
    "powerType": "Аккумуляторный",
    "voltage": "20",
    "kit": "Комплект",
    "tool": "Пила"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-20-volt/akkumulyatornye-pily-20v/mini-pila-suchkorez-akkumulyatornaya-villartec-sa-20m-set"
  },
  {
   "id": 43,
@@ -462,14 +477,15 @@ const products = [
   "category": "Аккумуляторная техника 20V",
   "spec": "Цепь 030\" 1.1 P 27 зв. \"Мощность\" -500 Вт Ёмксоть м/б -30 мл.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/43.webp",
   "attrs": {
    "watts": "500",
    "powerType": "Аккумуляторный",
    "voltage": "20",
    "kit": "Комплект",
    "tool": "Пила"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-20-volt/akkumulyatornye-pily-20v/mini-pila-suchkorez-akkumulyatornaya-villartec-sa-20m-set4"
  },
  {
   "id": 44,
@@ -479,13 +495,14 @@ const products = [
   "category": "Аккумуляторная техника 20V",
   "spec": "Пила без АКБ и ЗУ, Бесщеточный двиг., \"Мощность\" -700 Вт Ёмксоть м/б -120 мл., Шина 254 мм/10\" 3/8\" 1,1 40 зв. Плавный пуск и плата автоматической регулировки оборотов в зависимости от нагрузки, Время автономной работы – до 30 резов бруса 100х100 (2А/ч) и до 60 (4А/ч) Регулируемое боковое натяжение цепи, Масляный бак, Аварийный тормоз",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/44.webp",
   "attrs": {
    "watts": "700",
    "powerType": "Аккумуляторный",
    "voltage": "20",
    "tool": "Пила"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-20-volt/akkumulyatornye-pily-20v/pila-akkumulyatornaya-villartec-sa-20"
  },
  {
   "id": 45,
@@ -562,13 +579,14 @@ const products = [
   "category": "Аккумуляторная техника 20V",
   "spec": "Ножницы без АКБ и ЗУ, 20В, щеточный двигатель, вес 2.1 кг, длина режущего полотна 600 мм, толщина срезаемых веток 18 мм, прорезиненная рукоятка, Время автономной работы без нагрузки – до 40 мин (2А/ч) и до 80 мин (4А/ч)",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/49.webp",
   "attrs": {
    "weight": "2.1",
    "powerType": "Аккумуляторный",
    "voltage": "20",
    "tool": "Мотоножницы"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-20-volt/motonozhnicy-akkumulyatornye-20v/nozhnicy-akkumulyatornye-villartec-ha-20"
  },
  {
   "id": 50,
@@ -578,13 +596,14 @@ const products = [
   "category": "Аккумуляторная техника 20V",
   "spec": "Комплект:Ножницы+АКБ 2Ач+ЗУ, в коробках. Длина лезвий 510 мм Max D-ветки - 18 мм",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/50.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "20",
    "kit": "Комплект",
    "tool": "Мотоножницы"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-20-volt/motonozhnicy-akkumulyatornye-20v/nozhnicy-akkumulyatornye-villartec-ha-20-set"
  },
  {
   "id": 51,
@@ -627,12 +646,13 @@ const products = [
   "category": "Аккумуляторная техника 20V",
   "spec": "Комплект: Секатор+Дувка +1АКБ 2Ач+ЗУ",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/53.webp",
   "attrs": {
    "voltage": "20",
    "kit": "Комплект",
    "tool": "Воздуходувка"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-20-volt/sekatory-akkumulyatornye-20v/komplekt-sekator-akkumulyatornyj-villartec-ss-20-bez-akb-i-zu-plus-vozduhoduvka-akkumulyatornaya-ba-20-plus-akkumulyator-as-202-plus-zaryadnoe-ustrojstvo-ac-202"
  },
  {
   "id": 54,
@@ -642,12 +662,13 @@ const products = [
   "category": "Аккумуляторная техника 20V",
   "spec": "Комплект: Секатор+Ножницы+1АКБ 2Ач+ЗУ",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/54.webp",
   "attrs": {
    "voltage": "20",
    "kit": "Комплект",
    "tool": "Мотоножницы"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-20-volt/sekatory-akkumulyatornye-20v/komplekt-sekator-akkumulyatornyj-villartec-ss-20-bez-akb-i-zu-plus-nozhnicy-akkumulyatornye-ha-20-plus-akkumulyator-as-202-plus-zaryadnoe-ustrojstvo-ac-202"
  },
  {
   "id": 55,
@@ -672,13 +693,14 @@ const products = [
   "category": "Аккумуляторная техника 20V",
   "spec": "Комплект: Секатор+АКБ 2Ач+ЗУ, Режущие лезвия SK5 MAX D -резки 27 мм",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/56.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "20",
    "kit": "Комплект",
    "tool": "Секатор"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-20-volt/sekatory-akkumulyatornye-20v/sekator-akkumulyatornyj-villartec-ss-20-set"
  },
  {
   "id": 57,
@@ -688,13 +710,14 @@ const products = [
   "category": "Аккумуляторная техника 20V",
   "spec": "Комплект: Секатор+АКБ 4Ач+ЗУ, Режущие лезвия SK5 MAX D -резки 27 мм",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/57.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "20",
    "kit": "Комплект",
    "tool": "Секатор"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-20-volt/sekatory-akkumulyatornye-20v/sekator-akkumulyatornyj-villartec-ss-20-set4"
  },
  {
   "id": 58,
@@ -718,12 +741,13 @@ const products = [
   "category": "Аккумуляторная техника 20V",
   "spec": "Триммер без АКБ и ЗУ, D кошения 254 мм/10\" Леска 1,6 мм.Телескопич. штанга 35 см. Меняется шпулька. Регулируемый угол наклона рукоятки. Регулируемый угол наклона двигателя с косильной головкой и поворот вокруг оси позволяет использовать триммер для подрезки кромки газонов. Ограничительное колесо предохраняет предметы от повреждения леской и уменьшает расход лески при кошении вдоль заборов, фундаментов и т.д.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/59.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "20",
    "tool": "Триммер"
-  }
+  },
+  "imageSource": "https://villar-shop.ru/product/trimmer-akkumulyatornyy-villartec-ca-20-20-v/"
  },
  {
   "id": 60,
@@ -733,13 +757,14 @@ const products = [
   "category": "Аккумуляторная техника 20V",
   "spec": "Комплект: Триммер +АКБ 2Ач+ЗУ, D кошения 254 мм/10\" Леска 1,6 мм.Телескопич. штанга 35 см.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/60.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "20",
    "kit": "Комплект",
    "tool": "Триммер"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-20-volt/akkumulyatornye-motokosy-i-trimmery-20v/motokosa-akkumulyatornaya-villartec-ca-20-set"
  },
  {
   "id": 61,
@@ -749,13 +774,14 @@ const products = [
   "category": "Аккумуляторная техника 20V",
   "spec": "Комплект: Триммер +АКБ 4Ач+ЗУ, D кошения 254 мм/10\" Леска 1,6 мм.Телескопич. штанга 35 см.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/61.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "20",
    "kit": "Комплект",
    "tool": "Триммер"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-20-volt/akkumulyatornye-motokosy-i-trimmery-20v/motokosa-akkumulyatornaya-villartec-ca-20-set4"
  },
  {
   "id": 63,
@@ -765,10 +791,11 @@ const products = [
   "category": "Расходник аккумуляторная техника 20V",
   "spec": "Литий-ионный аккумулятор,Номинальная энергия 36,0 Втч, Время зарядки станд з.у. 60 мин.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/63.webp",
   "attrs": {
    "tool": "Аккумулятор"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-20-volt/akkumulyatory-i-zaryadnye-ustrojstva-20v/akkumulyator-villartec-as-202"
  },
  {
   "id": 64,
@@ -778,10 +805,11 @@ const products = [
   "category": "Расходник аккумуляторная техника 20V",
   "spec": "Литий-ионный аккумулятор,Номинальная энергия 72,0 Втч, Время зарядки на станд. з.у. 120 мин.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/64.webp",
   "attrs": {
    "tool": "Аккумулятор"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-20-volt/akkumulyatory-i-zaryadnye-ustrojstva-20v/akkumulyator-villartec-as-204"
  },
  {
   "id": 65,
@@ -804,12 +832,13 @@ const products = [
   "category": "Аккумуляторная техника 40V",
   "spec": "Max.сорость возд. -50 м/с Max. объём воздуха -14м3/мин. Бесщеточный двиг. Время автономной работы – до 15 мин (2А/ч) и до 10 мин (турборежим)",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/67.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "40",
    "tool": "Воздуходувка"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/vozduhoduvka-akkumulyatornaya-villartec-ba-40"
  },
  {
   "id": 68,
@@ -819,12 +848,13 @@ const products = [
   "category": "Газонокосилки",
   "spec": "Ширина кошения 43 см.Травосборник 50 л. Бесщеточный двиг. Регулировка высоты скаш. 25 мм - 80 мм Один слот для аккумулятора. Складная прорезиненная рукоятка регулируется по углу наклона. До 30 минут ( АМ 402, 2 А/ч)",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/68.webp",
   "attrs": {
    "powerType": "Аккумуляторная",
    "width": "43",
    "bag": "50"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/gazonokosilka-akkumulyatornaya-villartec-ma-4043"
  },
  {
   "id": 69,
@@ -834,12 +864,13 @@ const products = [
   "category": "Газонокосилки",
   "spec": "Ширина кошения 46 см. 2 порта для акку-работа от одного. Бесщеточный двиг. Травосборник 55 л. Регулировка высоты скаш. 25 мм - 75 мм Корпус - сталь. Есть боковой выборс. Есть мульчирование, 4в1, Складные рукоятки обеспечивают компактное хранение газонокосилок.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/69.webp",
   "attrs": {
    "powerType": "Аккумуляторная",
    "width": "46",
    "bag": "55"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/gazonokosilka-akkumulyatornaya-villartec-ma-4046"
  },
  {
   "id": 70,
@@ -849,13 +880,14 @@ const products = [
   "category": "Газонокосилки",
   "spec": "Ширина кошения 46 см. 2 слота для акк. Работа от двух слотов с авт. перекл. Бесщеточный двиг. САМОХОДНАЯ - рег.скорости от 0 до 5 км/ч. Травосборник 55 л. Регулировка высоты скаш. 25 мм - 75 мм Корпус - сталь. Есть боковой выборс.Есть мульчирование. 4в1, Скорость движения плавно регулируется рычагом, расположенным на рукоятке слева, для максимального комфорта пользователя. Складные рукоятки обеспечивают компактное хранение газонокосилок.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/70.webp",
   "attrs": {
    "powerType": "Аккумуляторная",
    "width": "46",
    "bag": "55",
    "drive": "Самоходная"
-  }
+  },
+  "imageSource": "https://villar-shop.ru/product/gazonokosilka-akkumulyatornaya-villartec-ma-4046t/"
  },
  {
   "id": 71,
@@ -865,12 +897,13 @@ const products = [
   "category": "Аккумуляторная техника 40V",
   "spec": "Шина 35см/14\" 3/8\" 1.1 52 зв. Масл.бак -180 мл. Электро-тормоз цепи. Бесщеточный двигатель. Плавный пуск. Время автономной работы – до 70 резов бруса 100х100 (2А/ч). Управляющая плата регулировки оборотов в зависимости от нагрузки Боковое натяжение цепи",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/71.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "40",
    "tool": "Пила"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/pila-akkumulyatornaya-villartec-sa-40"
  },
  {
   "id": 72,
@@ -880,12 +913,13 @@ const products = [
   "category": "Аккумуляторная техника 40V",
   "spec": "Шина 35см/14\" 3/8\" 1.1 52 зв. Масл.бак -180 мл. Электро-тормоз цепи. Бесщеточный двигатель. Плавный пуск. Время автономной работы – до 70 резов бруса 100х100 (2А/ч). Управляющая плата регулировки оборотов в зависимости от нагрузки Боковое натяжение цепи",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/72.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "40",
    "tool": "Пила"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/pila-akkumulyatornaya-villartec-sa-40t"
  },
  {
   "id": 73,
@@ -910,12 +944,13 @@ const products = [
   "category": "Аккумуляторная техника 40V",
   "spec": "Круглая рукоятка(Р-образной формы) D кошения -леска 380 мм. Dлески -2,0 мм. D кошения -диск 3z - 255 мм. Разьёмная штанга. Насадка ножницы -длина лезвий 400 мм MaxDветки 19 мм.Насадка Высторез -Шина 203 мм/8\" Масл.бак -120 мл.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/74.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "40",
    "tool": "Комбимотор"
-  }
+  },
+  "imageSource": "https://villartec.su/products/kombimotor-akkumulyatorniy-villartec-ka-40r-4v1"
  },
  {
   "id": 75,
@@ -925,12 +960,13 @@ const products = [
   "category": "Аккумуляторная техника 40V",
   "spec": "\"Велосипедная\" рукоятка, D кошения - леска 380 мм. D лески - 2,0 мм. D кошения - диск 3z - 255 мм. Бесщеточный двиг. Разьёмная штанга. В комплекте режущий нож и триммерная головка Время работы без нагрузки до 90 минут на 2-х амперном аккумуляторе. При работе триммерной головкой с леской время немного сокращается",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/75.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "40",
    "tool": "Триммер"
-  }
+  },
+  "imageSource": "https://villar-shop.ru/product/trimmer-akkumulyatornyy-villartec-ca-40/"
  },
  {
   "id": 76,
@@ -940,12 +976,13 @@ const products = [
   "category": "Аккумуляторная техника 40V",
   "spec": "Круглая рукоятка (Р-образной формы) D кошения - леска 380 мм. Dлески - 2,0 мм. D кошения - диск 3z - 255 мм. Бесщеточный двиг. Разьёмная штанга. В комплекте режущий нож и триммерная головка. Время работы без нагрузки до 90 минут на 2-х амперном аккумуляторе. При работе триммерной головкой с леской время немного сокращается",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/76.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "40",
    "tool": "Триммер"
-  }
+  },
+  "imageSource": "https://villar-shop.ru/product/trimmer-akkumulyatornyy-villartec-ca-40r/"
  },
  {
   "id": 78,
@@ -955,13 +992,14 @@ const products = [
   "category": "Аккумуляторная техника 40V SET",
   "spec": "Комплект: Воздуходувка + 1АКБ 40В / 2Ач и ЗУ, БЕСЩЕТОЧНЫЙ мотор,",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/78.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "40",
    "kit": "Комплект",
    "tool": "Воздуходувка"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatornaya-vozduhoduvka-villartec-ba40-set-am402-plus-ac402-plus1-akkum-2ach-v-podarok"
  },
  {
   "id": 79,
@@ -971,13 +1009,14 @@ const products = [
   "category": "Аккумуляторная техника 40V SET",
   "spec": "Комплект: Воздуходувка + 1АКБ 40В / 2Ач и ЗУ, БЕСЩЕТОЧНЫЙ мотор,",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/79.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "40",
    "kit": "Комплект",
    "tool": "Воздуходувка"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatornaya-vozduhoduvka-villartec-ba40-set-am402-plus-ac405-plus1-akku-2ach-v-podarok"
  },
  {
   "id": 80,
@@ -987,13 +1026,14 @@ const products = [
   "category": "Аккумуляторная техника 40V SET",
   "spec": "Комплект: Воздуходувка + 1АКБ 40В / 5Ач и ЗУ, БЕСЩЕТОЧНЫЙ мотор,",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/80.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "40",
    "kit": "Комплект",
    "tool": "Воздуходувка"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/vozduhoduvka-pylesos-akkumulyatornaya-villartec-ba-40-set-5-am405-ac402"
  },
  {
   "id": 81,
@@ -1003,12 +1043,13 @@ const products = [
   "category": "Газонокосилки",
   "spec": "Комплект: Газонка + 1АКБ 40В / 2Ач и ЗУ, БЕСЩЕТОЧНЫЙ мотор,",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/81.webp",
   "attrs": {
    "powerType": "Аккумуляторная",
    "width": "43",
    "bag": "50"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatornaya-gazonokosilka-villartec-ma4043-set-am402-plus-ac402-plus1-akkum-2ach-v-podarok"
  },
  {
   "id": 82,
@@ -1033,12 +1074,13 @@ const products = [
   "category": "Газонокосилки",
   "spec": "Комплект: Газонка + 1АКБ 40В / 2Ач и ЗУ, БЕСЩЕТОЧНЫЙ мотор,",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/83.webp",
   "attrs": {
    "powerType": "Аккумуляторная",
    "width": "43",
    "bag": "50"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatornaya-gazonokosilka-villartec-ma4043-set-am405-plus-ac405-plus1-akku-2ach-v-podarok"
  },
  {
   "id": 84,
@@ -1048,12 +1090,13 @@ const products = [
   "category": "Газонокосилки",
   "spec": "Комплект: Газонка + 1АКБ 40В / 2Ач и ЗУ, БЕСЩЕТОЧНЫЙ мотор,",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/84.webp",
   "attrs": {
    "powerType": "Аккумуляторная",
    "width": "46",
    "bag": "55"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatornaya-gazonokosilka-villartec-ma4046-set-am402-plus-ac402-plus1-akkum-2ach-v-podarok"
  },
  {
   "id": 85,
@@ -1063,12 +1106,13 @@ const products = [
   "category": "Газонокосилки",
   "spec": "Комплект: Газонка + 1АКБ 40В / 5Ач и ЗУ, БЕСЩЕТОЧНЫЙ мотор,",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/85.webp",
   "attrs": {
    "powerType": "Аккумуляторная",
    "width": "46",
    "bag": "55"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/gazonokosilka-akkumulyatornaya-villartec-ma-4046-set5-am405-ac402"
  },
  {
   "id": 86,
@@ -1078,12 +1122,13 @@ const products = [
   "category": "Газонокосилки",
   "spec": "Комплект: Газонка + 1АКБ 40В / 2Ач и ЗУ, БЕСЩЕТОЧНЫЙ мотор,",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/86.webp",
   "attrs": {
    "powerType": "Аккумуляторная",
    "width": "46",
    "bag": "55"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatornaya-gazonokosilka-villartec-ma4046-set-am405-plus-ac405-plus1-akku-2ach-v-podarok"
  },
  {
   "id": 87,
@@ -1093,12 +1138,13 @@ const products = [
   "category": "Газонокосилки",
   "spec": "Комплект: Газонка + 1АКБ 40В / 2Ач и ЗУ, БЕСЩЕТОЧНЫЙ мотор,",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/87.webp",
   "attrs": {
    "powerType": "Аккумуляторная",
    "width": "46",
    "bag": "55"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatornaya-gazonokosilka-villartec-ma4046t-set-am402-plus-ac402-plus1-akkum-2ach-v-podarok"
  },
  {
   "id": 88,
@@ -1108,12 +1154,13 @@ const products = [
   "category": "Газонокосилки",
   "spec": "Комплект: Газонка + 1АКБ 40В / 5Ач и ЗУ, БЕСЩЕТОЧНЫЙ мотор,",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/88.webp",
   "attrs": {
    "powerType": "Аккумуляторная",
    "width": "46",
    "bag": "55"
-  }
+  },
+  "imageSource": "https://villartec.su/products/akkumulyatornaya-gazonokosilka-villartec-ma4046t-set-am405-ac402"
  },
  {
   "id": 89,
@@ -1123,12 +1170,13 @@ const products = [
   "category": "Газонокосилки",
   "spec": "Комплект: Газонка + 1АКБ 40В / 2Ач и ЗУ, БЕСЩЕТОЧНЫЙ мотор,",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/89.webp",
   "attrs": {
    "powerType": "Аккумуляторная",
    "width": "46",
    "bag": "55"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatornaya-gazonokosilka-villartec-ma4046t-set-am405-plus-ac405-plus1-akku-2ach-v-podarok"
  },
  {
   "id": 90,
@@ -1138,13 +1186,14 @@ const products = [
   "category": "Аккумуляторная техника 40V SET",
   "spec": "Комплект: акку пила + 1АКБ 40В / 2Ач и ЗУ, БЕСЩЕТОЧНЫЙ мотор,",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/90.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "40",
    "kit": "Комплект",
    "tool": "Пила"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatornaya-cepnaya-motopila-villartec-sa40-set-am402-plus-ac402-plus-1-akkum-2ach-v-podarok"
  },
  {
   "id": 91,
@@ -1170,13 +1219,14 @@ const products = [
   "category": "Аккумуляторная техника 40V SET",
   "spec": "Комплект: акку пила + 1АКБ 40В / 5Ач и ЗУ, БЕСЩЕТОЧНЫЙ мотор,",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/92.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "40",
    "kit": "Комплект",
    "tool": "Пила"
-  }
+  },
+  "imageSource": "https://villartec.su/products/akkumulyatornaya-pila-villartec-sa40-set-am405-ac402"
  },
  {
   "id": 93,
@@ -1202,13 +1252,14 @@ const products = [
   "category": "Аккумуляторная техника 40V SET",
   "spec": "Комплект: акку пила + 1АКБ 40В / 5Ач и ЗУ, БЕСЩЕТОЧНЫЙ мотор,",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/94.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "40",
    "kit": "Комплект",
    "tool": "Пила"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatornaya-cepnaya-motopila-villartec-sa40t-set-am402-plus-ac402-plus-1-akkum-2ach-v-podarok"
  },
  {
   "id": 95,
@@ -1218,13 +1269,14 @@ const products = [
   "category": "Аккумуляторная техника 40V SET",
   "spec": "Круглая рукоятка (Р-образной формы) D кошения - леска 380 мм. Dлески - 2,0 мм. D кошения - диск 3z - 255 мм. Бесщеточный двиг. Разьёмная штанга. В комплекте режущий нож и триммерная головка. Время работы без нагрузки до 90 минут на 2-х амперном аккумуляторе. При работе триммерной головкой с леской время немного сокращается",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/95.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "40",
    "kit": "Комплект",
    "tool": "Пила"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatornaya-cepnaya-motopila-villartec-sa40t-set-am402-plus-ac405-plus-1-akku-2ach-v-podarok"
  },
  {
   "id": 96,
@@ -1234,13 +1286,14 @@ const products = [
   "category": "Аккумуляторная техника 40V SET",
   "spec": "Комплект: акку пила + 1АКБ 40В / 5Ач и ЗУ, БЕСЩЕТОЧНЫЙ мотор,",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/96.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "40",
    "kit": "Комплект",
    "tool": "Пила"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatornaya-cepnaya-motopila-villartec-sa40t-set-am405-plus-ac402-plus-1-akkum-2ach-v-podarok"
  },
  {
   "id": 97,
@@ -1250,13 +1303,14 @@ const products = [
   "category": "Аккумуляторная техника 40V SET",
   "spec": "Комплект: ножницы + 1АКБ 40В / 5Ач и ЗУ, ЩЕТОЧНЫЙ мотор, Раб.длина(длина резки) -500 мм. MaxDветки-23 мм. Поворотная рукоятка на 180°",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/97.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "40",
    "kit": "Комплект",
    "tool": "Мотоножницы"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/motonozhnicy-akkumulyatornye-40v/akkumulyatornye-motonozhnicy-villartec-ha40-set-am402-plus-ac402-plus-1-akkum-2ach-v-podarok"
  },
  {
   "id": 98,
@@ -1266,13 +1320,14 @@ const products = [
   "category": "Аккумуляторная техника 40V SET",
   "spec": "Комплект: ножницы + 1АКБ 40В / 5Ач и ЗУ, ЩЕТОЧНЫЙ мотор, Раб.длина(длина резки) -500 мм. MaxDветки-23 мм. Поворотная рукоятка на 180°",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/98.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "40",
    "kit": "Комплект",
    "tool": "Мотоножницы"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/motonozhnicy-akkumulyatornye-40v/akkumulyatornye-motonozhnicy-villartec-ha40-set-am402-plus-ac405-plus-1-akku-2ach-v-podarok"
  },
  {
   "id": 99,
@@ -1282,13 +1337,14 @@ const products = [
   "category": "Аккумуляторная техника 40V SET",
   "spec": "Комплект: ножницы + 1АКБ 40В / 5Ач и ЗУ, ЩЕТОЧНЫЙ мотор, Раб.длина(длина резки) -500 мм. MaxDветки-23 мм. Поворотная рукоятка на 180°",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/99.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "40",
    "kit": "Комплект",
    "tool": "Мотоножницы"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/motonozhnicy-akkumulyatornye-40v/nozhnicy-akkumulyatornye-villartec-ha-40-set5-am405-plus-ac402"
  },
  {
   "id": 100,
@@ -1314,13 +1370,14 @@ const products = [
   "category": "Аккумуляторная техника 40V SET",
   "spec": "Комплект: комбимотор + 1АКБ 40В / 2Ач и ЗУ, БЕСЩЕТОЧНЫЙ мотор, \"Велосипедная\" рукоятка .D кошения -леска 380 мм. Dлески -2,0 мм. D кошения -диск 3z - 255 мм. Разьёмная штанга.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/101.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "40",
    "kit": "Комплект",
    "tool": "Комбимотор"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatornyj-kombimotor-villartec-ka40r-4v1-set-am402-plus-ac405-plus-1-akku-2ach-v-podarok"
  },
  {
   "id": 102,
@@ -1330,13 +1387,14 @@ const products = [
   "category": "Аккумуляторная техника 40V SET",
   "spec": "Комплект: комбимотор + 1АКБ 40В / 2Ач и ЗУ, БЕСЩЕТОЧНЫЙ мотор, \"Велосипедная\" рукоятка .D кошения -леска 380 мм. Dлески -2,0 мм. D кошения -диск 3z - 255 мм. Разьёмная штанга.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/102.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "40",
    "kit": "Комплект",
    "tool": "Комбимотор"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatornyj-kombimotor-villartec-ka40r-4v1-set-am405-plus-ac402-plus-1-akkum-2ach-v-podarok"
  },
  {
   "id": 103,
@@ -1362,13 +1420,14 @@ const products = [
   "category": "Аккумуляторная техника 40V SET",
   "spec": "Комплект: триммер + 1АКБ 40В / 2Ач и ЗУ, БЕСЩЕТОЧНЫЙ мотор, \"Велосипедная\" рукоятка .D кошения -леска 380 мм. Dлески -2,0 мм. D кошения -диск 3z - 255 мм. Разьёмная штанга.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/104.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "40",
    "kit": "Комплект",
    "tool": "Триммер"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatornyj-trimmer-villartec-sa40-set-am402-plus-ac402-plus-1-akkum-2ach-v-podarok"
  },
  {
   "id": 105,
@@ -1378,13 +1437,14 @@ const products = [
   "category": "Аккумуляторная техника 40V SET",
   "spec": "Комплект: триммер + 2АКБ 40В / 2Ач и быстрая ЗУ",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/105.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "40",
    "kit": "Комплект",
    "tool": "Триммер"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatornyj-trimmer-villartec-sa40-set-am402-plus-ac405-plus-1-akku-2ach-v-podarok"
  },
  {
   "id": 106,
@@ -1394,13 +1454,14 @@ const products = [
   "category": "Аккумуляторная техника 40V SET",
   "spec": "Комплект: триммер + 1АКБ 40В / 5Ач и ЗУ, БЕСЩЕТОЧНЫЙ мотор, \"Велосипедная\" рукоятка .D кошения -леска 380 мм. Dлески -2,0 мм. D кошения -диск 3z - 255 мм. Разьёмная штанга.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/106.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "40",
    "kit": "Комплект",
    "tool": "Триммер"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/trimmer-akkumulyatornyj-villartec-sa40-set-am405-plus-ac402"
  },
  {
   "id": 107,
@@ -1410,13 +1471,14 @@ const products = [
   "category": "Аккумуляторная техника 40V SET",
   "spec": "Круглая рукоятка (Р-образной формы) D кошения - леска 380 мм. Dлески - 2,0 мм. D кошения - диск 3z - 255 мм. Бесщеточный двиг. Разьёмная штанга. В комплекте режущий нож и триммерная головка. Время работы без нагрузки до 90 минут на 2-х амперном аккумуляторе. При работе триммерной головкой с леской время немного сокращается",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/107.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "40",
    "kit": "Комплект",
    "tool": "Триммер"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatornyj-trimmer-villartec-sa40r-set-am402-plus-ac402-plus-1-akkum-2ach-v-podarok"
  },
  {
   "id": 108,
@@ -1426,13 +1488,14 @@ const products = [
   "category": "Аккумуляторная техника 40V SET",
   "spec": "Круглая рукоятка (Р-образной формы) D кошения - леска 380 мм. Dлески - 2,0 мм. D кошения - диск 3z - 255 мм. Бесщеточный двиг. Разьёмная штанга. В комплекте режущий нож и триммерная головка. Время работы без нагрузки до 90 минут на 2-х амперном аккумуляторе. При работе триммерной головкой с леской время немного сокращается",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/108.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "40",
    "kit": "Комплект",
    "tool": "Триммер"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatornyj-trimmer-villartec-sa40r-set-am402-plus-ac405-plus-1-akku-2ach-v-podarok"
  },
  {
   "id": 109,
@@ -1442,13 +1505,14 @@ const products = [
   "category": "Аккумуляторная техника 40V SET",
   "spec": "Круглая рукоятка (Р-образной формы) D кошения - леска 380 мм. Dлески - 2,0 мм. D кошения - диск 3z - 255 мм. Бесщеточный двиг. Разьёмная штанга. В комплекте режущий нож и триммерная головка. Время работы без нагрузки до 90 минут на 2-х амперном аккумуляторе. При работе триммерной головкой с леской время немного сокращается",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/109.webp",
   "attrs": {
    "powerType": "Аккумуляторный",
    "voltage": "40",
    "kit": "Комплект",
    "tool": "Триммер"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatornyj-trimmer-villartec-sa40r-set-am405-plus-ac402-plus-1-akkum-2ach-v-podarok"
  },
  {
   "id": 110,
@@ -1458,12 +1522,13 @@ const products = [
   "category": "Аккумуляторная техника 40V SET",
   "spec": "Комплект: Пила +Лопата акку + 1АКБ 40В / 5Ач и ЗУ",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/110.webp",
   "attrs": {
    "voltage": "40",
    "kit": "Комплект",
    "tool": "Пила"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/pila-akk-sa40-plus-lopata-akk-wa4030-villartec-set-am405plusac405"
  },
  {
   "id": 111,
@@ -1473,12 +1538,13 @@ const products = [
   "category": "Аккумуляторная техника 40V SET",
   "spec": "Комплект: Тример + Лопата+ 1АКБ 40В / 5Ач и ЗУ.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/111.webp",
   "attrs": {
    "voltage": "40",
    "kit": "Комплект",
    "tool": "Триммер"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/trimmer-akk-ca40-plus-lopata-akk-wa4030-villartec-set-am405plusac405"
  },
  {
   "id": 112,
@@ -1488,12 +1554,13 @@ const products = [
   "category": "Аккумуляторная техника 40V SET",
   "spec": "Комплект: Тример + Лопата+ 1АКБ 40В / 5Ач и ЗУ.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/112.webp",
   "attrs": {
    "voltage": "40",
    "kit": "Комплект",
    "tool": "Триммер"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/trimmer-akk-ca40r-plus-lopata-akk-wa4030-villartec-set-am405plusac405"
  },
  {
   "id": 114,
@@ -1503,10 +1570,11 @@ const products = [
   "category": "Расходник аккумуляторная техника 40V",
   "spec": "Литий-ионный аккумулятор,Номинальная энергия 72,0 Втч, Время зарядки на станд/быстр з.у.60/25 мин.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/114.webp",
   "attrs": {
    "tool": "Аккумулятор"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatory-i-zaryadnye-ustrojstva-40v/akkumulyator-villartec-am-402"
  },
  {
   "id": 115,
@@ -1516,10 +1584,11 @@ const products = [
   "category": "Расходник аккумуляторная техника 40V",
   "spec": "Литий-ионный аккумулятор,Номинальная энергия 180,0 Втч, Время зарядки на станд/быстр з.у.150/60 мин.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/115.webp",
   "attrs": {
    "tool": "Аккумулятор"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatory-i-zaryadnye-ustrojstva-40v/akkumulyator-villartec-am-405"
  },
  {
   "id": 116,
@@ -1529,10 +1598,11 @@ const products = [
   "category": "Расходник аккумуляторная техника 40V",
   "spec": "Литий-ионный аккумулятор,Номинальная энергия 288,0 Втч, Время зарядки на станд/быстр з.у.240/100 мин.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/116.webp",
   "attrs": {
    "tool": "Аккумулятор"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatory-i-zaryadnye-ustrojstva-40v/akkumulyator-villartec-am-408"
  },
  {
   "id": 117,
@@ -1723,10 +1793,11 @@ const products = [
   "category": "Дровоколы",
   "spec": "Дровокол LS 520 (управление дровоколом одной рукой)",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/132.webp",
   "attrs": {
    "tool": "Дровокол"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/drovokoly/drovokol-villartec-ls-520"
  },
  {
   "id": 133,
@@ -1736,10 +1807,11 @@ const products = [
   "category": "Дровоколы",
   "spec": "Колун крестообразный",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/133.webp",
   "attrs": {
    "tool": "Колун"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/aksessuary/kolun-krestoobraznyj-villartec"
  },
  {
   "id": 134,
@@ -1749,8 +1821,9 @@ const products = [
   "category": "Дровоколы",
   "spec": "",
   "unit": "шт.",
-  "image": "",
-  "attrs": {}
+  "image": "assets/villartec/134.webp",
+  "attrs": {},
+  "imageSource": "https://villartec.su/products/komplekt-drovokol-ls520-vysokaya-stoyka-dlya-drovokola-kolun-kre"
  },
  {
   "id": 136,
@@ -1823,7 +1896,7 @@ const products = [
   "category": "Пилы бензиновые",
   "spec": "40,2 см3/1.8 kW/2.4 л.с., Облегченный запуск, Заслонка зима / лето, Алюминиевый картер, Регулируемый маслонасос, нейлоновый в.фиолтр",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/141.webp",
   "attrs": {
    "watts": "1800",
    "engine": "40.2",
@@ -1833,7 +1906,8 @@ const products = [
    "links": "56",
    "barLength": "40",
    "tool": "Бензопила"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/vsyo-dlya-sada/cepnye-pily-/benzopily-/benzopila-villartec-sb401-cepnaya-shina-40-sm-16-sb401k"
  },
  {
   "id": 142,
@@ -1843,7 +1917,7 @@ const products = [
   "category": "Пилы бензиновые",
   "spec": "40,2 см3, 1.8 кВт/2.4 л.с., вес: 4,6кг, 2-ая система фильтрации, облег.запуск, картер - магниевый, Двухточечное крепление защиты руки,Быстросъемные устройства верхней крышки, Крышки топливного и маслобака быстросъемные",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/142.webp",
   "attrs": {
    "watts": "1800",
    "engine": "40.2",
@@ -1854,7 +1928,8 @@ const products = [
    "links": "56",
    "barLength": "35",
    "tool": "Бензопила"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/cepnye-pily/benzopily/benzopila-villartec-sb402-shina-14-35-sm-cep-3-8-1-3-56-zv"
  },
  {
   "id": 143,
@@ -1864,7 +1939,7 @@ const products = [
   "category": "Пилы бензиновые",
   "spec": "41.5 см3/1.5 kW/2.0 л.с.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/143.webp",
   "attrs": {
    "watts": "1500",
    "engine": "41.5",
@@ -1874,7 +1949,8 @@ const products = [
    "links": "52",
    "barLength": "35",
    "tool": "Бензопила"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/vsyo-dlya-sada/cepnye-pily-/benzopily-/benzopila-villartec-sb421-shina-35-sm-14-cep-3-8-1-3-52-zv"
  },
  {
   "id": 144,
@@ -1884,7 +1960,7 @@ const products = [
   "category": "Пилы бензиновые",
   "spec": "54,5 см3/2,6 kW/3,5 л.с. Топливный бак 625 мл. Масло бак 260 мл. Вес 5,1 кг. Карб.Walbro",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/144.webp",
   "attrs": {
    "watts": "2600",
    "engine": "54.5",
@@ -1895,7 +1971,8 @@ const products = [
    "links": "66",
    "barLength": "40",
    "tool": "Бензопила"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/cepnye-pily/benzopily/benzopila-villartec-sb-571"
  },
  {
   "id": 145,
@@ -1905,7 +1982,7 @@ const products = [
   "category": "Пилы бензиновые",
   "spec": "54,5см3, 2.6 кВт/3.5 л.с., вес: 5,2кг, 2-ая система фильтрации, облег.запуск, картер - алюм, Двухточечное крепление защиты руки, Быстросъемные устройства верхней крышки, Крышки топливного и маслобака быстросъемные, Зимняя крышка для стартера",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/145.webp",
   "attrs": {
    "watts": "2600",
    "engine": "54.5",
@@ -1914,7 +1991,8 @@ const products = [
    "links": "66",
    "barLength": "40",
    "tool": "Бензопила"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/cepnye-pily/benzopily/benzopila-villartec-sb572-shina-16-40sm-cep-325-1-5-66-zv"
  },
  {
   "id": 146,
@@ -1924,7 +2002,7 @@ const products = [
   "category": "Пилы бензиновые",
   "spec": "58,1см3, 3.0 кВт/4.1 л.с., вес: 5,3кг, 2-ая система фильтрации (основной нейлон), облег.запуск, картер - алюм, Двухточечное крепление защиты руки, Быстросъемные устройства верхней крышки, Крышки топливного и маслобака быстросъемные, Зимняя крышка для стартера",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/146.webp",
   "attrs": {
    "watts": "3000",
    "engine": "58.1",
@@ -1933,7 +2011,8 @@ const products = [
    "links": "66",
    "barLength": "40",
    "tool": "Бензопила"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/cepnye-pily/benzopily/benzopila-villartec-sb592-shina-16-40sm-cep-325-1-5-66-zv"
  },
  {
   "id": 147,
@@ -1943,7 +2022,7 @@ const products = [
   "category": "Пилы бензиновые",
   "spec": "31.8 см3 1.5Kw Топливный бак -250 мл. Масло бак -145 мл. кованный шатун колен.вала, зуб.упор, карбюратор с компенсатором, смотровые окна баков (аналог MS180)",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/147.webp",
   "attrs": {
    "watts": "1500",
    "engine": "31.8",
@@ -1953,7 +2032,8 @@ const products = [
    "links": "50",
    "barLength": "35",
    "tool": "Бензопила"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/vsyo-dlya-sada/cepnye-pily-/benzopily-/benzopila-villartec-sb-018-legend"
  },
  {
   "id": 148,
@@ -1983,7 +2063,7 @@ const products = [
   "category": "Пилы бензиновые",
   "spec": "31.8 см3 1.5Kw Топливный бак -250 мл. Масло бак -145 мл. кованный шатун колен.вала, зуб.упор, карбюратор с компенсатором, смотровые окна баков (аналог MS180)",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/149.webp",
   "attrs": {
    "watts": "1500",
    "engine": "31.8",
@@ -1993,7 +2073,8 @@ const products = [
    "links": "55",
    "barLength": "40",
    "tool": "Бензопила"
-  }
+  },
+  "imageSource": "https://villartec.su/products/benzopila-villartec-sb-018-legend-16"
  },
  {
   "id": 150,
@@ -2081,7 +2162,7 @@ const products = [
   "category": "Пилы бензиновые",
   "spec": "45.4см3, 2.3кВт, 4,8кг, бок. натяж, зуб.упор, кованный шатун колен.вала, нетер.крышки баков (аналог MS250)",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/154.webp",
   "attrs": {
    "watts": "2300",
    "engine": "45.4",
@@ -2091,7 +2172,8 @@ const products = [
    "links": "50",
    "barLength": "35",
    "tool": "Бензопила"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/vsyo-dlya-sada/cepnye-pily-/benzopily-/benzopila-villartec-sb025-legend-shina-35-sm-14-cep-3-8-1-3-50-zv"
  },
  {
   "id": 155,
@@ -2141,7 +2223,7 @@ const products = [
   "category": "Пилы бензиновые",
   "spec": "25 см3 0,9Kw Топливный бак -170 мл. Масло бак -140 мл. Walbro carburetor, фильтр нейлон, нетеряемые гайки крышки цепного колеса, шатун коленвала кованный (омедненный), Кнопка пуска в положение старт, праймер (аналог CS-2511WES)",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/157.webp",
   "attrs": {
    "watts": "900",
    "engine": "25",
@@ -2151,7 +2233,8 @@ const products = [
    "links": "45",
    "barLength": "30",
    "tool": "Бензопила"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/vsyo-dlya-sada/cepnye-pily-/benzopily-/benzopila-villartec-sb-1261"
  },
  {
   "id": 158,
@@ -2161,7 +2244,7 @@ const products = [
   "category": "Пилы бензиновые",
   "spec": "25 см3 0,9Kw Топливный бак -170 мл. Масло бак -140 мл. Walbro carburetor, фильтр нейлон, нетеряемые гайки крышки цепного колеса, шатун коленвала кованный (омедненный), Кнопка пуска в положение старт, праймер (аналог CS-2511ТES)",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/158.webp",
   "attrs": {
    "watts": "900",
    "engine": "25",
@@ -2171,7 +2254,8 @@ const products = [
    "links": "40",
    "barLength": "25",
    "tool": "Бензопила"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/vsyo-dlya-sada/cepnye-pily-/benzopily-/benzopila-villartec-sb-1261t-shina-25-sm-10-cep-3-8-1-1-40-zv"
  },
  {
   "id": 160,
@@ -2202,7 +2286,7 @@ const products = [
   "category": "Пилы электрические",
   "spec": "1,8 кВт Бесключевое натяжение цепи, Поперечное расположение эл.вигателя, Защита от перегрева и перегрузки, Зубчатый металлический упор, Система автоматической подачи масла на шину и цепь, Смотровое окно маслобака",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/162.webp",
   "attrs": {
    "watts": "1800",
    "powerType": "Сетевой",
@@ -2211,7 +2295,8 @@ const products = [
    "links": "57",
    "barLength": "40",
    "tool": "Электропила"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/vsyo-dlya-sada/cepnye-pily-/elektropily-/elektropila-villartec-se-184"
  },
  {
   "id": 163,
@@ -2221,7 +2306,7 @@ const products = [
   "category": "Пилы электрические",
   "spec": "1.8 кВт, Шина 16 дюймов (40 см), Цепь 3/8P 1,3 мм 57зв, Поперечное расположение эл.вигателя, Тепловой предохранитель, Бесключевое натяжение цепи, Зубчатый металлический упор, Система автоматической подачи масла на шину и цепь,",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/163.webp",
   "attrs": {
    "watts": "1800",
    "powerType": "Сетевой",
@@ -2229,7 +2314,8 @@ const products = [
    "gauge": "1.3",
    "links": "57",
    "tool": "Электропила"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/vsyo-dlya-sada/cepnye-pily-/elektropily-/elektropila-villartec-se-185"
  },
  {
   "id": 164,
@@ -2239,7 +2325,7 @@ const products = [
   "category": "Пилы электрические",
   "spec": "2,0 кВт,Продольное расположение эл.вигателя, Защита от перегрева и перегрузки, Бесключевое натяжение цепи (SDS) , Зубчатый металлический упор, Система автоматической подачи масла на шину и цепь,",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/164.webp",
   "attrs": {
    "watts": "2000",
    "engine": "40",
@@ -2249,7 +2335,8 @@ const products = [
    "links": "57",
    "barLength": "40",
    "tool": "Электропила"
-  }
+  },
+  "imageSource": "https://villar-shop.ru/product/elektropila-tsepnaya-villartec-se204-2000w-sds-shina-40-sm-3-8-1-3-57zv/"
  },
  {
   "id": 165,
@@ -2259,7 +2346,7 @@ const products = [
   "category": "Пилы электрические",
   "spec": "2.4 кВт, Шина 16 дюймов (40 см) Цепь 3/8 1,3 57зв, Продольное расположение эл.вигателя, Защита от перегрева и перегрузки, Бесключевое натяжение цепи (SDS) , Зубчатый металлический упор, Система автоматической подачи масла на шину и цепь,",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/165.webp",
   "attrs": {
    "watts": "2400",
    "powerType": "Сетевой",
@@ -2267,7 +2354,8 @@ const products = [
    "gauge": "1.3",
    "links": "57",
    "tool": "Электропила"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/vsyo-dlya-sada/cepnye-pily-/elektropily-/elektropila-villartec-se-245"
  },
  {
   "id": 167,
@@ -2277,12 +2365,13 @@ const products = [
   "category": "Триммеры бензиновые",
   "spec": "0,8кВт, 25,4 см3 - лёгкая мотокоса, аналог FS55, Лучшее соотношение веса и мощности, Облегченный запуск, Жесткий вал, Обслуживаемый редуктор, Мультифункциональная двуручная рукоятка, сборная, Наплечный ремень – двухплечевой ремень. В комплекте нож для кошения травы 3Z и косильная головка Tecomec. Надежный узел крепления триммерной головки (не требует ежегодного обслуживания). Косильная головка – из качественного износостойкого пластика. Концевой подшипник . Однопозиционное положение кнопки запуска (предотвращает залив свечи). Антивибрационная система",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/167.webp",
   "attrs": {
    "watts": "800",
    "engine": "25.4",
    "tool": "Мотокоса"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/motokosy-i-trimmery/benzinovye-motokosy/motokosa-benzinovaya-villartec-cb-242"
  },
  {
   "id": 168,
@@ -2292,12 +2381,13 @@ const products = [
   "category": "Триммеры бензиновые",
   "spec": "0,8 кВт, 25,4 см3 - лёгкая мотокоса с \"гнутой\" штангой: Гибкий вал, аналог FS38 Резьба M8x1.25R, Облегченный запуск, Мультифункциональная рукоятка, Прорезиненная круговая D-образная рукоятка, триммерная косильная головка – из качественного износостойкого пластика (Tecomec), Надежный узел крепления триммерной головки (не требует ежегодного обслуживания), Концевой подшипник, .Однопозиционное положение кнопки запуска (предотвращает залив свечи). Антивибрационная система",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/168.webp",
   "attrs": {
    "watts": "800",
    "engine": "25.4",
    "tool": "Мотокоса"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/motokosy-i-trimmery/benzinovye-motokosy/motokosa-benzinovaya-villartec-cb-242b"
  },
  {
   "id": 169,
@@ -2307,12 +2397,13 @@ const products = [
   "category": "Триммеры бензиновые",
   "spec": "1,0 кВт, 5.4 см3 - аналог FS 70(0.9 kW) - FS 111( 1.05 kW), Для требовательных частников и коммерческого использования, Улучшенные характеристики: эргономика + комфорт = дольше время работы, без усталости, Карбюратор с дроссельной заслонкой (сразу набирает максимальные обороты и уменьшает расход топлива), Надежный обслуживаемый редуктор, Рукоятка двуручная (прорезинены), ультифункциональная целиковая (рассчитана на большую нагрузку, чем сборная)¶В комплектации – двойной наплечный ремень комфорт, косильная головка и трехлопастной диск",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/169.webp",
   "attrs": {
    "watts": "1000",
    "engine": "5.4",
    "tool": "Мотокоса"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/motokosy-i-trimmery/benzinovye-motokosy/motokosa-benzinovaya-villartec-cb-252"
  },
  {
   "id": 170,
@@ -2322,12 +2413,13 @@ const products = [
   "category": "Триммеры бензиновые",
   "spec": "1,6 кВт, 44.8 см3 - аналог FS 250, Серия создана для тендеров, разделены по мощности под любой коммунальный тендер. Система ElastoStart. Универсальный кожух для ножа и головки. Отличное соотношение цена/вес/мощность (приоритеты коммунальных служб). Модели CB 352 и CB 452 идеальны для выкашивания вдоль дорог. Модель CB 532 для скашивания больших объемов высокой травы. В комплектации: двойной наплечный ремень комфорт, косильная головка, трехлопастной диск",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/170.webp",
   "attrs": {
    "watts": "1600",
    "engine": "44.8",
    "tool": "Мотокоса"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/motokosy-i-trimmery/benzinovye-motokosy/motokosa-benzinovaya-villartec-cb-452"
  },
  {
   "id": 171,
@@ -2337,12 +2429,13 @@ const products = [
   "category": "Триммеры бензиновые",
   "spec": "1,9 кВт, 2.8 см3 - аналог FS 400, Серия создана для тендеров, разделены по мощности под любой коммунальный тендер. Система ElastoStart. Универсальный кожух для ножа и головки. Отличное соотношение цена/вес/мощность (приоритеты коммунальных служб). Модели CB 352 и CB 452 идеальны для выкашивания вдоль дорог. Модель CB 532 для скашивания больших объемов высокой травы. В комплектации: двойной наплечный ремень комфорт, косильная головка, трехлопастной диск",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/171.webp",
   "attrs": {
    "watts": "1900",
    "engine": "2.8",
    "tool": "Мотокоса"
-  }
+  },
+  "imageSource": "https://sadteh24.ru/product/motokosa-benzinovaya-villartec-cb-532/"
  },
  {
   "id": 172,
@@ -2412,12 +2505,13 @@ const products = [
   "category": "Триммеры бензиновые",
   "spec": "21.7 см3 / 0,65 kW - аналог FS 55, лямка на два плеча.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/177.webp",
   "attrs": {
    "watts": "650",
    "engine": "21.7",
    "tool": "Мотокоса"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/motokosy-i-trimmery/benzinovye-motokosy/trimmer-villartec-cb220"
  },
  {
   "id": 178,
@@ -2516,11 +2610,12 @@ const products = [
   "category": "Триммеры электрические",
   "spec": "650Вт, Рукоятки у данной модели: прорезинены, удобно держаться. Верхняя рукоятка скоба с регулировкой положения угла наклона – для комфортной работы. Штанга – телескопическая, Есть возможность настроить длину инструмента под свой рост. В сложенном виде занимает мало места, особенно полезно при транспортировке. В комплекте идет опорное колесо - Триммер можно использовать, как кромкорез - достаточно повернуть двигатель на 90гр. (предварительно нажав на блокирующую кнопку). Триммер оснащен функцией наклона режущего инструмента (двигателя, три положения) - для удобной и комфортной работы в любых положениях. А также, эта модель оснащена ограничительной скобой – предотвращает повреждение растений, кустарников Для стрижки и подравнивания газонов и клумб. Компактная и эргономичная. Выдвижная телескопическая штанга. Возможность изменять углы наклона и положения корпуса двигателя для удобства разнообразной работы. Защитное колесико и ограничитель, чтобы не повреждать нужные растения и косить вокруг деревьев.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/186.webp",
   "attrs": {
    "watts": "650",
    "tool": "Триммер"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/motokosy-i-trimmery/elektricheskie-motokosy/motokosa-elektricheskaya-villartec-ce-65"
  },
  {
   "id": 188,
@@ -2530,11 +2625,12 @@ const products = [
   "category": "Аэраторы",
   "spec": "АКЦИЯ! Снижена РРЦ! Мощность 1600 W Ширина скашивания 380 мм. Травосборник в компл. Аэратор 22 стальных пружинных зуба Скарификатор 16 стальных ножей (лопасти)",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/188.webp",
   "attrs": {
    "watts": "1600",
    "tool": "Аэратор"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/aeratory/aeratory-elektricheskie/aerator-elektricheskij-villartec-ae-1638"
  },
  {
   "id": 189,
@@ -2544,11 +2640,12 @@ const products = [
   "category": "Аэраторы",
   "spec": "Мощность 2000 W Ширина скашивания 380 мм. Травосборник в компл. Аэратор 22 стальных пружинных зуба Скарификатор 16 стальных ножей (лопасти)",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/189.webp",
   "attrs": {
    "watts": "2000",
    "tool": "Аэратор"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/aeratory/aeratory-elektricheskie/aerator-elektricheskij-villartec-ae-2038"
  },
  {
   "id": 190,
@@ -2574,11 +2671,12 @@ const products = [
   "category": "Аэраторы",
   "spec": "1500 W Пластиковый травосбор. 50 л.Ширина обработки 380 мм Глубина обработки от 8 до 12 мм В комплекте 20 лепесктовый валик нож- 22 пружины валик вычёсыватель",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/191.webp",
   "attrs": {
    "watts": "1500",
    "tool": "Аэратор"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/aeratory/aeratory-elektricheskie/aerator-elektricheskij-villartec-ae-1538"
  },
  {
   "id": 193,
@@ -2588,13 +2686,14 @@ const products = [
   "category": "Газонокосилки",
   "spec": "Мощность 1,2 кВт Ширина скаш-я 320 мм., высота - 30-60 мм Травосборник 24 л.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/193.webp",
   "attrs": {
    "powerType": "Сетевая",
    "width": "32",
    "bag": "24",
    "watts": "1200"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/gazonokosilki/elektricheskie-gazonokosilki/gazonokosilka-elektricheskaya-villartec-me-1232"
  },
  {
   "id": 194,
@@ -2604,13 +2703,14 @@ const products = [
   "category": "Газонокосилки",
   "spec": "Мощность 1,2 кВт Ширина скаш-я 330 мм., высота - 20-60 мм Травосборник 30 л.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/194.webp",
   "attrs": {
    "powerType": "Сетевая",
    "width": "33",
    "bag": "30",
    "watts": "1200"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/gazonokosilki/elektricheskie-gazonokosilki/gazonokosilka-elektricheskaya-villartec-me-1233"
  },
  {
   "id": 195,
@@ -2620,13 +2720,14 @@ const products = [
   "category": "Газонокосилки",
   "spec": "Мощность 1,4 кВт Ширина скаш-я 340 мм., высота - 25-75 мм Травосборник 35 л.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/195.webp",
   "attrs": {
    "powerType": "Сетевая",
    "width": "34",
    "bag": "35",
    "watts": "1400"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/gazonokosilki/elektricheskie-gazonokosilki/gazonokosilka-elektricheskaya-villartec-me-1434"
  },
  {
   "id": 196,
@@ -2979,13 +3080,14 @@ const products = [
   "category": "Культиваторы и мотоблоки",
   "spec": "7 л.с /212 см3 Топл.бак 3,6 л Рабочая глубина вспашки -35 см. Рабочая ширина вспашки 30-55-85 см. 1 пер.вперёд -1 пер. назад. Широкие крылья. Вес 49 кг.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/221.webp",
   "attrs": {
    "engine": "212",
    "weight": "49",
    "powerType": "Бензиновый",
    "tool": "Культиватор"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/motobloki-i-kultivatory/kultivator-benzinovyj-villartec-t-950"
  },
  {
   "id": 222,
@@ -2995,13 +3097,14 @@ const products = [
   "category": "Культиваторы и мотоблоки",
   "spec": "Двигатель H170FB 212см3 (c датчиком уровня масла), 7 л.с, передача 1/1, фрезы 30-50-85см, рабочая глубина до 35 см, широкие крылья. Вес 51кг.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/222.webp",
   "attrs": {
    "engine": "212",
    "weight": "51",
    "powerType": "Бензиновый",
    "tool": "Культиватор"
-  }
+  },
+  "imageSource": "https://villar-shop.ru/product/kultivator-benzinovyy-villartec-t960-2026/"
  },
  {
   "id": 223,
@@ -3011,13 +3114,14 @@ const products = [
   "category": "Культиваторы и мотоблоки",
   "spec": "Двигатель 7,0 л.с / 212 см3 Топл.бак 3,6 л Рабочая глубина вспашки -35 см. Рабочая ширина вспашки 30-50-85см. 4 скор. вперёд - 2 скор.назад. Блокировка дифференциала. Фрезы 6*4. Универсальная сцепка. Колеса 400-10. Вал отбора мощности. Вес 84 кг.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/223.webp",
   "attrs": {
    "engine": "212",
    "weight": "84",
    "powerType": "Бензиновый",
    "tool": "Мотоблок"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/motobloki-i-kultivatory/motoblok-benzinovyj-villartec-tb-970"
  },
  {
   "id": 224,
@@ -3090,12 +3194,13 @@ const products = [
   "category": "Тракторы",
   "spec": "LONCIN 16 л.с., 452см3, Hydrostatic, 30-90мм, 320 л, дисплей, мульчирование, обратное кошение, ширина деки 90мм, колеса: 15\", 18\" фары, прицепное, бампер, опция: дефлектор",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/229.webp",
   "attrs": {
    "engine": "452",
    "powerType": "Бензиновый",
    "tool": "Газонокосилка"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/traktory-sadovye/sadovyj-traktor-villartec-mr-1690h"
  },
  {
   "id": 230,
@@ -3105,12 +3210,13 @@ const products = [
   "category": "Тракторы",
   "spec": "LONCIN 19 л.с., 546см3, Hydrostatic, 30-90мм, 320 л, дисплей, обратное кошение, мульчирование, ширина деки 97мм, колеса: 15\", 18\" фары, прицепное, подлокотники, бампер, опция: дефлектор",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/230.webp",
   "attrs": {
    "engine": "546",
    "powerType": "Бензиновый",
    "tool": "Газонокосилка"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/traktory-sadovye/sadovyj-traktor-villartec-mr-1997h"
  },
  {
   "id": 231,
@@ -3180,10 +3286,11 @@ const products = [
   "category": "Тракторы",
   "spec": "применяется там где не требуется утилизация и сбор травы. Трава выбрасывается позади трактора прямо на газон.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/235.webp",
   "attrs": {
    "tool": "Дефлектор"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/deflektor-zadnego-vybrosa-villartec-dlya-traktorov"
  },
  {
   "id": 237,
@@ -3253,10 +3360,11 @@ const products = [
   "category": "Бензорезы",
   "spec": "обеспечивает независимую подачу воды на режущий диск бензореза",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/241.webp",
   "attrs": {
    "tool": "Гидроемкость"
-  }
+  },
+  "imageSource": "https://villtec.ru/stroitelnye-instrumenty/abrazivno-otreznye-ustrojstva/zapasnye-chasti-dlya-abrazivno-otreznyh-ustrojstv/gidroemkost-napornaya-villartec-dlya-cc747"
  },
  {
   "id": 242,
@@ -3266,10 +3374,11 @@ const products = [
   "category": "Бензорезы",
   "spec": "Незаменимый инструмент, который превращает любое ручное абразивно-отрезное устройство в мобильную машину. Это позволяет значительно повысить эффективность и удобство работы. Тележка оснащена системой регулировки глубины и ширины реза. Это позволяет точно настраивать параметры в зависимости от материала и ваших потребностей. Вы сможете достичь идеального результата без лишних настроек. Регулировка ширины колёс позволяет адаптировать тележку под любые условия работы. Будь то узкий проход или открытое пространство – тележка будет работать эффективно и продуктивно. Уникальная конструкция с тремя колёсами обеспечивает отличную манёвренность и устойчивость. Вы сможете легко перемещать инструмент, даже в сложных условиях. Большой бак для воды ёмкостью 12 литров позволяет работать без остановки.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/242.webp",
   "attrs": {
    "tool": "Направл"
-  }
+  },
+  "imageSource": "https://villtec.ru/stroitelnye-instrumenty/abrazivno-otreznye-ustrojstva/zapasnye-chasti-dlya-abrazivno-otreznyh-ustrojstv/napravl-telezhka-villartec-s-gidroyomkostyu-dlya-cc747"
  },
  {
   "id": 243,
@@ -3310,13 +3419,14 @@ const products = [
   "category": "Воздуходувки",
   "spec": "52.8 cm3 1.9 kW 1 450 м3/ч 78м/с, 8,9кг, ранцевый, Антивибрационная система, легкий запуск, праймер, Регулировка рукоятки по длине, Фиксация газа",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/246.webp",
   "attrs": {
    "watts": "1900",
    "engine": "52.8",
    "powerType": "Бензиновый",
    "tool": "Бензиновая"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/vsyo-dlya-sada/vozduhoduvki-/vozduhoduvki-benzinovye-/vozduhoduvka-benzinovaya-rancevaya-villartec-bx-532"
  },
  {
   "id": 247,
@@ -3342,13 +3452,14 @@ const products = [
   "category": "Воздуходувки",
   "spec": "Набор для всасывания ( мешок, труба) в комплекте! 52.8 cm3 1.9 kW Макс. скорость -1 450 м3/ч Вес брутто 11,8 кг",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/248.webp",
   "attrs": {
    "watts": "1900",
    "engine": "52.8",
    "powerType": "Бензиновый",
    "tool": "Воздуходувное"
-  }
+  },
+  "imageSource": "https://gardengear.ru/catalog/sadovaya_tekhnika/sadovyy_pylesos_vozdukhoduvka_benzinovaya_villartec_bb262_prc_52_8_kub_sm_1_9_kvt_2_5_l_s_540_m3_ch_/"
  },
  {
   "id": 249,
@@ -3387,13 +3498,14 @@ const products = [
   "category": "Мойки высокого давления",
   "spec": "1700Вт, Ном.давл.90 бар., макс. 135бар, макс. поток 390л/ч, щеточный, кабель эл. 5м, помпа - алюм, IPX5, 96 дБ, Плоскоструйная, Роторная форсунки, Пеногенератор в комплекте, Водяной фильтр",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/252.webp",
   "attrs": {
    "watts": "1700",
    "pressure": "135",
    "tool": "Мойка",
    "flow": "390"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/mojki-vysokogo-davleniya/mojki-elektricheskie/mojka-elektricheskaya-villartec-re-170"
  },
  {
   "id": 253,
@@ -3403,13 +3515,14 @@ const products = [
   "category": "Мойки высокого давления",
   "spec": "1700Вт, Ном.давл.90 бар., макс. 135бар, макс. поток 450л/ч, щеточный, шланг 6м, кабель эл. 5м, помпа - алюм, IPX5, 96 дБ, Быстросъемное соедение высоконапорного шланга, Плоскоструйная, Роторная форсунки, Пеногенератор в комплекте, Водяной фильтр, телескопическая ручка",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/253.webp",
   "attrs": {
    "watts": "1700",
    "pressure": "135",
    "tool": "Мойка",
    "flow": "450"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/mojki-vysokogo-davleniya/mojki-elektricheskie/mojka-elektricheskaya-villartec-re-180"
  },
  {
   "id": 255,
@@ -3589,13 +3702,14 @@ const products = [
   "category": "Бетономешалки",
   "spec": "Материал венца -ПОЛИАМИД, Двигатель 550 Вт, 2 800 об/мин. Оъём бака 100 л. Объём готового замеса 40 л.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/269.webp",
   "attrs": {
    "watts": "550",
    "mix": "40",
    "material": "Полиамид",
    "tool": "Бетоносмеситель"
-  }
+  },
+  "imageSource": "https://villtec.ru/stroitelnye-instrumenty/betonosmesiteli/betonosmesitel-villartec-cm-120p"
  },
  {
   "id": 270,
@@ -3605,13 +3719,14 @@ const products = [
   "category": "Бетономешалки",
   "spec": "Материал венца -ЧУГУН. Двигатель 550 Вт, 2 800 об/мин.Оъём бака 100 л. Объём готового замеса 40 л.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/270.webp",
   "attrs": {
    "watts": "550",
    "mix": "40",
    "material": "Чугун",
    "tool": "Бетоносмеситель"
-  }
+  },
+  "imageSource": "https://villtec.ru/stroitelnye-instrumenty/betonosmesiteli/betonosmesitel-villartec-cm-120c"
  },
  {
   "id": 271,
@@ -3621,12 +3736,13 @@ const products = [
   "category": "Бетономешалки",
   "spec": "Двигатель 850 Вт.Оъём бака 131,5 л. Объём бака 131,5 л.Объём готового замеса 55 л.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/271.webp",
   "attrs": {
    "watts": "850",
    "mix": "55",
    "tool": "Бетоносмеситель"
-  }
+  },
+  "imageSource": "https://villtec.ru/stroitelnye-instrumenty/betonosmesiteli/betonosmesitel-villartec-sm-130s-cart"
  },
  {
   "id": 272,
@@ -3636,12 +3752,13 @@ const products = [
   "category": "Бетономешалки",
   "spec": "Материал венца -ПОЛИАМИД. Двигатель 550 Вт, 2 800 об/мин. Ёмкость бака 118,9 л.Объём готового замеса не менне 65,9 л.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/272.webp",
   "attrs": {
    "watts": "550",
    "material": "Полиамид",
    "tool": "Бетоносмеситель"
-  }
+  },
+  "imageSource": "https://villtec.ru/stroitelnye-instrumenty/betonosmesiteli/betonosmesitel-villartec-cm-140p"
  },
  {
   "id": 273,
@@ -3651,13 +3768,14 @@ const products = [
   "category": "Бетономешалки",
   "spec": "Материал венца -ПОЛИАМИД. Двигатель 700 Вт, 2 800 об/мин.Оъём бака 140 л. Объём готового замеса 70 л.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/273.webp",
   "attrs": {
    "watts": "700",
    "mix": "70",
    "material": "Полиамид",
    "tool": "Бетоносмеситель"
-  }
+  },
+  "imageSource": "https://villtec.ru/stroitelnye-instrumenty/betonosmesiteli/betonosmesitel-villartec-cm-160p"
  },
  {
   "id": 274,
@@ -3667,13 +3785,14 @@ const products = [
   "category": "Бетономешалки",
   "spec": "Материал венца -ПОЛИАМИД. Двигатель 700 Вт, 2 800 об/мин.Ёмксоть бака 161 л. Объём готового замеса 80 л.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/274.webp",
   "attrs": {
    "watts": "700",
    "mix": "80",
    "material": "Полиамид",
    "tool": "Бетоносмеситель"
-  }
+  },
+  "imageSource": "https://villtec.ru/stroitelnye-instrumenty/betonosmesiteli/betonosmesitel-villartec-cm-180p"
  },
  {
   "id": 275,
@@ -3683,13 +3802,14 @@ const products = [
   "category": "Бетономешалки",
   "spec": "Материал венца -ЧУГУН. Двигатель 700 Вт, 2 800 об/мин.Объём бака 161 л. Объём готового замеса 80 л.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/275.webp",
   "attrs": {
    "watts": "700",
    "mix": "80",
    "material": "Чугун",
    "tool": "Бетоносмеситель"
-  }
+  },
+  "imageSource": "https://villtec.ru/stroitelnye-instrumenty/betonosmesiteli/betonosmesitel-villartec-cm-180c"
  },
  {
   "id": 276,
@@ -3699,13 +3819,14 @@ const products = [
   "category": "Бетономешалки",
   "spec": "Материал венца -ПОЛИАМИД. Двигатель 1000 Вт, 2 800 об/мин.Объём бака 172 л. Объём готового замеса 119,5 л.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/276.webp",
   "attrs": {
    "watts": "1000",
    "mix": "119.5",
    "material": "Полиамид",
    "tool": "Бетоносмеситель"
-  }
+  },
+  "imageSource": "https://villtec.ru/stroitelnye-instrumenty/betonosmesiteli/betonosmesitel-villartec-cm-200p"
  },
  {
   "id": 277,
@@ -3715,13 +3836,14 @@ const products = [
   "category": "Бетономешалки",
   "spec": "Материал венца -ПОЛИАМИД. Двигатель 1000 Вт, 2 800 об/мин.Объём бака 185 л. Объём готового замеса 129 л.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/277.webp",
   "attrs": {
    "watts": "1000",
    "mix": "129",
    "material": "Полиамид",
    "tool": "Бетоносмеситель"
-  }
+  },
+  "imageSource": "https://villtec.ru/stroitelnye-instrumenty/betonosmesiteli/betonosmesitel-villartec-cm-220p"
  },
  {
   "id": 279,
@@ -3815,10 +3937,11 @@ const products = [
   "category": "Мотобуры, оснастка",
   "spec": "Объём дв. 41,5 см3, Ном. вых. мощность - 1.6 kw, шнек 300 об/мин, топл.бак 1,1л, Прорезиненные рукоятки, Система быстрого торможения бура FlashStop!!! Двойной воздушный фильтр, Стальные почвенные шнеки диаметром 100, 150, 200 ммДлина 800 мм*Удлинители шнека 500 и 1000 мм, Предназначение, Для строительства, для бурения лунок, посадки растений, отбора проб грунта.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/286.webp",
   "attrs": {
    "tool": "Мотобур"
-  }
+  },
+  "imageSource": "https://villtec.ru/stroitelnye-instrumenty/motobury/motobury-benzinovye/motobur-benzinovyj-villartec-d-427"
  },
  {
   "id": 287,
@@ -3828,10 +3951,11 @@ const products = [
   "category": "Мотобуры, оснастка",
   "spec": "Объём дв. 52.8 см3, Ном. вых. мощность - 1.9 kw, шнек 400 об/мин, топл.бак 0,9л, Прорезиненные рукоятки, Двойной воздушный фильтр, Стальные почвенные шнеки диаметром 100, 150, 200 ммДлина 800 мм*Удлинители шнека 500 и 1000 мм, Предназначение, Для строительства, для бурения лунок, посадки растений, отбора проб грунта.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/287.webp",
   "attrs": {
    "tool": "Мотобур"
-  }
+  },
+  "imageSource": "https://villtec.ru/stroitelnye-instrumenty/motobury/motobury-benzinovye/motobur-benzinovyj-villartec-d-532"
  },
  {
   "id": 288,
@@ -4030,14 +4154,15 @@ const products = [
   "category": "Генераторы инверторные",
   "spec": "Двигатель 305см3 с датчиком уровня масла, 230 В/50 Гц, ном/макс мощность 6/6,5 кВт, топл. бак 17 л, объем масла 0.8 л, вес 40 кг, розетки 1х230/16А; 1х230/32А, выход 12 В, тип запуска- ручной/электрический стартер, выход ATS, дисплей 3в1, транспортировочный комплект, блок+порт для ЗУ",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/302.webp",
   "attrs": {
    "watts": "6000",
    "engine": "305",
    "weight": "40",
    "powerType": "Бензиновый",
    "tool": "Генератор"
-  }
+  },
+  "imageSource": "https://gardengear.ru/catalog/benzinovye_generatory_invertornye/benzinovyy_generator_invertornyy_villartec_gi608_prc_305_sm3_elektrostarter_6_0_6_5_kvt_razyem_ats_1/accessory/"
  },
  {
   "id": 303,
@@ -4191,11 +4316,12 @@ const products = [
   "category": "Генераторы классические",
   "spec": "Блок автоматического запуска генератора для однофазной сети 220В для моделей (GG6300EBC/ 7300EBC/ 8300EBC/ 9300EBC/GG M8200CEW). Подходит только для однофазной сети. 10кВт.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/313.webp",
   "attrs": {
    "watts": "10000",
    "tool": "Блок"
-  }
+  },
+  "imageSource": "https://villtec.ru/generatory/bloki-avtomatiki/blok-avtomaticheskogo-zapuska-generatora-dlya-odnofaznoj-seti-220v-10-kvt-villartec-5021020000v"
  },
  {
   "id": 314,
@@ -4205,12 +4331,13 @@ const products = [
   "category": "Генераторы классические",
   "spec": "220 В 50 Гц, номинальная мощность: 2,0 кВт, Максимальная мощность: 2,2 кВт, выход 12 В постоянного тока, две розетки европейского стандарта (2*16A), оранжевая рама, черный металический топливный бак 15 л, ручной запуск, встроенный AVR блок, LED-дисплей (3 в 1)..",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/314.webp",
   "attrs": {
    "watts": "2200",
    "powerType": "Бензиновый",
    "tool": "Генератор"
-  }
+  },
+  "imageSource": "https://villtec.ru/generatory/klassicheskie-generatory/generator-benzinovyj-villartec-ggm-2700"
  },
  {
   "id": 315,
@@ -4254,14 +4381,15 @@ const products = [
   "category": "Генераторы классические",
   "spec": "Двигатель 208 см3 с датчиком уровня масла; 220 В/50 Гц; обмотка альтернатора - аллюминий; номинальная/максимальная мощность: 2,6/3,0 кВт; ручной стартер; выход 12 В постоянного тока; розетки ЕС - 2*230/16A; цифровой дисплей 3в1; черный пластиковый топливный бак 15 л., масляный бак 0,6 л., транспортировочный комплект (колеса+рукоятки), вес 47,6 кг.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/317.webp",
   "attrs": {
    "watts": "3400",
    "engine": "208",
    "weight": "47.6",
    "powerType": "Бензиновый",
    "tool": "Генератор"
-  }
+  },
+  "imageSource": "https://villtec.ru/generatory/klassicheskie-generatory/generator-villartec-gg-3400w"
  },
  {
   "id": 318,
@@ -4424,14 +4552,15 @@ const products = [
   "category": "Генераторы классические",
   "spec": "Двигатель 389 см3 с датчиком уровня масла; 220 В/50 Гц; обмотка альтернатора - медь; номинальная/максимальная мощность: 5,0/5,5 кВт; ручной стартер; выход 12 В постоянного тока; розетки ЕС - 1х230/16А; 1х230/32А; мультиметр; металлический топливный бак 25 л., масляный бак 1,1 л. вес 78 кг.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/327.webp",
   "attrs": {
    "watts": "5500",
    "engine": "389",
    "weight": "78",
    "powerType": "Бензиновый",
    "tool": "Генератор"
-  }
+  },
+  "imageSource": "https://villtec.ru/generatory/klassicheskie-generatory/generator-villartec-ggm-6200s"
  },
  {
   "id": 328,
@@ -4475,8 +4604,9 @@ const products = [
   "category": "Генераторы классические",
   "spec": "Комплект колеса и рукоятка для моделей 2800, 3400, 4000",
   "unit": "шт.",
-  "image": "",
-  "attrs": {}
+  "image": "assets/villartec/330.webp",
+  "attrs": {},
+  "imageSource": "https://villtec.ru/generatory/komplekt-kolesa-i-rukoyatka-dlya-modelej-2800-3400-4000"
  },
  {
   "id": 331,
@@ -4508,13 +4638,14 @@ const products = [
   "category": "Двигатели",
   "spec": "Двигатель бензиновый GEH210 - горизонтальный вал (шпонка), 212 см3, мощность 7 л.с., топливный бак 3,9 л, масляный бак 0,55 л, вес 18 кг.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/334.webp",
   "attrs": {
    "engine": "212",
    "weight": "18",
    "powerType": "Бензиновый",
    "tool": "Двигатель"
-  }
+  },
+  "imageSource": "https://villartec.su/products/dvigatel-gorizontalniy-villartec-geh210"
  },
  {
   "id": 335,
@@ -4540,14 +4671,15 @@ const products = [
   "category": "Двигатели",
   "spec": "Двигатель бензиновый GEV145- вертикальный вал (шпонка), 144 см3, мощность 2.5 кВт/3600об.в мин, топливный бак 0,8 л, масляный бак 0,5 л, вес 8,3 кг.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/336.webp",
   "attrs": {
    "watts": "2500",
    "engine": "144",
    "weight": "8.3",
    "powerType": "Бензиновый",
    "tool": "Двигатель"
-  }
+  },
+  "imageSource": "https://villartec.su/products/dvigatel-vertikalniy-villartec-gev145"
  },
  {
   "id": 337,
@@ -4752,13 +4884,14 @@ const products = [
   "category": "Подметальные машины",
   "spec": "Ширина очистки 1000 мм.Высота впуска 350 мм.Колёса 13х9 Передачи 3 вперёд 1 назад Двиг.Max.Power:3,6 kW/ 6 л.с.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/354.webp",
   "attrs": {
    "watts": "3600",
    "engine": "173",
    "powerType": "Бензиновый",
    "tool": "Подметальная"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/podmetalnye-mashiny/benzinovye-podmetalnye-mashiny/podmetatelnaya-mashina-villartec-s-50100"
  },
  {
   "id": 355,
@@ -4768,12 +4901,13 @@ const products = [
   "category": "Подметальные машины",
   "spec": "7л.с. Передачи 5 вперёд /2 назад Ширина очистки 800 мм Высота впуска 345 мм",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/355.webp",
   "attrs": {
    "engine": "212",
    "powerType": "Бензиновый",
    "tool": "Подметальная"
-  }
+  },
+  "imageSource": "https://villar-shop.ru/product/podmetalnaya-mashina-benzinovaya-villartec-s7080e/"
  },
  {
   "id": 356,
@@ -4841,10 +4975,11 @@ const products = [
   "category": "Подметальные машины",
   "spec": "Щетка подметальная S50100",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/360.webp",
   "attrs": {
    "tool": "Щетка"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/aksessuary/schetka-villartec-dlya-s50100"
  },
  {
   "id": 361,
@@ -4883,13 +5018,14 @@ const products = [
   "category": "Снегоуборщики бензиновые",
   "spec": "ГУСЕНИЦЫ, Двигатель зимн. VILLARTEC 220 см3 (8 л.с), Захват 663 x 510 мм, Разбл-ка дифф-ла,передачи: 6 вперед 2 назад, Электро-запуск, Управление желобом с панели, LED-фара, Подогрев рукояток",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/364.webp",
   "attrs": {
    "engine": "220",
    "powerType": "Бензиновый",
    "reach": "66.3",
    "tool": "Снегоуборщик"
-  }
+  },
+  "imageSource": "https://drovosek-profi.ru/product/1117860100%2F1117860000?from=hits"
  },
  {
   "id": 365,
@@ -4899,13 +5035,14 @@ const products = [
   "category": "Снегоуборщики бензиновые",
   "spec": "Двигатель Loncin 302 см3 (11 л.с) ЭлетроСтарт Ширина очистки 764 мм.Колёса",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/365.webp",
   "attrs": {
    "engine": "302",
    "powerType": "Бензиновый",
    "reach": "76.4",
    "tool": "Снегоуборщик"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/vsyo-dlya-sada/snegouborschiki-benzinovye-/poluprofessionalnye-snegouborschiki-/snegouborschik-villartec-wb-1176e-da-wb1176e"
  },
  {
   "id": 366,
@@ -4931,13 +5068,14 @@ const products = [
   "category": "Снегоуборщики бензиновые",
   "spec": "Двигатель Loncin 375 см3 (13л.с) ЭлетроСтарт Ширина очистки 868 мм.Колёса",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/367.webp",
   "attrs": {
    "engine": "375",
    "powerType": "Бензиновый",
    "reach": "86.8",
    "tool": "Снегоуборщик"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/vsyo-dlya-sada/snegouborschiki-benzinovye-/professionalnye-snegouborschiki-/snegouborschik-villartec-wb-1387e-da"
  },
  {
   "id": 368,
@@ -4963,13 +5101,14 @@ const products = [
   "category": "Снегоуборщики бензиновые",
   "spec": "Двигатель Loncin 420 см3 (15л.с) ЭлетроСтарт Ширина очистки 1078 мм.Колёса",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/369.webp",
   "attrs": {
    "engine": "420",
    "powerType": "Бензиновый",
    "reach": "107.8",
    "tool": "Снегоуборщик"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/vsyo-dlya-sada/snegouborschiki-benzinovye-/professionalnye-snegouborschiki-/snegouborschik-villartec-wb1510e"
  },
  {
   "id": 370,
@@ -4979,13 +5118,14 @@ const products = [
   "category": "Снегоуборщики бензиновые",
   "spec": "Двигатель Zongshen 196 см3 (5.5 л.с) Электростарт Ширина очистки 610 мм.Колёса",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/370.webp",
   "attrs": {
    "engine": "196",
    "powerType": "Бензиновый",
    "reach": "61",
    "tool": "Снегоуборщик"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/vsyo-dlya-sada/snegouborschiki-benzinovye-/bytovye-snegouborschiki-/snegouborschik-villartec-wb5561e"
  },
  {
   "id": 371,
@@ -5011,13 +5151,14 @@ const products = [
   "category": "Снегоуборщики бензиновые",
   "spec": "Черно-серый; Двигатель дв. LONCIN 7,0л.с. передачи 4/2 Ширина очистки 560 мм",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/372.webp",
   "attrs": {
    "engine": "212",
    "powerType": "Бензиновый",
    "reach": "56",
    "tool": "Снегоуборщик"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/vsyo-dlya-sada/snegouborschiki-benzinovye-/bytovye-snegouborschiki-/snegouborschik-villartec-wb-7056"
  },
  {
   "id": 373,
@@ -5027,13 +5168,14 @@ const products = [
   "category": "Снегоуборщики бензиновые",
   "spec": "Двигатель Loncin 252 см3 (9л.с) ЭлектроСтартШирина очистки 711 мм.Колёса 16х4.80-8",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/373.webp",
   "attrs": {
    "engine": "252",
    "powerType": "Бензиновый",
    "reach": "71.1",
    "tool": "Снегоуборщик"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/vsyo-dlya-sada/snegouborschiki-benzinovye-/poluprofessionalnye-snegouborschiki-/snegouborschik-villartec-wb-9071e-wb9071e-dh"
  },
  {
   "id": 374,
@@ -5106,12 +5248,13 @@ const products = [
   "category": "Снегоуборщики бензиновые",
   "spec": "WB1176E(DA) Loncin 302 см3 (11 л.с) Эл.ст. 6/2 764 мм.16*6.5.0-8",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/378.webp",
   "attrs": {
    "engine": "302",
    "powerType": "Бензиновый",
    "tool": "Снегоуборщик"
-  }
+  },
+  "imageSource": "https://villartec.su/products/snegouborschik-benzinoviy-villartec-wb-g-118-a"
  },
  {
   "id": 379,
@@ -5137,13 +5280,14 @@ const products = [
   "category": "Снегоуборщики бензиновые",
   "spec": "Двигатель Loncin 375 см3 (13л.с) ЭлетроСтарт Ширина очистки 868 мм.Колёса 16х4.80-8",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/380.webp",
   "attrs": {
    "engine": "375",
    "powerType": "Бензиновый",
    "reach": "86.8",
    "tool": "Снегоуборщик"
-  }
+  },
+  "imageSource": "https://villartec.su/products/snegouborschik-benzinoviy-villartec-wb-g-139a"
  },
  {
   "id": 381,
@@ -5305,13 +5449,14 @@ const products = [
   "category": "Снегоубощики электрические и аккумуляторные",
   "spec": "Комплект: лопата акку + 1АКБ 40В / 2Ач и ЗУ, БЕСЩЕТОЧНЫЙ мотор, Ширина очистки 330 мм Акку 40М Мотор 1200W",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/393.webp",
   "attrs": {
    "watts": "1200",
    "powerType": "Аккумуляторный",
    "reach": "33",
    "tool": "Лопата"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatornye-snegouborschiki-40v/akkumulyatornyj-snegouborschik-villartec-wa-4030-set2"
  },
  {
   "id": 394,
@@ -5321,13 +5466,14 @@ const products = [
   "category": "Снегоубощики электрические и аккумуляторные",
   "spec": "Комплект: лопата акку + 1АКБ 40В / 5Ач и ЗУ быстрое, БЕСЩЕТОЧНЫЙ мотор, Ширина очистки 330 мм Акку 40М Мотор 1200W",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/394.webp",
   "attrs": {
    "watts": "1200",
    "powerType": "Аккумуляторный",
    "reach": "33",
    "tool": "Лопата"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatornye-snegouborschiki-40v/lopata-snegouborochnaya-akkumulyatornaya-villartec-wa4030-set-akb-am402-plus-zu-ac405"
  },
  {
   "id": 395,
@@ -5337,13 +5483,14 @@ const products = [
   "category": "Снегоубощики электрические и аккумуляторные",
   "spec": "Комплект: лопата акку + 1АКБ 40В / 5Ач и ЗУ, БЕСЩЕТОЧНЫЙ мотор, Ширина очистки 330 мм Акку 40М Мотор 1200W",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/395.webp",
   "attrs": {
    "watts": "1200",
    "powerType": "Аккумуляторный",
    "reach": "33",
    "tool": "Лопата"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatornye-snegouborschiki-40v/akkumulyatornyj-snegouborschik-villartec-wa-4030-set5"
  },
  {
   "id": 396,
@@ -5369,12 +5516,13 @@ const products = [
   "category": "Снегоубощики электрические и аккумуляторные",
   "spec": "Акку 40В, Мотор 1200W, Ширина захвата 290 мм. Мощный бесщеточный двигатель позволяет отбрасывать снег на расстояние до 5 м¶Шнек не трескается и не колется на морозе, так как изготовлен из высокопрочного полиэтилена HDPE. Без АКБ иЗУ. Идеально подходит для тротуаров, подъездных путей и террас. Крутящий момент 0,31Nm",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/397.webp",
   "attrs": {
    "watts": "1000",
    "powerType": "Аккумуляторный",
    "tool": "Лопата"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatornye-snegouborschiki-40v/akkumulyatornyj-snegouborschik-villartec-wa-4030"
  },
  {
   "id": 398,
@@ -5400,13 +5548,14 @@ const products = [
   "category": "Снегоубощики электрические и аккумуляторные",
   "spec": "Комплект: снежник акку + 1АКБ 40В / 5Ач и ЗУ, БЕСЩЕТОЧНЫЙ мотор, Ширина очистки 510 мм Акку 40V два активных порта для акку",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/399.webp",
   "attrs": {
    "watts": "1300",
    "powerType": "Аккумуляторный",
    "reach": "51",
    "tool": "Снегоуборщик"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatornye-snegouborschiki-40v/akkumulyatornyj-snegouborschik-villartec-wa-4051-set5"
  },
  {
   "id": 400,
@@ -5416,13 +5565,14 @@ const products = [
   "category": "Снегоубощики электрические и аккумуляторные",
   "spec": "Комплект: снежник акку + 1АКБ 40В / 5Ач и ЗУ быстрое, БЕСЩЕТОЧНЫЙ мотор, Ширина очистки 510 мм Акку 40V два активных порта для акку",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/400.webp",
   "attrs": {
    "watts": "1300",
    "powerType": "Аккумуляторный",
    "reach": "51",
    "tool": "Снегоуборщик"
-  }
+  },
+  "imageSource": "https://villar-shop.ru/product/snegouborshchik-akkumulyatornyy-villartec-wa4051-set-am405-ac405-b-shch-1300vt/"
  },
  {
   "id": 401,
@@ -5432,13 +5582,14 @@ const products = [
   "category": "Снегоубощики электрические и аккумуляторные",
   "spec": "Комплект: снежник акку + 1АКБ 40В / 8Ач и ЗУ, БЕСЩЕТОЧНЫЙ мотор, Ширина очистки 510 мм Акку 40V два активных порта для акку",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/401.webp",
   "attrs": {
    "watts": "1300",
    "powerType": "Аккумуляторный",
    "reach": "51",
    "tool": "Снегоуборщик"
-  }
+  },
+  "imageSource": "https://villar-shop.ru/product/snegouborshchik-akkumulyatornyy-villartec-wa4051-set-akk-am408-zu-ac402/"
  },
  {
   "id": 402,
@@ -5448,12 +5599,13 @@ const products = [
   "category": "Снегоубощики электрические и аккумуляторные",
   "spec": "Акку 40V, БЕСЩЕТОЧНЫЙ, два активных порта для акку , одна активная одна для хранения. Ширина захвата 51 см, Дальность выброса до 8 м, Направление выброса регулируется рычагом, Регулировка угла выброса выставляется в ручную. Светодиодная фара. Резиновый шнек на стальном каркасе не повреждает поверхности, даже такие, как террасная доска.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/402.webp",
   "attrs": {
    "watts": "1300",
    "powerType": "Аккумуляторный",
    "tool": "Снегоуборщик"
-  }
+  },
+  "imageSource": "https://villtec.ru/akkumulyatornaya-tehnika/akkumulyatornaya-tehnika-40-volt/akkumulyatornye-snegouborschiki-40v/akkumulyatornyj-snegouborschik-villartec-wa-4051"
  },
  {
   "id": 403,
@@ -5494,12 +5646,13 @@ const products = [
   "category": "Бухты",
   "spec": "аналог STIHL 63PМ",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/407.webp",
   "attrs": {
    "pitch": "3/8",
    "gauge": "1.3",
    "tool": "Цепной"
-  }
+  },
+  "imageSource": "https://villartec.su/products/tsepnoy-remen-villartec-91pm-3-8-1-3"
  },
  {
   "id": 408,
@@ -5565,12 +5718,13 @@ const products = [
   "category": "Бухты",
   "spec": "аналог STIHL 71 PM3",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/412.webp",
   "attrs": {
    "pitch": "1/4",
    "gauge": "1.1",
    "tool": "Цепной"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/pilnaya-garnitura-1/pilnye-cepi/cep-dlya-pily-villartec-40pm-buhta-cepi-1-4-043-1-1mm-2392-zv-261007102392"
  },
  {
   "id": 413,
@@ -5734,7 +5888,7 @@ const products = [
   "category": "Цепи",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/425.webp",
   "pitch": "0.325",
   "gauge": "1.3",
   "links": "64",
@@ -5742,7 +5896,8 @@ const products = [
    "pitch": "0.325",
    "links": "64",
    "gauge": "1.3"
-  }
+  },
+  "imageSource": "https://villartec-shop.ru/product-villartec/cep-villartec-20s-64-zv-0-325-1-3-mm/"
  },
  {
   "id": 426,
@@ -5878,7 +6033,7 @@ const products = [
   "category": "Цепи",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/433.webp",
   "pitch": "0.325",
   "gauge": "1.5",
   "links": "72",
@@ -5886,7 +6041,8 @@ const products = [
    "pitch": "0.325",
    "links": "72",
    "gauge": "1.5"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/pilnaya-garnitura-1/pilnye-cepi/cep-dlya-pily-villartec-21s-72-zvenev-0-325-1-5-mm-261002500072"
  },
  {
   "id": 434,
@@ -5896,7 +6052,7 @@ const products = [
   "category": "Цепи",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/434.webp",
   "pitch": "0.325",
   "gauge": "1.5",
   "links": "76",
@@ -5904,7 +6060,8 @@ const products = [
    "pitch": "0.325",
    "links": "76",
    "gauge": "1.5"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/pilnaya-garnitura-1/pilnye-cepi/cep-dlya-pily-villartec-21s-76-zvenev-0-325-1-5-mm-261002500076"
  },
  {
   "id": 435,
@@ -6004,7 +6161,7 @@ const products = [
   "category": "Цепи",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/440.webp",
   "pitch": "0.325",
   "gauge": "1.6",
   "links": "62",
@@ -6012,7 +6169,8 @@ const products = [
    "pitch": "0.325",
    "links": "62",
    "gauge": "1.6"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/pilnaya-garnitura-1/pilnye-cepi/pilnaya-cep-villartec-22s-62-zv-0-325-1-6-mm"
  },
  {
   "id": 441,
@@ -6040,7 +6198,7 @@ const products = [
   "category": "Цепи",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/442.webp",
   "pitch": "0.325",
   "gauge": "1.6",
   "links": "68",
@@ -6048,7 +6206,8 @@ const products = [
    "pitch": "0.325",
    "links": "68",
    "gauge": "1.6"
-  }
+  },
+  "imageSource": "https://tdsila.ru/product/cep-pil-naa-325-1-6-68zv-22s-villartec-code-275002"
  },
  {
   "id": 443,
@@ -6166,7 +6325,7 @@ const products = [
   "category": "Цепи",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/450.webp",
   "pitch": "0.404",
   "gauge": "1.6",
   "links": "78",
@@ -6174,7 +6333,8 @@ const products = [
    "pitch": "0.404",
    "links": "78",
    "gauge": "1.6"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/pilnaya-garnitura-1/pilnye-cepi/cep-59s-78-zv-0-404-1-6-20-villartec"
  },
  {
   "id": 451,
@@ -6184,7 +6344,7 @@ const products = [
   "category": "Цепи",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/451.webp",
   "pitch": "0.404",
   "gauge": "1.6",
   "links": "84",
@@ -6192,7 +6352,8 @@ const products = [
    "pitch": "0.404",
    "links": "84",
    "gauge": "1.6"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/pilnaya-garnitura-1/pilnye-cepi/cep-59s-84-zv-0-404-1-6-20-villartec"
  },
  {
   "id": 453,
@@ -6274,7 +6435,7 @@ const products = [
   "category": "Цепи",
   "spec": "для SA20M",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/457.webp",
   "pitch": "0.30",
   "gauge": "1.1",
   "links": "27",
@@ -6282,7 +6443,8 @@ const products = [
    "pitch": "0.30",
    "links": "27",
    "gauge": "1.1"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/pilnaya-garnitura-1/pilnye-cepi/cep-30ps-27-zv-030-p-1-1-villartec"
  },
  {
   "id": 459,
@@ -6292,7 +6454,7 @@ const products = [
   "category": "Цепи",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/459.webp",
   "pitch": "1/4",
   "gauge": "1.1",
   "links": "26",
@@ -6300,7 +6462,8 @@ const products = [
    "pitch": "1/4",
    "links": "26",
    "gauge": "1.1"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/pilnaya-garnitura-1/pilnye-cepi/cep-dlya-pily-villartec-40pm-26-zv-1-4-1-1-mm"
  },
  {
   "id": 460,
@@ -6382,7 +6545,7 @@ const products = [
   "category": "Цепи",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/464.webp",
   "pitch": "1/4",
   "gauge": "1.1",
   "links": "37",
@@ -6390,7 +6553,8 @@ const products = [
    "pitch": "1/4",
    "links": "37",
    "gauge": "1.1"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/pilnaya-garnitura-1/pilnye-cepi/cep-dlya-pily-villartec-40pm-37-zvenev-1-4-1-1-mm-261007100037"
  },
  {
   "id": 465,
@@ -6436,7 +6600,7 @@ const products = [
   "category": "Цепи",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/467.webp",
   "pitch": "1/4",
   "gauge": "1.1",
   "links": "45",
@@ -6444,7 +6608,8 @@ const products = [
    "pitch": "1/4",
    "links": "45",
    "gauge": "1.1"
-  }
+  },
+  "imageSource": "https://amurskaya-oblast.rosindustry.pro/product/promoborudovanie/cat-10010/rashodnye-materialy-i-prinadlezhnosti-dlja-s/aksessuary-i-rashodnye-materialy-dlja-tsepny/tsepi-dlja-benzopil/tsep-dlja-pily-villartec-40pm-45-zv-14-11-mm/"
  },
  {
   "id": 468,
@@ -6544,7 +6709,7 @@ const products = [
   "category": "Цепи",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/473.webp",
   "pitch": "1/4",
   "gauge": "1.1",
   "links": "65",
@@ -6552,7 +6717,8 @@ const products = [
    "pitch": "1/4",
    "links": "65",
    "gauge": "1.1"
-  }
+  },
+  "imageSource": "https://villartec.su/products/tsep-40pm-65-zv-1-4-p-1-1-12-villartec"
  },
  {
   "id": 474,
@@ -6598,7 +6764,7 @@ const products = [
   "category": "Цепи",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/477.webp",
   "pitch": "3/8",
   "gauge": "1.1",
   "links": "27",
@@ -6606,7 +6772,8 @@ const products = [
    "pitch": "3/8",
    "links": "27",
    "gauge": "1.1"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/pilnaya-garnitura-1/pilnye-cepi/cep-dlya-pily-villartec-90pm-27-zv-3-8-1-1-mm"
  },
  {
   "id": 478,
@@ -6778,7 +6945,7 @@ const products = [
   "category": "Цепи",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/488.webp",
   "pitch": "3/8",
   "gauge": "1.3",
   "links": "50",
@@ -6786,7 +6953,8 @@ const products = [
    "pitch": "3/8",
    "links": "50",
    "gauge": "1.3"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/pilnaya-garnitura-1/pilnye-cepi/cep-91pm-50-zv-3-8-p-1-3-14-villartec"
  },
  {
   "id": 489,
@@ -6796,7 +6964,7 @@ const products = [
   "category": "Цепи",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/489.webp",
   "pitch": "3/8",
   "gauge": "1.3",
   "links": "33",
@@ -6804,7 +6972,8 @@ const products = [
    "pitch": "3/8",
    "links": "33",
    "gauge": "1.3"
-  }
+  },
+  "imageSource": "https://villartec.su/products/tsep-91pm-33-zv-3-8-p-1-3-8-villartec"
  },
  {
   "id": 490,
@@ -6814,7 +6983,7 @@ const products = [
   "category": "Цепи",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/490.webp",
   "pitch": "3/8",
   "gauge": "1.3",
   "links": "40",
@@ -6822,7 +6991,8 @@ const products = [
    "pitch": "3/8",
    "links": "40",
    "gauge": "1.3"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/pilnaya-garnitura-1/pilnye-cepi/cep-91pm-40-zv-3-8-p-1-3-12-villartec"
  },
  {
   "id": 491,
@@ -7156,7 +7326,7 @@ const products = [
   "category": "Цепи",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/509.webp",
   "pitch": "3/8",
   "gauge": "1.3",
   "links": "72",
@@ -7164,7 +7334,8 @@ const products = [
    "pitch": "3/8",
    "links": "72",
    "gauge": "1.3"
-  }
+  },
+  "imageSource": "https://usole-sibirskoe.rosindustry.pro/product/promoborudovanie/cat-10010/rashodnye-materialy-i-prinadlezhnosti-dlja-s/aksessuary-i-rashodnye-materialy-dlja-tsepny/tsepi-dlja-benzopil/tsep-dlja-pily-villartec-91pm-72-zvenev-38-1/"
  },
  {
   "id": 510,
@@ -7318,7 +7489,7 @@ const products = [
   "category": "Цепи",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/518.webp",
   "pitch": "3/8",
   "gauge": "1.3",
   "links": "44",
@@ -7326,7 +7497,8 @@ const products = [
    "pitch": "3/8",
    "links": "44",
    "gauge": "1.3"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/pilnaya-garnitura-1/pilnye-cepi/pilnaya-cep-villartec-91ps-44-zv-3-8-p-1-3-mm-12-full-chisel"
  },
  {
   "id": 519,
@@ -7534,7 +7706,7 @@ const products = [
   "category": "Цепи",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/533.webp",
   "pitch": "3/8",
   "gauge": "1.5",
   "links": "56",
@@ -7542,7 +7714,8 @@ const products = [
    "pitch": "3/8",
    "links": "56",
    "gauge": "1.5"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/pilnaya-garnitura-1/pilnye-cepi/cep-dlya-pily-villartec-73s-56-zvenev-3-8-1-5-mm-261003500056"
  },
  {
   "id": 534,
@@ -7840,7 +8013,7 @@ const products = [
   "category": "Цепи",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/550.webp",
   "pitch": "3/8",
   "gauge": "1.6",
   "links": "72",
@@ -7848,7 +8021,8 @@ const products = [
    "pitch": "3/8",
    "links": "72",
    "gauge": "1.6"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/pilnaya-garnitura-1/pilnye-cepi/pilnaya-cep-villartec-75s-72-zv-3-8-1-6-mm"
  },
  {
   "id": 551,
@@ -7912,7 +8086,7 @@ const products = [
   "category": "Цепи",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/554.webp",
   "pitch": "3/8",
   "gauge": "1.6",
   "links": "66",
@@ -7920,7 +8094,8 @@ const products = [
    "pitch": "3/8",
    "links": "66",
    "gauge": "1.6"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/pilnaya-garnitura-1/pilnye-cepi/cep-dlya-pily-villartec-75s-66-zvenev-3-8-1-6-mm-261003600066"
  },
  {
   "id": 555,
@@ -7984,7 +8159,7 @@ const products = [
   "category": "Цепи",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/559.webp",
   "pitch": "3/8",
   "gauge": "1.3",
   "links": "40",
@@ -7992,7 +8167,8 @@ const products = [
    "pitch": "3/8",
    "links": "40",
    "gauge": "1.3"
-  }
+  },
+  "imageSource": "https://www.imperiatools.ru/product/cep-72pmx-40-zv-3-8-1-3-12-villartec"
  },
  {
   "id": 560,
@@ -8235,14 +8411,15 @@ const products = [
   "category": "Шины",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/574.webp",
   "attrs": {
    "pitch": "3/8",
    "gauge": "1.3",
    "links": "40",
    "barLength": "25",
    "tool": "Шина"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/pilnaya-garnitura-1/napravlyayuschie-shiny/pilnaya-shina-villartec-25-sm-10-1-3-mm-3-8-40-zv"
  },
  {
   "id": 575,
@@ -8320,14 +8497,15 @@ const products = [
   "category": "Шины",
   "spec": "хвостовик К095 Для HUSQVARNA, Jonsered, Makita, Partner ...",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/579.webp",
   "attrs": {
    "pitch": "0.325",
    "gauge": "1.5",
    "links": "56",
    "barLength": "33",
    "tool": "Шина"
-  }
+  },
+  "imageSource": "https://rebase-union.ru/catalog/raskhodka_krepezh_spetsodezhda/raskhodnye_materialy/dlya_sadovoy_tekhniki/dlya_benzopil_i_elektropil/shiny/9173625/"
  },
  {
   "id": 580,
@@ -8354,14 +8532,15 @@ const products = [
   "category": "Шины",
   "spec": "хвостовик STIHL -для MS 170/MS180/MS250",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/581.webp",
   "attrs": {
    "pitch": "3/8",
    "gauge": "1.1",
    "links": "50",
    "barLength": "35",
    "tool": "Шина"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/pilnaya-garnitura-1/napravlyayuschie-shiny/pilnaya-shina-villartec-35-sm-14-1-1-mm-3-8-p-50-zv"
  },
  {
   "id": 582,
@@ -8371,14 +8550,15 @@ const products = [
   "category": "Шины",
   "spec": "ХВОСТОВИК А041 подходит для пил VILLARTEC SA40/40T;HUSQVARNA ;JONSERED; MAKITA",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/582.webp",
   "attrs": {
    "pitch": "3/8",
    "gauge": "1.1",
    "links": "52",
    "barLength": "35",
    "tool": "Шина"
-  }
+  },
+  "imageSource": "https://villartec.su/products/shina-napravlyayuschaya-villartec-14-35-sm-3-8-1-1-52-zv"
  },
  {
   "id": 583,
@@ -8422,14 +8602,15 @@ const products = [
   "category": "Шины",
   "spec": "Хвостовик А041 - VILLARTEC SB 301/401/421/1961",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/585.webp",
   "attrs": {
    "pitch": "3/8",
    "gauge": "1.3",
    "links": "52",
    "barLength": "35",
    "tool": "Шина"
-  }
+  },
+  "imageSource": "https://villartec.su/products/shina-villartec-14-35-sm-3-8p-1-3-52-zv"
  },
  {
   "id": 586,
@@ -8456,14 +8637,15 @@ const products = [
   "category": "Шины",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/587.webp",
   "attrs": {
    "pitch": "0.325",
    "gauge": "1.5",
    "links": "64",
    "barLength": "37",
    "tool": "Шина"
-  }
+  },
+  "imageSource": "https://villartec.su/products/shina-napravlyayuschaya-villartec-15-37-sm-0-325-1-5-64-zv"
  },
  {
   "id": 588,
@@ -8473,14 +8655,15 @@ const products = [
   "category": "Шины",
   "spec": "хвостовик STIHL -STIHL MS260/261/271",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/588.webp",
   "attrs": {
    "pitch": "0.325",
    "gauge": "1.6",
    "links": "62",
    "barLength": "37",
    "tool": "Шина"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/pilnaya-garnitura-1/napravlyayuschie-shiny/shina-villartec-15-37-sm-0-325-1-6-62-zv"
  },
  {
   "id": 589,
@@ -8524,14 +8707,15 @@ const products = [
   "category": "Шины",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/591.webp",
   "attrs": {
    "pitch": "0.325",
    "gauge": "1.5",
    "links": "66",
    "barLength": "40",
    "tool": "Шина"
-  }
+  },
+  "imageSource": "https://villartec.su/products/shina-villartec-16-40-sm-0-325-1-5-66-zv"
  },
  {
   "id": 592,
@@ -8558,14 +8742,15 @@ const products = [
   "category": "Шины",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/593.webp",
   "attrs": {
    "pitch": "3/8",
    "gauge": "1.6",
    "links": "60",
    "barLength": "40",
    "tool": "Шина"
-  }
+  },
+  "imageSource": "https://villartec.su/products/shina-napravlyayuschaya-villartec-16-40-sm-3-8-1-6-60-zv"
  },
  {
   "id": 594,
@@ -8609,14 +8794,15 @@ const products = [
   "category": "Шины",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/596.webp",
   "attrs": {
    "pitch": "3/8",
    "gauge": "1.3",
    "links": "56",
    "barLength": "40",
    "tool": "Шина"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/pilnaya-garnitura-1/napravlyayuschie-shiny/shina-villartec-16-40-sm-3-8p-1-3-56-zv"
  },
  {
   "id": 597,
@@ -8626,14 +8812,15 @@ const products = [
   "category": "Шины",
   "spec": "VILLARTEC SB 501/551/561/581",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/597.webp",
   "attrs": {
    "pitch": "3/8",
    "gauge": "1.3",
    "links": "57",
    "barLength": "40",
    "tool": "Шина"
-  }
+  },
+  "imageSource": "https://villartec.su/products/shina-villartec-16-40-sm-3-8p-1-3-57-zv"
  },
  {
   "id": 598,
@@ -8643,14 +8830,15 @@ const products = [
   "category": "Шины",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/598.webp",
   "attrs": {
    "pitch": "3/8",
    "gauge": "1.5",
    "links": "68",
    "barLength": "37",
    "tool": "Шина"
-  }
+  },
+  "imageSource": "https://villartec.su/products/shina-villartec-18-37-sm-3-8-1-5-68-zv"
  },
  {
   "id": 599,
@@ -8660,14 +8848,15 @@ const products = [
   "category": "Шины",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/599.webp",
   "attrs": {
    "pitch": "0.325",
    "gauge": "1.5",
    "links": "72",
    "barLength": "45",
    "tool": "Шина"
-  }
+  },
+  "imageSource": "https://villartec.su/products/shina-villartec-18-45-sm-0-325-1-5-72-zv"
  },
  {
   "id": 600,
@@ -8677,14 +8866,15 @@ const products = [
   "category": "Шины",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/600.webp",
   "attrs": {
    "pitch": "3/8",
    "gauge": "1.5",
    "links": "68",
    "barLength": "45",
    "tool": "Шина"
-  }
+  },
+  "imageSource": "https://villartec.su/products/shina-villartec-18-45-sm-3-8-1-5-68-zv"
  },
  {
   "id": 601,
@@ -8694,14 +8884,15 @@ const products = [
   "category": "Шины",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/601.webp",
   "attrs": {
    "pitch": "3/8",
    "gauge": "1.6",
    "links": "66",
    "barLength": "45",
    "tool": "Шина"
-  }
+  },
+  "imageSource": "https://rebase-union.ru/catalog/raskhodka_krepezh_spetsodezhda/raskhodnye_materialy/dlya_sadovoy_tekhniki/dlya_benzopil_i_elektropil/shiny/9353379/"
  },
  {
   "id": 602,
@@ -8810,10 +9001,11 @@ const products = [
   "category": "Масло моторное",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/609.webp",
   "attrs": {
    "tool": "Всесезонное"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/motornye-i-adgezionnye-masla/maslo-adgezionnoe-vsesezonnoe-villartec-forester-5-l"
  },
  {
   "id": 610,
@@ -8878,11 +9070,12 @@ const products = [
   "category": "Масло моторное",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/614.webp",
   "attrs": {
    "volume": "0.6",
    "tool": "Масло"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/motornye-i-adgezionnye-masla/maslo-motornoe-villartec-4t-garden-sae-w30-0-6l"
  },
  {
   "id": 615,
@@ -8920,11 +9113,12 @@ const products = [
   "category": "Масло моторное",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/617.webp",
   "attrs": {
    "volume": "1",
    "tool": "Масло"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/motornye-i-adgezionnye-masla/maslo-transmissionnoe-villartec-80w85-gl-4-1l-vilto80w851m"
  },
  {
   "id": 618,
@@ -9030,11 +9224,12 @@ const products = [
   "category": "Канистры-Футляры",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/627.webp",
   "attrs": {
    "volume": "5",
    "tool": "Канистра"
-  }
+  },
+  "imageSource": "https://villar-shop.ru/product/kanistra-5l-villartec/"
  },
  {
   "id": 628,
@@ -9071,10 +9266,11 @@ const products = [
   "category": "Канистры-Футляры",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/630.webp",
   "attrs": {
    "tool": "Стакан"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/aksessuary/stakan-mernyj-villartec-100ml"
  },
  {
   "id": 631,
@@ -9110,10 +9306,11 @@ const products = [
   "category": "Канистры-Футляры",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/633.webp",
   "attrs": {
    "tool": "Чехол"
-  }
+  },
+  "imageSource": "https://villar-shop.ru/product/chekhol-dlya-shiny-16-18-villartec/"
  },
  {
   "id": 634,
@@ -9462,13 +9659,14 @@ const products = [
   "category": "Косильная струна PREMIUM",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/657.webp",
   "attrs": {
    "diam": "3",
    "length": "15",
    "shape": "Квадратное",
    "tool": "Леска"
-  }
+  },
+  "imageSource": "https://gardengear.ru/catalog/aksessuary_i_raskhodnye_materialy_dlya_benzokos_i_trimmerov/leska_villartec_pro_3_0_mm_kh_15_m_kvadrat_blister_tecomec/"
  },
  {
   "id": 658,
@@ -9686,13 +9884,14 @@ const products = [
   "category": "Косильная струна PREMIUM",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/671.webp",
   "attrs": {
    "diam": "2.7",
    "length": "215",
    "shape": "Круглое",
    "tool": "Леска"
-  }
+  },
+  "imageSource": "https://gardengear.ru/catalog/aksessuary_i_raskhodnye_materialy_dlya_benzokos_i_trimmerov/leska_villartec_pro_2_7_mm_kh_215_m_krug_katushka_tecomec/"
  },
  {
   "id": 672,
@@ -9954,13 +10153,14 @@ const products = [
   "category": "Косильная струна PREMIUM",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/688.webp",
   "attrs": {
    "diam": "2",
    "length": "15",
    "shape": "Круглое",
    "tool": "Струна"
-  }
+  },
+  "imageSource": "https://villartec.su/products/leska-trimmernaya-villartec-pro-by-tecomec-kruglaya-2-0mm-kh-15m"
  },
  {
   "id": 689,
@@ -9986,13 +10186,14 @@ const products = [
   "category": "Косильная струна PREMIUM",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/690.webp",
   "attrs": {
    "diam": "2.4",
    "length": "1560",
    "shape": "Круглое",
    "tool": "Струна"
-  }
+  },
+  "imageSource": "https://stihspb.ru/products/struna-trimmernaya-villartec-pro-by-tecomec-kruglaya-2-4mm-kh-15"
  },
  {
   "id": 691,
@@ -10018,13 +10219,14 @@ const products = [
   "category": "Косильная струна PREMIUM",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/692.webp",
   "attrs": {
    "diam": "2.7",
    "length": "1232",
    "shape": "Круглое",
    "tool": "Струна"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/kosilnye-struny/villartec-pro-by-tecomec-leska-trimmernaya-kruglaya-2-7mm-h-1232m"
  },
  {
   "id": 693,
@@ -10450,13 +10652,14 @@ const products = [
   "category": "Косильная струна Китай",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/720.webp",
   "attrs": {
    "diam": "1.6",
    "length": "15",
    "shape": "Квадратное",
    "tool": "Леска"
-  }
+  },
+  "imageSource": "https://villartec.su/products/leska-dlya-trimmera-kvadrat-1-6mm-15m-villartec"
  },
  {
   "id": 721,
@@ -10466,13 +10669,14 @@ const products = [
   "category": "Косильная струна Китай",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/721.webp",
   "attrs": {
    "diam": "2",
    "length": "150",
    "shape": "Квадратное",
    "tool": "Леска"
-  }
+  },
+  "imageSource": "https://villartec.su/products/leska-dlya-trimmera-kvadrat-2-0mm-150m-villartec"
  },
  {
   "id": 722,
@@ -10754,13 +10958,14 @@ const products = [
   "category": "Косильная струна Китай",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/739.webp",
   "attrs": {
    "diam": "1.6",
    "length": "15",
    "shape": "Круглое",
    "tool": "Леска"
-  }
+  },
+  "imageSource": "https://villartec.su/products/leska-dlya-trimmera-kruglaya-1-6mm-15m-villartec"
  },
  {
   "id": 740,
@@ -11150,11 +11355,12 @@ const products = [
   "category": "Косильная струна РФ",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/766.webp",
   "attrs": {
    "diam": "3",
    "length": "15"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/kosilnye-struny/leska-trimmernaya-villartec-kv000003015-kv-secheniya-3-0-mm-15-m-blister"
  },
  {
   "id": 767,
@@ -11483,12 +11689,13 @@ const products = [
   "category": "Косильная струна РФ",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/789.webp",
   "attrs": {
    "diam": "3",
    "length": "240",
    "tool": "Струна"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/kosilnye-struny/leska-trimmernaya-villartec-kruglogo-secheniya-3-0-mm-h-240-m"
  },
  {
   "id": 791,
@@ -11498,11 +11705,12 @@ const products = [
   "category": "Косильные головки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/791.webp",
   "attrs": {
    "thread": "M12×1.75",
    "tool": "Адаптер"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/aksessuary/adapter-villartec-dlya-trimmernoj-golovki-m12x1-75l"
  },
  {
   "id": 792,
@@ -11606,11 +11814,12 @@ const products = [
   "category": "Косильные головки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/799.webp",
   "attrs": {
    "model": "CA20",
    "tool": "Головка"
-  }
+  },
+  "imageSource": "https://villartec.su/products/trimmernaya-golovka-villartec-ca20"
  },
  {
   "id": 800,
@@ -11620,11 +11829,12 @@ const products = [
   "category": "Косильные головки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/800.webp",
   "attrs": {
    "thread": "M10×1.25",
    "tool": "Головка"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/kosilnye-golovki/kosilnaya-golovka-motokosa-villartec-cb452-532"
  },
  {
   "id": 801,
@@ -11662,11 +11872,12 @@ const products = [
   "category": "Косильные головки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/803.webp",
   "attrs": {
    "model": "CB242B",
    "tool": "Косильная"
-  }
+  },
+  "imageSource": "https://drovosek-profi.ru/product/2520010242?fromCat=2"
  },
  {
   "id": 804,
@@ -11676,11 +11887,12 @@ const products = [
   "category": "Косильные головки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/804.webp",
   "attrs": {
    "model": "CB251",
    "tool": "Косильная"
-  }
+  },
+  "imageSource": "https://villar-shop.ru/product/kosilnaya-golovka-villartec-cb251/"
  },
  {
   "id": 805,
@@ -11690,11 +11902,12 @@ const products = [
   "category": "Косильные головки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/805.webp",
   "attrs": {
    "model": "CB421",
    "tool": "Косильная"
-  }
+  },
+  "imageSource": "https://villar-shop.ru/product/kosilnaya-golovka-villartec-cb421/"
  },
  {
   "id": 806,
@@ -11704,11 +11917,12 @@ const products = [
   "category": "Косильные головки",
   "spec": "Подходит так-же на CB242, CA40; KA40R",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/806.webp",
   "attrs": {
    "model": "CB252",
    "tool": "Косильная"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/kosilnye-golovki/kosilnaya-golovka-motokosa-villartec-cb252"
  },
  {
   "id": 807,
@@ -11718,10 +11932,11 @@ const products = [
   "category": "Косильные головки",
   "spec": "Косильная головка",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/807.webp",
   "attrs": {
    "tool": "Косильная"
-  }
+  },
+  "imageSource": "https://villar-shop.ru/product/kosilnaya-golovka-dlya-motokosy-villartec-cb452-532/"
  },
  {
   "id": 808,
@@ -11731,11 +11946,12 @@ const products = [
   "category": "Косильные головки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/808.webp",
   "attrs": {
    "model": "CB532P",
    "tool": "Косильная"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/kosilnye-golovki/kosilnaya-golovka-motokosa-villartec-cb532p"
  },
  {
   "id": 809,
@@ -11745,11 +11961,12 @@ const products = [
   "category": "Косильные головки",
   "spec": "Подходит так-же на CB242B",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/809.webp",
   "attrs": {
    "model": "CB251B",
    "tool": "Косильная"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/kosilnye-golovki/kosilnaya-golovka-gnutaya-shtanga-villartec-cb251b"
  },
  {
   "id": 810,
@@ -11773,10 +11990,11 @@ const products = [
   "category": "Косильные головки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/811.webp",
   "attrs": {
    "tool": "Набор"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/nozhi/nabor-nozhej-villartec-set-of-12"
  },
  {
   "id": 812,
@@ -11813,10 +12031,11 @@ const products = [
   "category": "Косильные головки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/814.webp",
   "attrs": {
    "tool": "Триммерная"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/kosilnye-golovki/trimmernaya-golovka-ce54"
  },
  {
   "id": 815,
@@ -11826,10 +12045,11 @@ const products = [
   "category": "Косильные головки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/815.webp",
   "attrs": {
    "tool": "Триммерная"
-  }
+  },
+  "imageSource": "https://villar-shop.ru/product/trimmernaya-golovka-villartec-36-2/"
  },
  {
   "id": 816,
@@ -11839,10 +12059,11 @@ const products = [
   "category": "Косильные головки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/816.webp",
   "attrs": {
    "tool": "Триммерная"
-  }
+  },
+  "imageSource": "https://villar-shop.ru/product/trimmernaya-golovka-villartec-46-2/"
  },
  {
   "id": 817,
@@ -11852,10 +12073,11 @@ const products = [
   "category": "Косильные головки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/817.webp",
   "attrs": {
    "tool": "Триммерная"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/kosilnye-golovki/kosilnaya-golovka-villartec-a-cut-102"
  },
  {
   "id": 818,
@@ -11865,10 +12087,11 @@ const products = [
   "category": "Косильные головки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/818.webp",
   "attrs": {
    "tool": "Триммерная"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/kosilnye-golovki/kosilnaya-golovka-villartec-a-cut-109"
  },
  {
   "id": 819,
@@ -11878,10 +12101,11 @@ const products = [
   "category": "Косильные головки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/819.webp",
   "attrs": {
    "tool": "Триммерная"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/kosilnye-golovki/kosilnaya-golovka-villartec-a-cut-130"
  },
  {
   "id": 820,
@@ -11891,10 +12115,11 @@ const products = [
   "category": "Косильные головки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/820.webp",
   "attrs": {
    "tool": "Триммерная"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/kosilnye-golovki/kosilnaya-golovka-villartec-p-cut-3"
  },
  {
   "id": 821,
@@ -11904,10 +12129,11 @@ const products = [
   "category": "Косильные головки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/821.webp",
   "attrs": {
    "tool": "Триммерная"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/kosilnye-golovki/trimmernaya-golovka-villartec-s-cut-109"
  },
  {
   "id": 822,
@@ -11917,11 +12143,12 @@ const products = [
   "category": "Косильные головки",
   "spec": "M10 х1,25 Левая резьба - CB220/251/252/421/452",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/822.webp",
   "attrs": {
    "thread": "M10×1.25",
    "tool": "Триммерная"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/kosilnye-golovki/trimmernaya-golovka-villartec-t25-10"
  },
  {
   "id": 823,
@@ -11945,11 +12172,12 @@ const products = [
   "category": "Косильные головки",
   "spec": "M12x1.75 Левая резьба Мотокоса BM R143; Husqvarna 535LS/535R/535RX/336FR/235R/135R",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/824.webp",
   "attrs": {
    "thread": "M12×1.75",
    "tool": "Триммерная"
-  }
+  },
+  "imageSource": "https://gardengear.ru/catalog/tekhnika_dlya_gazona_/trimmernaya_golovka_villartec_t35_m12_1_75_mm_l_analog_5310092_69_poluavtomaticheskaya_podacha_leski/"
  },
  {
   "id": 825,
@@ -11959,10 +12187,11 @@ const products = [
   "category": "Косильные головки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/825.webp",
   "attrs": {
    "tool": "Триммерная"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/kosilnye-golovki/trimmernaya-golovka-villartec-s26-2"
  },
  {
   "id": 826,
@@ -11972,10 +12201,11 @@ const products = [
   "category": "Косильные головки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/826.webp",
   "attrs": {
    "tool": "Триммерная"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/kosilnye-golovki/trimmernaya-golovka-villartec-s6-2"
  },
  {
   "id": 827,
@@ -12079,11 +12309,12 @@ const products = [
   "category": "Лямки для кос",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/835.webp",
   "attrs": {
    "model": "CB251",
    "tool": "Лямка"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/rabochee-snaryazhenie/lyamka-odnoplechevaya-villartec-cb251"
  },
  {
   "id": 837,
@@ -12093,10 +12324,11 @@ const products = [
   "category": "Металлические режущие инструменты",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/837.webp",
   "attrs": {
    "tool": "Диск"
-  }
+  },
+  "imageSource": "https://villartec.su/products/disk-24-zuba-dlya-motokosy-225mm-2mm-20mm"
  },
  {
   "id": 838,
@@ -12146,11 +12378,12 @@ const products = [
   "category": "Металлические режущие инструменты",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/841.webp",
   "attrs": {
    "model": "CB220",
    "tool": "Диск"
-  }
+  },
+  "imageSource": "https://villar-shop.ru/product/disk-3z-villartec-dlya-cb220/"
  },
  {
   "id": 842,
@@ -12160,11 +12393,12 @@ const products = [
   "category": "Металлические режущие инструменты",
   "spec": "Защитный кожух CB220",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/842.webp",
   "attrs": {
    "model": "CB220",
    "tool": "Защитный"
-  }
+  },
+  "imageSource": "https://villar-shop.ru/product/zashchitnyy-kozhukh-villartec-dlya-cb220/"
  },
  {
   "id": 843,
@@ -12174,11 +12408,12 @@ const products = [
   "category": "Металлические режущие инструменты",
   "spec": "CB220B",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/843.webp",
   "attrs": {
    "model": "CB220B",
    "tool": "Защитный"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/zaschitnyj-kozhuh-villartec-cb220b"
  },
  {
   "id": 844,
@@ -12188,11 +12423,12 @@ const products = [
   "category": "Металлические режущие инструменты",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/844.webp",
   "attrs": {
    "model": "CB251",
    "tool": "Защитный"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/zaschitnyj-kozhuh-villartec-cb251"
  },
  {
   "id": 845,
@@ -12202,11 +12438,12 @@ const products = [
   "category": "Металлические режущие инструменты",
   "spec": "CB220",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/845.webp",
   "attrs": {
    "model": "CB220",
    "tool": "Защитный"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/zaschitnyj-kozhuh-v-sbore-villartec-cb220"
  },
  {
   "id": 846,
@@ -12216,11 +12453,12 @@ const products = [
   "category": "Металлические режущие инструменты",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/846.webp",
   "attrs": {
    "model": "CB421",
    "tool": "Защитный"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/zaschitnyj-kozhuh-komplekt-villartec-cb421"
  },
  {
   "id": 847,
@@ -12230,11 +12468,12 @@ const products = [
   "category": "Металлические режущие инструменты",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/847.webp",
   "attrs": {
    "model": "CB251B",
    "tool": "Защитный"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/zaschitnyj-kozhuh-komplekt-gnutaya-shtanga-villartec-cb251b"
  },
  {
   "id": 848,
@@ -12244,10 +12483,11 @@ const products = [
   "category": "Металлические режущие инструменты",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/848.webp",
   "attrs": {
    "tool": "Нож"
-  }
+  },
+  "imageSource": "https://villartec.su/products/nozh-2-lopastnoy-dlya-motokosy-230mm-2mm-25-4mm-villartec"
  },
  {
   "id": 849,
@@ -12257,10 +12497,11 @@ const products = [
   "category": "Металлические режущие инструменты",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/849.webp",
   "attrs": {
    "tool": "Нож"
-  }
+  },
+  "imageSource": "https://villartec.su/products/nozh-3-lopastnoy-dlya-motokosy-250mm-3mm-25-4mm-villartec"
  },
  {
   "id": 850,
@@ -12270,10 +12511,11 @@ const products = [
   "category": "Металлические режущие инструменты",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/850.webp",
   "attrs": {
    "tool": "Нож"
-  }
+  },
+  "imageSource": "https://villartec.su/products/nozh-3-lopastnoy-dlya-motokosy-300mm-4mm-20mm-villartec"
  },
  {
   "id": 851,
@@ -12283,10 +12525,11 @@ const products = [
   "category": "Металлические режущие инструменты",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/851.webp",
   "attrs": {
    "tool": "Нож"
-  }
+  },
+  "imageSource": "https://villartec.su/products/nozh-4-lopastnoy-255mm-1-7mm-25-4mm-dlya-motokosy-villartec"
  },
  {
   "id": 852,
@@ -12296,10 +12539,11 @@ const products = [
   "category": "Металлические режущие инструменты",
   "spec": "FS250",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/852.webp",
   "attrs": {
    "tool": "Пильный"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/nozhi/disk-villartec-22z-200-25-4-1-mm-fs250"
  },
  {
   "id": 853,
@@ -12309,10 +12553,11 @@ const products = [
   "category": "Металлические режущие инструменты",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/853.webp",
   "attrs": {
    "tool": "Режущий"
-  }
+  },
+  "imageSource": "https://villar-shop.ru/product/rezhushchiy-disk-3z-villartec-dlya-cb252-421/"
  },
  {
   "id": 854,
@@ -12322,10 +12567,11 @@ const products = [
   "category": "Металлические режущие инструменты",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/854.webp",
   "attrs": {
    "tool": "Режущий"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/nozhi/rezhuschij-disk-dlya-travy-3t-villartec-cb251-421"
  },
  {
   "id": 856,
@@ -12766,11 +13012,12 @@ const products = [
   "category": "Ножи и пружины для аэраторов",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/889.webp",
   "attrs": {
    "model": "AB4140",
    "tool": "Пружина"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/aksessuary/pruzhina-villartec-dlya-aeratora-ab-4140"
  },
  {
   "id": 890,
@@ -12780,11 +13027,12 @@ const products = [
   "category": "Ножи и пружины для аэраторов",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/890.webp",
   "attrs": {
    "model": "AE1538",
    "tool": "Пружина"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/nozhi/pruzhina-dlya-aeratora-gazonov-villartec-ae-1538"
  },
  {
   "id": 891,
@@ -12794,10 +13042,11 @@ const products = [
   "category": "Ножи и пружины для аэраторов",
   "spec": "Зуб пружинный AE1538",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/891.webp",
   "attrs": {
    "tool": "Пружина"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/nozhi/pruzhina-dlya-aeratora-gazonov-villartec-ae-1638-1838-64x21-mm"
  },
  {
   "id": 893,
@@ -12807,10 +13056,11 @@ const products = [
   "category": "Ножи к газонококсилкам",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/893.webp",
   "attrs": {
    "tool": "Нож"
-  }
+  },
+  "imageSource": "https://villar-shop.ru/product/nozh-263001886-dlya-gazonokosilki-villartec-me-1232-1438/"
  },
  {
   "id": 894,
@@ -12860,10 +13110,11 @@ const products = [
   "category": "Ножи к газонококсилкам",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/897.webp",
   "attrs": {
    "tool": "Нож"
-  }
+  },
+  "imageSource": "https://villar-shop.ru/product/nozh-263003135-dlya-gazonokosilki-villartec-me-1840/"
  },
  {
   "id": 898,
@@ -12887,10 +13138,11 @@ const products = [
   "category": "Ножи к газонококсилкам",
   "spec": "Нож 320 мм ME1232",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/899.webp",
   "attrs": {
    "tool": "Нож"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/kosilnaya-garnitura/nozhi/nozh-dlya-gazonokosilki-villartec-320-h-45-h-2-mm"
  },
  {
   "id": 900,
@@ -13156,10 +13408,11 @@ const products = [
   "category": "Ножи для газонокосилок серия GARDEN",
   "spec": "GS651000000",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/921.webp",
   "attrs": {
    "tool": "Нож"
-  }
+  },
+  "imageSource": "https://villartec.su/products/nozh-gs510000000-dlya-gazonokosilki-villartec-mb-553vs-653vc"
  },
  {
   "id": 922,
@@ -13263,11 +13516,12 @@ const products = [
   "category": "Ножи для газонокосилок Серия VILLAGE",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/930.webp",
   "attrs": {
    "model": "MB3046T",
    "tool": "Нож"
-  }
+  },
+  "imageSource": "https://villar-shop.ru/product/nozh-v-dlya-gazonokosilki-villartec-mb-3046t/"
  },
  {
   "id": 931,
@@ -13290,10 +13544,11 @@ const products = [
   "category": "Перчатки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/933.webp",
   "attrs": {
    "tool": "Перчатки"
-  }
+  },
+  "imageSource": "https://villartec.su/products/perchatki-villartec-anti-cut-a3-2xl"
  },
  {
   "id": 934,
@@ -13413,11 +13668,12 @@ const products = [
   "category": "Перчатки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/942.webp",
   "attrs": {
    "size": "L",
    "tool": "Перчатки"
-  }
+  },
+  "imageSource": "https://villartec.su/products/perchatki-villartec-mechanic-duro-l"
  },
  {
   "id": 943,
@@ -13455,11 +13711,12 @@ const products = [
   "category": "Перчатки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/945.webp",
   "attrs": {
    "size": "L",
    "tool": "Перчатки"
-  }
+  },
+  "imageSource": "https://villartec.su/products/perchatki-villartec-poliester-l"
  },
  {
   "id": 946,
@@ -13483,11 +13740,12 @@ const products = [
   "category": "Перчатки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/947.webp",
   "attrs": {
    "size": "XL",
    "tool": "Перчатки"
-  }
+  },
+  "imageSource": "https://www.imperiatools.ru/product/perchatki-villartec-polyester-61529-xl"
  },
  {
   "id": 948,
@@ -13607,10 +13865,11 @@ const products = [
   "category": "Рабочее снаряжение",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/957.webp",
   "attrs": {
    "tool": "Клин"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/ruchnye-instrumenty/klin-valochnyj-villartec-plastikovyj-14sm"
  },
  {
   "id": 958,
@@ -13620,10 +13879,11 @@ const products = [
   "category": "Рабочее снаряжение",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/958.webp",
   "attrs": {
    "tool": "Клин"
-  }
+  },
+  "imageSource": "https://villartec.su/products/valochniy-klin-villartec-18-sm"
  },
  {
   "id": 959,
@@ -13633,10 +13893,11 @@ const products = [
   "category": "Рабочее снаряжение",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/959.webp",
   "attrs": {
    "tool": "Клин"
-  }
+  },
+  "imageSource": "https://tver-instrum.ru/sadovo-parkovaya-tekhnika/cepnye-motopily/valochnaya-osnastka/10627.html"
  },
  {
   "id": 960,
@@ -13646,10 +13907,11 @@ const products = [
   "category": "Рабочее снаряжение",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/960.webp",
   "attrs": {
    "tool": "Клин"
-  }
+  },
+  "imageSource": "https://tver-instrum.ru/sadovo-parkovaya-tekhnika/cepnye-motopily/valochnaya-osnastka/10628.html"
  },
  {
   "id": 961,
@@ -13735,10 +13997,11 @@ const products = [
   "category": "Расходник для опрыскивателей",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/993.webp",
   "attrs": {
    "tool": "Аккумулятор"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/rashodniki-dlya-akkumulyatornoj-tehniki/rashodniki-dlya-akkumulyatornoj-tehniki-villartec/akkumulyator-li-ion-21v-2-0ah-dlya-villartec-oa-521-oa-1221"
  },
  {
   "id": 994,
@@ -13748,10 +14011,11 @@ const products = [
   "category": "Расходник для опрыскивателей",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/994.webp",
   "attrs": {
    "tool": "Аккумулятор"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/rashodniki-dlya-akkumulyatornoj-tehniki/rashodniki-dlya-akkumulyatornoj-tehniki-villartec/akkumulyator-villartec-21v-4-0ah"
  },
  {
   "id": 995,
@@ -13761,10 +14025,11 @@ const products = [
   "category": "Расходник для опрыскивателей",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/995.webp",
   "attrs": {
    "tool": "Аккумулятор"
-  }
+  },
+  "imageSource": "https://villartec.su/products/akkumulyator-li-ion-21v-2-0ah-s-zu-dlya-villartec-oa521-oa1221"
  },
  {
   "id": 996,
@@ -13787,10 +14052,11 @@ const products = [
   "category": "Расходник для опрыскивателей",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/997.webp",
   "attrs": {
    "tool": "Зарядное"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/aksessuary/zaryadnoe-ustrojstvo-dlya-akkumulyatorov-villartec-21v-2-0-4-0ah"
  },
  {
   "id": 998,
@@ -13800,11 +14066,12 @@ const products = [
   "category": "Расходник для опрыскивателей",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/998.webp",
   "attrs": {
    "model": "OA521",
    "tool": "Кабель"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/rashodniki-dlya-akkumulyatornoj-tehniki/rashodniki-dlya-akkumulyatornoj-tehniki-villartec/kabel-zaryadnyj-usb-villartec-dlya-oa521"
  },
  {
   "id": 999,
@@ -13814,11 +14081,12 @@ const products = [
   "category": "Расходник для опрыскивателей",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/999.webp",
   "attrs": {
    "model": "OA1221",
    "tool": "Насадка"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/aksessuary/nasadka-f-obraznaya-dvojnaya-villartec-dlya-oa1221"
  },
  {
   "id": 1000,
@@ -13828,11 +14096,12 @@ const products = [
   "category": "Расходник для опрыскивателей",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1000.webp",
   "attrs": {
    "model": "OA1221",
    "tool": "Насадка"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/aksessuary/nasadka-y-obraznaya-dvojnaya-villartec-dlya-oa1221"
  },
  {
   "id": 1001,
@@ -13842,11 +14111,12 @@ const products = [
   "category": "Расходник для опрыскивателей",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1001.webp",
   "attrs": {
    "model": "OA521",
    "tool": "Насадка"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/aksessuary/nasadka-dlya-villartec-oa521"
  },
  {
   "id": 1002,
@@ -13856,11 +14126,12 @@ const products = [
   "category": "Расходник для опрыскивателей",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1002.webp",
   "attrs": {
    "model": "OA1221",
    "tool": "Насадка"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/aksessuary/nasadka-lejka-dlya-villartec-oa1221"
  },
  {
   "id": 1003,
@@ -13870,11 +14141,12 @@ const products = [
   "category": "Расходник для опрыскивателей",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1003.webp",
   "attrs": {
    "model": "OA1221",
    "tool": "Насадка"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/aksessuary/nasadka-s-odnim-otverstiem-villartec-dlya-oa1221"
  },
  {
   "id": 1004,
@@ -13884,11 +14156,12 @@ const products = [
   "category": "Расходник для опрыскивателей",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1004.webp",
   "attrs": {
    "model": "OA1221",
    "tool": "Ремень"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/rabochee-snaryazhenie/remen-naplechnyj-villartec-dlya-oa1221"
  },
  {
   "id": 1005,
@@ -13898,11 +14171,12 @@ const products = [
   "category": "Расходник для опрыскивателей",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1005.webp",
   "attrs": {
    "model": "OA1221",
    "tool": "Ручка"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/aksessuary/ruchka-opryskivatelya-villartec-oa1221"
  },
  {
   "id": 1006,
@@ -13926,10 +14200,11 @@ const products = [
   "category": "Расходник для опрыскивателей",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1007.webp",
   "attrs": {
    "tool": "Ручка"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/aksessuary/ruchka-opryskivatelya-villartec-oa521-oa1221"
  },
  {
   "id": 1008,
@@ -13939,10 +14214,11 @@ const products = [
   "category": "Расходник для опрыскивателей",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1008.webp",
   "attrs": {
    "tool": "Уплотнительное"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/aksessuary/uplotnitelnoe-kolco-villartec-dlya-oa521-oa1221"
  },
  {
   "id": 1009,
@@ -13952,10 +14228,11 @@ const products = [
   "category": "Расходник для опрыскивателей",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1009.webp",
   "attrs": {
    "tool": "Шланг"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/aksessuary/shlang-1-2-m-dlya-villartec-oa521-oa1221"
  },
  {
   "id": 1010,
@@ -13991,10 +14268,11 @@ const products = [
   "category": "Расходник для опрыскивателей",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1012.webp",
   "attrs": {
    "tool": "Штанга"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/aksessuary/shtanga-teleskopicheskaya-villartec-dlya-oa521-oa1221"
  },
  {
   "id": 1013,
@@ -14004,10 +14282,11 @@ const products = [
   "category": "Расходник для опрыскивателей",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1013.webp",
   "attrs": {
    "tool": "Штанга"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/aksessuary/shtanga-teleskopicheskaya-udlinennaya-dlya-villartec-oa521-oa1221"
  },
  {
   "id": 1015,
@@ -14072,11 +14351,12 @@ const products = [
   "category": "Расходник для тракторов",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1019.webp",
   "attrs": {
    "model": "MR1592H",
    "tool": "Нож"
-  }
+  },
+  "imageSource": "https://villartec.su/products/nozh-leviy-dlya-traktora-villartec-mr1592h-t09203a0000"
  },
  {
   "id": 1020,
@@ -14433,10 +14713,11 @@ const products = [
   "category": "Расходник культиваторы и мотоблоки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1047.webp",
   "attrs": {
    "tool": "Сцеп"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/aksessuary/scep-zadnij-dlya-kultivatora-villartec-t950"
  },
  {
   "id": 1048,
@@ -14446,11 +14727,12 @@ const products = [
   "category": "Расходник культиваторы и мотоблоки",
   "spec": "для мотоблоков VILLARTEC T880;TB970;TB890 и Т860",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1048.webp",
   "attrs": {
    "model": "TB970",
    "tool": "Сцеп"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/prinadlezhnosti-dlya-motoblokov/scep-zadnij-dlya-motoblokov-villartec-ss900"
  },
  {
   "id": 1049,
@@ -14473,10 +14755,11 @@ const products = [
   "category": "Расходник культиваторы и мотоблоки",
   "spec": "",
   "unit": "пар.",
-  "image": "",
+  "image": "assets/villartec/1050.webp",
   "attrs": {
    "tool": "Удлинители"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/aksessuary/udliniteli-val-villartec-25mm-krug-25mm-l400mm"
  },
  {
   "id": 1051,
@@ -14527,10 +14810,11 @@ const products = [
   "category": "Расходник культиваторы и мотоблоки ВРМЗ (РФ)",
   "spec": "Выкапыватель раздвижной однорядный. Устанавливается TB980/980WF/990WF/970; T950/960.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1055.webp",
   "attrs": {
    "tool": "Выкапыватель"
-  }
+  },
+  "imageSource": "https://villartec.su/products/vykapyvatel-tb970-980-980wf-990wf-t950-960"
  },
  {
   "id": 1056,
@@ -14540,10 +14824,11 @@ const products = [
   "category": "Расходник культиваторы и мотоблоки ВРМЗ (РФ)",
   "spec": "Грунтозацепы (цв. красный) (диам.340, шир.90, 2 обруча, на вал Ф=25)",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1056.webp",
   "attrs": {
    "tool": "Грунтозацепы"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/prinadlezhnosti-dlya-motoblokov/gruntozacepy-340-mm-2-sht-dlya-t950-960"
  },
  {
   "id": 1057,
@@ -14553,10 +14838,11 @@ const products = [
   "category": "Расходник культиваторы и мотоблоки ВРМЗ (РФ)",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1057.webp",
   "attrs": {
    "tool": "Грунтозацепы"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/prinadlezhnosti-dlya-motoblokov/gruntozacepy-340-mm-2-sht-dlya-tb-980-980wf-990wf"
  },
  {
   "id": 1058,
@@ -14566,10 +14852,11 @@ const products = [
   "category": "Расходник культиваторы и мотоблоки ВРМЗ (РФ)",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1058.webp",
   "attrs": {
    "tool": "Грунтозацепы"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/prinadlezhnosti-dlya-motoblokov/gruntozacepy-430-mm-2-sht-dlya-tb970-980-980wf-990wf"
  },
  {
   "id": 1059,
@@ -14579,10 +14866,11 @@ const products = [
   "category": "Расходник культиваторы и мотоблоки ВРМЗ (РФ)",
   "spec": "Размеры Ø540 на вал ø30, 3 обруча, ширина 160. Устанавливаются через удлинители 01.05.03.00.00 (TB970) или 44.05.00.00.00 (980/ 980WF/ 990WF)",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1059.webp",
   "attrs": {
    "tool": "Грунтозацепы"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/prinadlezhnosti-dlya-motoblokov/gruntozacepy-540-mm-2-sht-dlya-tb970-980-980wf-990wf"
  },
  {
   "id": 1060,
@@ -14592,10 +14880,11 @@ const products = [
   "category": "Расходник культиваторы и мотоблоки ВРМЗ (РФ)",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1060.webp",
   "attrs": {
    "tool": "Дополнительный"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/prinadlezhnosti-dlya-motoblokov/dopolnitelnyj-udlinitel-vstavka-tb970-980-980wf-990wf"
  },
  {
   "id": 1061,
@@ -14605,10 +14894,11 @@ const products = [
   "category": "Расходник культиваторы и мотоблоки ВРМЗ (РФ)",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1061.webp",
   "attrs": {
    "tool": "Окучник"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/prinadlezhnosti-dlya-motoblokov/okuchnik-2-h-ryadnyj-tb970-980-980wf-990wf"
  },
  {
   "id": 1062,
@@ -14618,10 +14908,11 @@ const products = [
   "category": "Расходник культиваторы и мотоблоки ВРМЗ (РФ)",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1062.webp",
   "attrs": {
    "tool": "Окучник"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/prinadlezhnosti-dlya-motoblokov/okuchnik-odnoryadnyj-tb970-980-980wf-990wf"
  },
  {
   "id": 1063,
@@ -14631,10 +14922,11 @@ const products = [
   "category": "Расходник культиваторы и мотоблоки ВРМЗ (РФ)",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1063.webp",
   "attrs": {
    "tool": "Плуг"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/prinadlezhnosti-dlya-motoblokov/plug-lemeshnoj-villartec-dlya-tb970-980-980wf-990wf-t950-960"
  },
  {
   "id": 1064,
@@ -14644,10 +14936,11 @@ const products = [
   "category": "Расходник культиваторы и мотоблоки ВРМЗ (РФ)",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1064.webp",
   "attrs": {
    "tool": "Плуг"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/prinadlezhnosti-dlya-motoblokov/plug-lemeshnoj-bolshoj-otval-tb970-980-980wf-990wf"
  },
  {
   "id": 1065,
@@ -14657,10 +14950,11 @@ const products = [
   "category": "Расходник культиваторы и мотоблоки ВРМЗ (РФ)",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1065.webp",
   "attrs": {
    "tool": "Сцепка"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/prinadlezhnosti-dlya-motoblokov/scepka-villartec-t950-960"
  },
  {
   "id": 1066,
@@ -14670,10 +14964,11 @@ const products = [
   "category": "Расходник культиваторы и мотоблоки ВРМЗ (РФ)",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1066.webp",
   "attrs": {
    "tool": "Сцепка"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/prinadlezhnosti-dlya-motoblokov/scepka-universalnaya-tb970-980-980wf-990wf"
  },
  {
   "id": 1067,
@@ -14683,10 +14978,11 @@ const products = [
   "category": "Расходник культиваторы и мотоблоки ВРМЗ (РФ)",
   "spec": "Тележка прицепная, складная, грузоподъемность 400 кг, кузов 1300х1100х350, цвет синий. вес 106.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1067.webp",
   "attrs": {
    "tool": "Тележка"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/prinadlezhnosti-dlya-motoblokov/telezhka-pricepnaya"
  },
  {
   "id": 1068,
@@ -14696,10 +14992,11 @@ const products = [
   "category": "Расходник культиваторы и мотоблоки ВРМЗ (РФ)",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1068.webp",
   "attrs": {
    "tool": "Удлинитель"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/prinadlezhnosti-dlya-motoblokov/udlinitel-val-gruntozacep-tv970"
  },
  {
   "id": 1069,
@@ -14709,10 +15006,11 @@ const products = [
   "category": "Расходник культиваторы и мотоблоки ВРМЗ (РФ)",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1069.webp",
   "attrs": {
    "tool": "Удлинитель"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/prinadlezhnosti-dlya-motoblokov/udlinitel-val-gruntozacep-tb980-980wf-990wf"
  },
  {
   "id": 1071,
@@ -14763,10 +15061,11 @@ const products = [
   "category": "Расходник мойки высокого давления",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1074.webp",
   "attrs": {
    "tool": "Коннектор"
-  }
+  },
+  "imageSource": "https://villartec-shop.ru/product-villartec/konnektor-villartec-konnektor-re230c-250c-300c/"
  },
  {
   "id": 1075,
@@ -14789,10 +15088,11 @@ const products = [
   "category": "Расходник мойки высокого давления",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1076.webp",
   "attrs": {
    "tool": "Металлическая"
-  }
+  },
+  "imageSource": "https://villartec.su/products/metallicheskaya-bystrosyomnaya-struynaya-trubka-re230c-250c-300c"
  },
  {
   "id": 1077,
@@ -14815,10 +15115,11 @@ const products = [
   "category": "Расходник мойки высокого давления",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1078.webp",
   "attrs": {
    "tool": "Металлическая"
-  }
+  },
+  "imageSource": "https://villartec.su/products/metallicheskaya-struynaya-trubka-re230c-250c-300c"
  },
  {
   "id": 1079,
@@ -14841,10 +15142,11 @@ const products = [
   "category": "Расходник мойки высокого давления",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1080.webp",
   "attrs": {
    "tool": "Металлическая"
-  }
+  },
+  "imageSource": "https://villartec.su/products/metallicheskaya-turbo-struynaya-trubka-re230c-250c-300c"
  },
  {
   "id": 1081,
@@ -14854,11 +15156,12 @@ const products = [
   "category": "Расходник мойки высокого давления",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1081.webp",
   "attrs": {
    "model": "RE300C",
    "tool": "Насадка"
-  }
+  },
+  "imageSource": "https://www.imperiatools.ru/product/nasadka-5-v-1-re300c"
  },
  {
   "id": 1082,
@@ -14895,10 +15198,11 @@ const products = [
   "category": "Расходник мойки высокого давления",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1084.webp",
   "attrs": {
    "tool": "Пеногенератор"
-  }
+  },
+  "imageSource": "https://villartec.su/products/penogenerator-1l-re230c-250c-300c"
  },
  {
   "id": 1085,
@@ -14921,10 +15225,11 @@ const products = [
   "category": "Расходник мойки высокого давления",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1086.webp",
   "attrs": {
    "tool": "Пеногенератор"
-  }
+  },
+  "imageSource": "https://villartec.su/products/penogenerator-s-bystrosyemnoy-nasadkoy-re230c-250c-300c-1l"
  },
  {
   "id": 1087,
@@ -14947,10 +15252,11 @@ const products = [
   "category": "Расходник мойки высокого давления",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1088.webp",
   "attrs": {
    "tool": "Пистолет"
-  }
+  },
+  "imageSource": "https://villartec.ru/mojki-elektricheskie/pistolet-v-d-re230c-250c-300c"
  },
  {
   "id": 1089,
@@ -14986,10 +15292,11 @@ const products = [
   "category": "Расходник мойки высокого давления",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1091.webp",
   "attrs": {
    "tool": "Трубка"
-  }
+  },
+  "imageSource": "https://villartec.su/products/trubka-struynaya-s-regulirovkoy-ugla-podachi-vody-konnektor-re23"
  },
  {
   "id": 1092,
@@ -15012,10 +15319,11 @@ const products = [
   "category": "Расходник мойки высокого давления",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1093.webp",
   "attrs": {
    "tool": "Трубка"
-  }
+  },
+  "imageSource": "https://villartec.su/products/trubka-struynaya-udlinyonnaya-metallicheskaya-konnektor-re230c"
  },
  {
   "id": 1094,
@@ -15066,10 +15374,11 @@ const products = [
   "category": "Расходник мойки высокого давления",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1097.webp",
   "attrs": {
    "tool": "Фильтр"
-  }
+  },
+  "imageSource": "https://villartec-shop.ru/product-villartec/aksessuar-villartec-filtr-re230c-250c-300c/"
  },
  {
   "id": 1098,
@@ -15092,10 +15401,11 @@ const products = [
   "category": "Расходник мойки высокого давления",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1099.webp",
   "attrs": {
    "tool": "Фильтр"
-  }
+  },
+  "imageSource": "https://villartec-shop.ru/product-villartec/aksessuar-villartec-filtr-vhoda-vody-re230c-250c-300c/"
  },
  {
   "id": 1100,
@@ -15118,10 +15428,11 @@ const products = [
   "category": "Расходник мойки высокого давления",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1101.webp",
   "attrs": {
    "tool": "Шланг"
-  }
+  },
+  "imageSource": "https://villartec.su/products/shlang-vysokogo-davleniya-armirovanniy-10m-re250c-300c"
  },
  {
   "id": 1102,
@@ -15131,11 +15442,12 @@ const products = [
   "category": "Расходник мойки высокого давления",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1102.webp",
   "attrs": {
    "model": "RE230C",
    "tool": "Шланг"
-  }
+  },
+  "imageSource": "https://villartec.su/products/shlang-vysokogo-davleniya-armirovanniy-s-rezbovym-soyedineniyem"
  },
  {
   "id": 1103,
@@ -15172,10 +15484,11 @@ const products = [
   "category": "Расходник мойки высокого давления",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1105.webp",
   "attrs": {
    "tool": "Щетка"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/aksessuary/schetka-vertikalnaya-v-sbore-villartec-dlya-re230c-250c-300c"
  },
  {
   "id": 1106,
@@ -15224,10 +15537,11 @@ const products = [
   "category": "Расходник мойки высокого давления",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1109.webp",
   "attrs": {
    "tool": "Щетка"
-  }
+  },
+  "imageSource": "https://villartec-shop.ru/product-villartec/aksessuar-villartec-shchetka-gorizontalnaya-re230c-250c-300c/"
  },
  {
   "id": 1110,
@@ -15250,10 +15564,11 @@ const products = [
   "category": "Расходник мойки высокого давления",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1111.webp",
   "attrs": {
    "tool": "Щетка"
-  }
+  },
+  "imageSource": "https://villartec-shop.ru/product-villartec/aksessuar-villartec-shchetka-kruglaya-patio-konnektor-re230c-250c-300c/"
  },
  {
   "id": 1112,
@@ -15276,10 +15591,11 @@ const products = [
   "category": "Расходник мойки высокого давления",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1113.webp",
   "attrs": {
    "tool": "Щётка-скребок"
-  }
+  },
+  "imageSource": "https://villartec-shop.ru/product-villartec/aksessuar-villartec-shchetka-skrebok-konnektor-yla11-re230c-250c-300c/"
  },
  {
   "id": 1115,
@@ -15315,10 +15631,11 @@ const products = [
   "category": "Расходник пылесосы",
   "spec": "Высота составляет 420 мм, а ширина (в разложенном виде) – 830 мм, посадочное 48х64",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1117.webp",
   "attrs": {
    "tool": "Мешки"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/aksessuary/meshki-dlya-pylesosa-villartec-30l-5shtk"
  },
  {
   "id": 1118,
@@ -15419,10 +15736,11 @@ const products = [
   "category": "Расходник роботы-газонокосилки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1126.webp",
   "attrs": {
    "tool": "Винт"
-  }
+  },
+  "imageSource": "https://villartec.su/products/vint-krepleniya-rezhuschikh-nozhey-dlya-robotov-gazonokosilok-vi"
  },
  {
   "id": 1127,
@@ -15432,10 +15750,11 @@ const products = [
   "category": "Расходник роботы-газонокосилки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1127.webp",
   "attrs": {
    "tool": "Винт"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/rashodniki-dlya-akkumulyatornoj-tehniki/akssesuary-dlya-robotov-gazonokosilok/vint-krepleniya-rezhuschih-nozhej-dlya-robotov-gazonokosilok-villartec-mi602-mi1202-mi2002-25280201467"
  },
  {
   "id": 1128,
@@ -15445,11 +15764,12 @@ const products = [
   "category": "Расходник роботы-газонокосилки",
   "spec": "Зарядная станция для MI602/1202 без блока питания",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1128.webp",
   "attrs": {
    "model": "MI602",
    "tool": "Зарядная"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/rashodniki-dlya-akkumulyatornoj-tehniki/akssesuary-dlya-robotov-gazonokosilok/zaryadnaya-stanciya-dlya-villartec-mi302-602-1202"
  },
  {
   "id": 1129,
@@ -15459,11 +15779,12 @@ const products = [
   "category": "Расходник роботы-газонокосилки",
   "spec": "Зарядная станция для MI2002 без блока питания.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1129.webp",
   "attrs": {
    "model": "MI2002",
    "tool": "Зарядная"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/rashodniki-dlya-akkumulyatornoj-tehniki/akssesuary-dlya-robotov-gazonokosilok/zaryadnaya-stanciya-dlya-villartec-mi2002"
  },
  {
   "id": 1130,
@@ -15487,11 +15808,12 @@ const products = [
   "category": "Расходник роботы-газонокосилки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1131.webp",
   "attrs": {
    "model": "MI800V",
    "tool": "Зарядная"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/rashodniki-dlya-akkumulyatornoj-tehniki/akssesuary-dlya-robotov-gazonokosilok/zaryadnaya-stanciya-dlya-robota-gazonokosilki-villartec-mi800v"
  },
  {
   "id": 1132,
@@ -15501,11 +15823,12 @@ const products = [
   "category": "Расходник роботы-газонокосилки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1132.webp",
   "attrs": {
    "model": "MI602",
    "tool": "Зарядное"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/rashodniki-dlya-akkumulyatornoj-tehniki/akssesuary-dlya-robotov-gazonokosilok/zaryadnyj-kabel-1a-bazovoj-stancii-villartec-dlya-mi-602"
  },
  {
   "id": 1133,
@@ -15542,10 +15865,11 @@ const products = [
   "category": "Расходник роботы-газонокосилки",
   "spec": "Зарядное устройство 3А для зарядной станции VILLARTEC MI1202/ MI1402/ MI2002/MI800V",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1135.webp",
   "attrs": {
    "tool": "Зарядное"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/rashodniki-dlya-akkumulyatornoj-tehniki/akssesuary-dlya-robotov-gazonokosilok/zaryadnyj-kabel-3a-bazovoj-stancii-villartec-dlya-mi1202-mi2002"
  },
  {
   "id": 1136,
@@ -15676,10 +16000,11 @@ const products = [
   "category": "Расходник роботы-газонокосилки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1145.webp",
   "attrs": {
    "tool": "Нож"
-  }
+  },
+  "imageSource": "https://villartec.su/products/nozh-rezhuschiy-dlya-robotov-gazonokosilok-30sht-villartec"
  },
  {
   "id": 1146,
@@ -15702,10 +16027,11 @@ const products = [
   "category": "Расходник роботы-газонокосилки",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1147.webp",
   "attrs": {
    "tool": "Ножи"
-  }
+  },
+  "imageSource": "https://villartec.su/products/nozhi-rezhuschiye-nabor-30sht-dlya-robotov-gazonokosilok-villart"
  },
  {
   "id": 1148,
@@ -15754,10 +16080,11 @@ const products = [
   "category": "Расходник роботы-газонокосилки",
   "spec": "Соеденитель ограничительного провода для роботов-газонокосилок. Продается поштучно. Цена за штуку.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1151.webp",
   "attrs": {
    "tool": "Соединитель"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/rashodniki-dlya-akkumulyatornoj-tehniki/akssesuary-dlya-robotov-gazonokosilok/soedinitel-dlya-ogranichitelnogo-provoda-dlya-robotov-gazonokosilok-villartec-mi302-602-1202-2002-25280600782"
  },
  {
   "id": 1152,
@@ -15833,10 +16160,11 @@ const products = [
   "category": "Расходник роботы-газонокосилки",
   "spec": "Фиксаторы ограничительного провода для роботов-газонокосилок. Продается упаковкой 50 штук. Цена указана за упаковку товара.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1157.webp",
   "attrs": {
    "tool": "Фиксаторы"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/aksessuary/fiksator-provoda-villartec-dlya-robotov-gazonokosilok-50-sht"
  },
  {
   "id": 1159,
@@ -15859,10 +16187,11 @@ const products = [
   "category": "Ручной инструмент",
   "spec": "38-дюймовый усиленный колун. Кованная углеродистая сталь с покрытием из ПТФЭ.Используется для раскалывания брёвен большого размера.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1160.webp",
   "attrs": {
    "tool": "Колун"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/ruchnye-instrumenty/topory/kolun-villartec-ax-3400-38-97-sm-3400-g"
  },
  {
   "id": 1161,
@@ -15872,10 +16201,11 @@ const products = [
   "category": "Ручной инструмент",
   "spec": "Большая контурная ручка обеспечивает удобный хват.Противоскользящее покрытиее рукоятки.Два лезвия: одно с мелкими зубьями для резки сухих веток, второе лезуие с большими зубьями для обрезки свежих веток.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1161.webp",
   "attrs": {
    "tool": "Пила"
-  }
+  },
+  "imageSource": "https://gardengear.ru/catalog/ruchnoy_sadovyy_instrument/pila_skladnaya_po_derevu_villartec_gator/"
  },
  {
   "id": 1162,
@@ -15911,10 +16241,11 @@ const products = [
   "category": "Ручной инструмент",
   "spec": "Топор VILLARTEC AX 550 tourist 12-дюймовый рубящий топор -Кованная углеродистая сталь с покрытием из ПТФЭ.Используется для измельчения растопки бревна малого размера.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1164.webp",
   "attrs": {
    "tool": "Топор"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/ruchnye-instrumenty/topory/topor-villartec-ax-550-tourist"
  },
  {
   "id": 1165,
@@ -15937,10 +16268,11 @@ const products = [
   "category": "Ручной инструмент",
   "spec": "Топор VILLARTEC AX 640 14-дюймовый рубящий топор -Кованная углеродистая сталь с покрытием из ПТФЭ.Используется для измельчения растопки бревна малого и среденего размера.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1166.webp",
   "attrs": {
    "tool": "Топор"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/ruchnye-instrumenty/topory/topor-villartec-ax-640"
  },
  {
   "id": 1167,
@@ -16002,10 +16334,11 @@ const products = [
   "category": "Ручной инструмент",
   "spec": "Топор-колун VILLARTEC AX 1000 17,5-дюймовый колун-Кованная углеродистая сталь с покрытием из ПТФЭ.Используется при колке небольших брёвен( удобен при исп. одной рукой)",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1172.webp",
   "attrs": {
    "tool": "Топор-колун"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/ruchnye-instrumenty/topory/topor-kolun-villartec-ax-1000"
  },
  {
   "id": 1173,
@@ -16028,10 +16361,11 @@ const products = [
   "category": "Ручной инструмент",
   "spec": "Топор-колун VILLARTEC AX 1300 23,5-дюймовый топор-колун. Кованная углеродистая сталь с покрытием из ПТФЭ.Используется при валке деревьев.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1174.webp",
   "attrs": {
    "tool": "Топор-колун"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/ruchnye-instrumenty/topory/topor-kolun-villartec-ax-1300"
  },
  {
   "id": 1175,
@@ -16054,10 +16388,11 @@ const products = [
   "category": "Ручной инструмент",
   "spec": "Топор-колун VILLARTEC AX 1600 28-дюймовый топор-колун. Кованная углеродистая сталь с покрытием из ПТФЭ.Используется для раскалывания брёвен среднего и большого размера.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1176.webp",
   "attrs": {
    "tool": "Топор-колун"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/ruchnye-instrumenty/topory/topor-kolun-villartec-ax-1600"
  },
  {
   "id": 1177,
@@ -16080,10 +16415,11 @@ const products = [
   "category": "Ручной инструмент",
   "spec": "Топор-колун VILLARTEC AX 2700 38-дюймовый топор-колун. Кованная углеродистая сталь с покрытием из ПТФЭ.Используется для раскалывания брёвен большого размера.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1178.webp",
   "attrs": {
    "tool": "Топор-колун"
-  }
+  },
+  "imageSource": "https://villtec.ru/sadovaya-tehnika/ruchnye-instrumenty/topory/topor-kolun-villartec-ax-2700"
  },
  {
   "id": 1179,
@@ -16106,10 +16442,11 @@ const products = [
   "category": "Ручной инструмент",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1180.webp",
   "attrs": {
    "tool": "Точилка"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/pilnaya-garnitura-1/napilniki-i-zatochnye-nabory/25920180001-villartec-tochilka-dlya-toporov-i-nozhej"
  },
  {
   "id": 1181,
@@ -16119,10 +16456,11 @@ const products = [
   "category": "Ручной инструмент",
   "spec": "Состав набора: 9\" Топор/Прочная складная пила с лезвием 7,5\" и нейлоновым чехлом.",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1181.webp",
   "attrs": {
    "tool": "Туристический"
-  }
+  },
+  "imageSource": "https://gardengear.ru/catalog/ruchnoy_sadovyy_instrument/turisticheskiy_nabor_villartec_hunting_2_predmeta_topor_23_sm_nozh_po_derevu_19_sm_/"
  },
  {
   "id": 1182,
@@ -16145,10 +16483,11 @@ const products = [
   "category": "Ручной инструмент",
   "spec": "Набор туристический VILLARTEC FIREPLACE Состав набора:9\" Топор/Универсальный нож, лезвие 3,75\"/Мульти точилка/Сумка нейлон",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1183.webp",
   "attrs": {
    "tool": "Туристический"
-  }
+  },
+  "imageSource": "https://villartec.su/products/turisticheskiy-nabor-villartec-fireplace-4-predmeta-v-sumke-neyl"
  },
  {
   "id": 1184,
@@ -16171,10 +16510,11 @@ const products = [
   "category": "Ручной инструмент",
   "spec": "Состав набора: Мультиинструмент с битами/Складная пила по дереву с 6-дюймовым лезвием/Складная лопата/9\" Топор/Фонарик/ Сумка нейлон",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1185.webp",
   "attrs": {
    "tool": "Туристический"
-  }
+  },
+  "imageSource": "https://gardengear.ru/catalog/ruchnoy_sadovyy_instrument/turisticheskiy_nabor_villartec_suv_kit_6_predmetov_topor_23_sm_instrument_s_lezviyami_pila_skladnaya/guarantee/"
  },
  {
   "id": 1186,
@@ -16197,10 +16537,11 @@ const products = [
   "category": "Средства индивидуальной защиты",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1188.webp",
   "attrs": {
    "tool": "Защитная"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/rabochee-snaryazhenie/zaschitnaya-maska-dlya-lica-plastik-villartec"
  },
  {
   "id": 1189,
@@ -16210,10 +16551,11 @@ const products = [
   "category": "Средства индивидуальной защиты",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1189.webp",
   "attrs": {
    "tool": "Маска"
-  }
+  },
+  "imageSource": "https://stihspb.ru/products/maska-zaschitnaya-setka-neylon-villartec"
  },
  {
   "id": 1190,
@@ -16236,10 +16578,11 @@ const products = [
   "category": "Средства индивидуальной защиты",
   "spec": "",
   "unit": "шт.",
-  "image": "",
+  "image": "assets/villartec/1191.webp",
   "attrs": {
    "tool": "Наушники"
-  }
+  },
+  "imageSource": "https://villtec.ru/rashodnye-materialy-i-aksessuary/rabochee-snaryazhenie/villartec-villartec-naushniki-zaschitnye"
  },
  {
   "id": 1192,
