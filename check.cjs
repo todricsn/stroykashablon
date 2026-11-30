@@ -5,7 +5,8 @@ const initial={'9':2,'10':-4};
 const ctx=vm.createContext({document:{body:{dataset:{page:'catalog'}},querySelector:node,addEventListener(){}},window:{addEventListener(){}},location:{search:'',href:''},history:{replaceState(){}},URLSearchParams,localStorage:{getItem:()=>JSON.stringify(initial),setItem(){}},Intl,FormData,setTimeout:()=>0,clearTimeout(){}});
 for(const file of ['products.js','app.js']) vm.runInContext(fs.readFileSync(__dirname+'/'+file,'utf8'),ctx);
 const run=s=>vm.runInContext(s,ctx);
-assert.equal(run('products.length'),1074);
+assert.equal(run('products.filter(p=>!p.source).length'),1074);
+assert.ok(run('products.filter(p=>p.source).length')>=74);
 assert.equal(run('cartQuantity()'),2);
 assert.equal(run('cartTotal()'),17980);
 run('cart={};add(9);add(10)');
@@ -16,7 +17,7 @@ run("query='нет такого товара';renderProducts()");assert.equal(no
 run("query='';minPrice=5000;maxPrice=10000;sort='asc'");
 assert.ok(run('filteredProducts().length>0 && filteredProducts().every((p,i,arr)=>p.price>=5000 && p.price<=10000 && (!i || arr[i-1].price<=p.price))'));
 assert.ok(run('products.filter(p=>p.image).length')>400);
-for(const img of run('products.map(p=>p.image).filter(Boolean)'))assert.ok(fs.existsSync(__dirname+'/'+img));
+for(const img of run('products.map(p=>p.image).filter(img=>img && !img.startsWith("https://"))'))assert.ok(fs.existsSync(__dirname+'/'+img));
 assert.equal(run("positive('-5')"),null);assert.equal(run("positive('oops')"),null);
 assert.equal(run("catalogUrl('Пилы')"),'catalog.html?category='+encodeURIComponent('Пилы'));
 console.log('OK: storage validation, quantities, totals, caps, search, sorting, price filtering, category links');
