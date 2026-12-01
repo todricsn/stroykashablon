@@ -162,4 +162,23 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('#catalog-menu').
 const dialog=$('#info-dialog');dialog.addEventListener('click',e=>{const r=dialog.getBoundingClientRect();if(e.target===dialog&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))dialog.close()});
 if($('#checkout'))$('#checkout').onsubmit=e=>{e.preventDefault();if(!cartQuantity())return;const f=new FormData(e.target),name=String(f.get('name')).trim(),digits=String(f.get('phone')).replace(/\D/g,'');if(!name||digits.length<10||digits.length>15){toast('Укажите имя и телефон от 10 до 15 цифр');return}e.target.reset();showInfo('success')};
 window.addEventListener('storage',e=>{if(e.key==='villartec-cart-v1')location.reload()});
-if(page==='product')renderProduct();persist();
+if(page==='product'){
+ renderProduct();
+ const id=Number(params.get('id'));
+ const item=products.find(product=>product.id===id);
+ if(item?.source?.startsWith('https://instrument.ru/')){
+  fetch('assets/instrument-details/'+(id%128)+'.json').then(response=>{
+   if(!response.ok)throw new Error('Description unavailable');
+   return response.json();
+  }).then(details=>{
+   const [description,kit]=details[id]||[];
+   const section=document.querySelector('.specifications');
+   for(const [label,value] of [['Описание',description],['Комплектация',kit]]){
+    if(!value)continue;
+    const heading=document.createElement('h3'),paragraph=document.createElement('p');
+    heading.textContent=label;paragraph.textContent=value;section.append(heading,paragraph);
+   }
+  }).catch(()=>{});
+ }
+}
+persist();
