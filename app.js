@@ -38,7 +38,7 @@ for(const p of products){
 const $=s=>document.querySelector(s),money=n=>!(n>0)?'Цена не указана':new Intl.NumberFormat('ru-RU').format(n)+' ₽';
 const page=document.body.dataset.page;
 const params=new URLSearchParams(location.search);
-const pageSize=24;
+const pageSize=9;
 let currentPage=Math.max(1,parseInt(params.get('page'),10)||1);
 const positive=v=>v!==null&&v!==''&&Number.isFinite(Number(v))&&Number(v)>=0?Number(v):null;
 const previousCategories={'Газонокосилки Бензиновые':['Газонокосилки','Бензиновая'],'Газонокосилки Электрические':['Газонокосилки','Сетевая'],'Роботы-Газонокосилки':['Газонокосилки','Робот-газонокосилка'],'Мойки':['Мойки высокого давления']};
@@ -206,4 +206,29 @@ persist();
 const filterToggle=document.querySelector('.filter-toggle');
 if(filterToggle){
  filterToggle.addEventListener('click',()=>filterToggle.setAttribute('aria-expanded',String(filterToggle.getAttribute('aria-expanded')!=='true')));
+}
+
+if(document.querySelector('#sidebar-featured')){
+ const picks=featured.filter(p=>p.image && p.price>0).slice(0,3);
+ document.querySelector('#sidebar-featured').innerHTML=picks.map(p=>'<a href="product.html?id='+p.id+'"><span>'+esc(p.name)+'<b>'+money(p.price)+'</b></span>'+photo(p)+'</a>').join('');
+}
+if(document.querySelector('.catalog-mast')){
+ const sidebar=document.querySelector('.catalog-sidebar');
+ const search=document.getElementById('search-form');
+ const toggle=document.querySelector('.filter-toggle');
+ const slider=document.querySelector('.price-slider');
+ const upper=document.querySelector('#price-max');
+ const ceiling=categoryItems.reduce((max,item)=>Math.max(max,item.price||0),0);
+ slider.max=Math.max(ceiling,Number(upper.value));
+ slider.disabled=ceiling===0;
+ slider.value=upper.value||slider.max;
+ slider.addEventListener('input',()=>{upper.value=slider.value===slider.max?'':slider.value});
+ upper.addEventListener('input',()=>{slider.max=Math.max(ceiling,Number(upper.value));slider.value=upper.value||slider.max});
+ const compact=matchMedia('(max-width:900px)');
+ function positionSearch(){
+  if(compact.matches)toggle.before(search);
+  else sidebar.prepend(search);
+ }
+ compact.addEventListener('change',positionSearch);
+ positionSearch();
 }
