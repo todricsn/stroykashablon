@@ -141,20 +141,7 @@ function specPriority(category,key){
  const index=[...specific,...commonSpecs].findIndex(rule=>rule.test(key));
  return index<0?100:index;
 }
-function comparison(p){
- const entries=Object.entries(p.attrs||{}).filter(([key,value])=>specPriority(p.category,key)<100 && /[а-яa-z0-9]/i.test(String(value)) && String(value).length<65);
- entries.sort(([a],[b])=>specPriority(p.category,a)-specPriority(p.category,b));
- const seen=new Set(),rows=[];
- for(const [key,value] of entries){
-  const label=facetLabels[key]||key;
-  if(seen.has(label))continue;
-  seen.add(label);
-  rows.push('<div><dt>'+esc(label)+'</dt><dd>'+esc(String(value).replace(/[, ]+$/,''))+'</dd></div>');
-  if(rows.length===3)break;
- }
- return rows.length?'<dl class="card-specs">'+rows.join('')+'</dl>':'';
-}
-function cards(list){return list.map(p=>`<article class="product-card"><a class="product-image" data-photo-id="${p.id}" href="product.html?id=${p.id}" aria-label="Подробнее о ${esc(p.name)}">${photo(p)}</a><a class="product-title" href="product.html?id=${p.id}">${esc(p.name)}<span>${esc(p.spec)}</span></a>${comparison(p)}<span class="product-category">Код: <b>${esc(p.sku||"—")}</b></span><div class="product-bottom"><span class="price">${money(p.price)}${p.price>0?'<small>/'+esc(p.unit)+'</small>':''}</span><button class="add ${cart[p.id]?'added':''}" data-add="${p.id}" aria-label="Добавить в корзину ${esc(p.name)}">${basketIcon}<span>${cart[p.id]?'В корзине: '+cart[p.id]:'В корзину'}</span></button></div><a class="product-foot" href="product.html?id=${p.id}">Характеристики и описание</a></article>`).join('')}
+function cards(list){return list.map(p=>`<article class="product-card"><a class="product-image" data-photo-id="${p.id}" href="product.html?id=${p.id}" aria-label="Подробнее о ${esc(p.name)}">${photo(p)}</a><a class="product-title" href="product.html?id=${p.id}">${esc(p.name)}</a><span class="product-category">Код: <b>${esc(p.sku||"—")}</b></span><div class="product-bottom"><span class="price">${money(p.price)}${p.price>0?'<small>/'+esc(p.unit)+'</small>':''}</span><button class="add ${cart[p.id]?'added':''}" data-add="${p.id}" aria-label="Добавить в корзину ${esc(p.name)}">${basketIcon}<span>${cart[p.id]?'В корзине: '+cart[p.id]:'В корзину'}</span></button></div><a class="product-foot" href="product.html?id=${p.id}">Характеристики и описание</a></article>`).join('')}
 function filteredProducts(){
  const filters=Object.entries(selected).filter(([,value])=>value);
  const list=categoryItems.filter(p=>{
