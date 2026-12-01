@@ -182,3 +182,8 @@ if(page==='product'){
  }
 }
 persist();
+
+const filterToggle=document.querySelector('.filter-toggle');
+if(filterToggle){
+ filterToggle.addEventListener('click',()=>filterToggle.setAttribute('aria-expanded',String(filterToggle.getAttribute('aria-expanded')!=='true')));
+}
