@@ -1,0 +1,23 @@
+.tmk-benefits,.tmk-inquiry{margin:clamp(36px,5vw,72px) 0;color:#242321}
+.tmk-benefits h2,.tmk-inquiry h2{margin:0 0 24px;font-family:inherit;font-weight:700;font-size:clamp(26px,3vw,40px);line-height:1.12;letter-spacing:-.03em}
+.tmk-benefit-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.tmk-benefit-grid article{padding:24px;background:#f4f3ef;border-radius:12px}
+.tmk-benefit-grid svg{display:block;width:40px;height:40px;margin-bottom:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.tmk-benefit-grid h3{margin:0 0 8px;font-size:21px;line-height:1.2}
+.tmk-benefit-grid p,.tmk-inquiry p{margin:0;color:#55514c;line-height:1.45}
+.tmk-benefit-grid button,.tmk-inquiry a,.tmk-inquiry-actions [data-copy]{padding:0;background:none;border:0;color:inherit;text-decoration:underline;text-underline-offset:3px;font:inherit;cursor:pointer}
+.tmk-benefit-grid button{margin-top:8px;font-size:14px}
+.tmk-inquiry{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(28px,6vw,96px);background:#f4f3ef;padding:clamp(24px,4vw,54px);border-radius:16px}
+.tmk-inquiry h2{margin-bottom:14px}
+.tmk-inquiry p{max-width:38ch;margin-bottom:22px}
+.tmk-inquiry label,.tmk-inquiry small,.tmk-inquiry output{display:block}
+.tmk-inquiry label{font-weight:600}
+.tmk-inquiry textarea{display:block;box-sizing:border-box;width:100%;margin:7px 0 14px;padding:12px 14px;background:white;border:1px solid #c9c6be;border-radius:7px;color:inherit;font:inherit;font-weight:400;resize:vertical}
+.tmk-inquiry-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.tmk-inquiry-actions [type=submit]{padding:11px 18px;border:0;border-radius:7px;background:#ffcd00;color:#1c1b19;font:inherit;font-weight:650;cursor:pointer}
+.tmk-inquiry-actions [type=submit]:hover{background:#f1c200}
+.tmk-inquiry small,.tmk-inquiry output{margin-top:10px;font-size:14px;color:#55514c}
+.tmk-inquiry output:empty{display:none}
+@media(max-width:920px){.tmk-benefit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.tmk-inquiry{grid-template-columns:1fr}.tmk-benefit-grid{gap:8px}.tmk-benefit-grid article{padding:16px}.tmk-benefit-grid h3{font-size:18px}.tmk-benefit-grid p{font-size:15px}}
+@media(max-width:360px){.tmk-benefit-grid{grid-template-columns:1fr}}
