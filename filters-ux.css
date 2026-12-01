@@ -1,0 +1,30 @@
+#filter-chips:not([hidden]){display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+#filter-chips button{border:1px solid #d5c873;background:#fff9d8;color:#27271f;padding:8px 10px;font:inherit;font-size:13px;cursor:pointer}
+#filter-chips span{margin-left:5px}
+#category-filters .other-facets{font-size:14px}
+.other-facets summary{cursor:pointer;padding:9px 0}
+.other-facets label{margin:8px 0}
+#filter-sheet{margin:auto auto 0;border-radius:16px 16px 0 0;width:min(100%,620px);max-width:100%;padding:0;max-height:88dvh;background:#fff;color:#232323}
+#filter-sheet[open]{display:flex;flex-direction:column}
+#filter-sheet::backdrop{background:#16161680}
+.filter-sheet-open{overflow:hidden}
+.sheet-body{overflow-y:auto;overscroll-behavior:contain}
+.sheet-header,.sheet-footer{flex:none;padding:12px 18px;border-bottom:1px solid #ddd}
+.sheet-header{display:flex;align-items:center;justify-content:space-between}
+.sheet-header h2{margin:0;font:500 24px Oswald,sans-serif}
+.sheet-header button{background:transparent;border:0;width:44px;height:44px;font:26px sans-serif;cursor:pointer}
+.sheet-footer{border-top:1px solid #ddd;border-bottom:0;padding-bottom:max(12px,env(safe-area-inset-bottom))}
+.sheet-apply{font:500 16px Oswald,sans-serif;min-height:44px;width:100%;border:0;background:var(--gold,#ffcf12);color:#171717;cursor:pointer}
+.sheet-apply:disabled{background:#ddd}
+.sheet-body .catalog-sidebar{display:block;background:white;padding:2px 18px 16px}
+.sheet-body #apply-price{display:none}
+.sheet-body .price-filter,.sheet-body #category-filters{margin:0 0 12px}
+.sheet-body .catalog-sidebar h2{margin-top:16px}
+@media(max-width:900px){
+ .catalog-results .listing-top{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:end}
+ #result-count{grid-column:1/-1}
+ .listing-top .filter-toggle,.listing-top .sort-label select{min-height:44px;width:100%;max-width:none;margin:0}
+ .listing-top .filter-toggle{font:500 14px Arial,sans-serif;background:#f1f1f1;color:#242424;padding:10px 12px}
+ .listing-top .filter-toggle::after{content:'';width:16px;height:14px;background:linear-gradient(#292929,#292929) top center/16px 2px,linear-gradient(#292929,#292929) center/10px 2px,linear-gradient(#292929,#292929) bottom center/4px 2px;background-repeat:no-repeat}
+ .sort-label{min-width:0}
+}
