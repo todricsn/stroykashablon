@@ -178,7 +178,9 @@ if(page==='catalog'){
  currentPage=Math.min(currentPage,pages||1);
  extraPages=Math.min(extraPages,Math.max(0,pages-currentPage));
 }
-$('#product-grid').innerHTML=cards(page==='catalog'?list.slice((currentPage-1)*pageSize,(currentPage+extraPages)*pageSize):list);if(page==='catalog'){$('#empty').hidden=list.length>0;$('#product-grid').hidden=!list.length;$('#products-title').textContent=query?'Результаты поиска':active==='Все'?(department||'Каталог товаров'):active;$('#result-count').textContent=`Найдено товаров: ${list.length} из ${products.length}`;renderCatalogControls(pages,list.length);
+$('#product-grid').innerHTML=cards(page==='catalog'?list.slice((currentPage-1)*pageSize,(currentPage+extraPages)*pageSize):list);if(page==='catalog'){$('#empty').hidden=list.length>0;$('#product-grid').hidden=!list.length;$('#products-title').textContent=query?'Результаты поиска':active==='Все'?(department||'Каталог товаров'):active;$('#result-count').textContent='Найдено: '+list.length.toLocaleString('ru-RU');
+ const rail=document.querySelector('.catalog-intro .shop-rail');
+ if(rail)rail.hidden=Boolean(query||department||active!=='Все'||minPrice!==null||maxPrice!==null||Object.values(selected).some(Boolean));renderCatalogControls(pages,list.length);
 $('#sidebar-categories').innerHTML=categoryNavigation()}}
 function categoryNavigation(){
  const link=(name,category,group,current)=>'<a href="'+catalogUrl(category,group)+'"'+(current?' class="active" aria-current="page"':'')+'>'+(name===group||name==='Весь каталог'?categoryIcon(name):'')+esc(name)+'</a>';
@@ -257,9 +259,8 @@ if(document.querySelector('#sidebar-featured')){
  const picks=featured.filter(p=>p.image && p.price>0).slice(0,3);
  document.querySelector('#sidebar-featured').innerHTML=picks.map(p=>'<a href="product.html?id='+p.id+'"><span>'+esc(p.name)+'<b>'+money(p.price)+'</b></span>'+photo(p)+'</a>').join('');
 }
-if(page==='catalog' && document.querySelector('.catalog-mast')){
+if(page==='catalog'){
  const sidebar=document.querySelector('.catalog-sidebar');
- const search=document.getElementById('search-form');
  const toggle=document.querySelector('.filter-toggle');
  const slider=document.querySelector('.price-slider');
  const upper=document.querySelector('#price-max');
@@ -270,12 +271,6 @@ if(page==='catalog' && document.querySelector('.catalog-mast')){
  slider.addEventListener('input',()=>{upper.value=slider.value===slider.max?'':slider.value});
  upper.addEventListener('input',()=>{slider.max=Math.max(ceiling,Number(upper.value));slider.value=upper.value||slider.max});
  const compact=matchMedia('(max-width:900px)');
- function positionSearch(){
-  if(compact.matches)document.querySelector('.catalog-layout').prepend(search);
-  else sidebar.prepend(search);
- }
- compact.addEventListener('change',positionSearch);
- positionSearch();
  initFilterSheet(compact,sidebar,toggle);
 }
 
