@@ -41,6 +41,7 @@ document.addEventListener('error',event=>{
  const product=products.find(item=>item.id===Number(container.dataset.photoId));
  if(product)container.innerHTML=missingPhoto(product);
 },true);
+const homeProductIds = [793219642742, 521602291901, 574209836439, 389286075937, 695032707949, 929441500652];
 const featured=[];
 const featuredCategories=new Set();
 for(const p of products){
@@ -169,7 +170,7 @@ else list.sort((a,b)=>sort==='asc'?(a.price??Infinity)-(b.price??Infinity):(b.pr
  return exact.concat(rest);
 }
 return list}
-function renderProducts(){if(!$('#product-grid'))return;let list=page==='catalog'?filteredProducts():page==='home'?featured:products.filter(p=>p.id!==Number(params.get('id'))).slice(0,4);const pages=Math.ceil(list.length/pageSize);
+function renderProducts(){if(!$('#product-grid'))return;let list=page==='catalog'?filteredProducts():page==='home'?homeProductIds.map(id=>products.find(p=>p.id===id)).filter(Boolean):products.filter(p=>p.id!==Number(params.get('id'))).slice(0,4);const pages=Math.ceil(list.length/pageSize);
 if(page==='catalog'){
  const key=JSON.stringify([department,active,query,sort,minPrice,maxPrice,selected,currentPage]);
  if(lastListKey!==null && key!==lastListKey)extraPages=0;
