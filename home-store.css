@@ -1,0 +1,32 @@
+.home-mast .top-links a[href="catalog.html"]{color:inherit}
+.home-mast .top-links a[href="index.html"]{color:#857000}
+.store-intro,.home-layout.wrap{width:90%;max-width:1320px;margin:auto}
+.store-intro{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:6%;padding:clamp(34px,4vw,70px) 3%}
+.store-intro h1{font:600 clamp(32px,3.8vw,60px)/1.08 Oswald,sans-serif;text-transform:uppercase;margin:0 0 20px}
+.store-intro .search{max-width:480px;background:#fff;border:1px solid #d5d5d3;height:45px}
+.store-intro .search input{min-width:0;font-size:15px}
+.shop-cta{display:inline-flex;align-items:center;gap:24px;padding:12px 22px;background:var(--gold);margin-top:12px;font:500 15px Oswald,sans-serif;text-transform:uppercase}
+.intro-tools{width:100%;height:clamp(170px,19vw,286px);object-fit:contain}
+.home-layout.wrap{display:grid;grid-template-columns:24% minmax(0,1fr);gap:2.6%;padding:0;overflow:visible}
+.home-sidebar{background:#f2f2f2;box-shadow:-35vw 0 #f2f2f2;padding:clamp(28px,4vw,60px) 20px 30px 0}
+.home-sidebar h2{font:500 22px Oswald,sans-serif;text-transform:uppercase;margin:0 0 12px}
+.home-categories>a,.home-categories>a:first-child{min-height:44px;padding:9px 5px;text-transform:none;font:14px/1.35 Arial,sans-serif;color:#252525}
+.home-categories .section-icon{width:24px;height:24px;flex-basis:24px}
+.home-content{padding-bottom:42px}
+.home-content .products{padding:clamp(28px,4vw,60px) 0 0}
+.home-content .products .section-title{margin:0 0 20px}
+.home-content .brands>div{flex-wrap:wrap}
+@media(max-width:900px){
+ .home-layout.wrap{display:block}.home-sidebar{display:none}
+ .quick-sections{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:16px 0}
+ .quick-sections a{display:flex;align-items:center;gap:7px;padding:10px;border:1px solid #ddd;min-height:44px}
+}
+@media(max-width:650px){
+ .store-intro,.home-layout.wrap{width:94%}
+ .store-intro{grid-template-columns:minmax(0,1fr) 26%;gap:8px;padding:25px 0 20px}
+ .store-intro>div{display:contents}.store-intro h1{grid-area:1/1;font-size:clamp(24px,6.6vw,36px);margin:0}
+ .intro-tools{grid-area:1/2;height:86px}.store-intro .search{grid-column:1/-1;width:100%;max-width:none}
+ .shop-cta{grid-column:1/-1;justify-self:start;margin:1px 0 0}
+ .quick-sections{grid-template-columns:repeat(2,minmax(0,1fr));margin:12px 0 0}
+ .home-content .products{padding-top:22px}
+}

@@ -212,7 +212,7 @@ if(document.querySelector('#sidebar-featured')){
  const picks=featured.filter(p=>p.image && p.price>0).slice(0,3);
  document.querySelector('#sidebar-featured').innerHTML=picks.map(p=>'<a href="product.html?id='+p.id+'"><span>'+esc(p.name)+'<b>'+money(p.price)+'</b></span>'+photo(p)+'</a>').join('');
 }
-if(document.querySelector('.catalog-mast')){
+if(page==='catalog' && document.querySelector('.catalog-mast')){
  const sidebar=document.querySelector('.catalog-sidebar');
  const search=document.getElementById('search-form');
  const toggle=document.querySelector('.filter-toggle');
