@@ -6,8 +6,8 @@
   const groups = menu.querySelector('#category-menu');
   const sub = menu.querySelector('.tmk-sub');
   const departmentsWithItems = departments.filter(name => departmentCategories.get(name)?.size);
-  groups.innerHTML = '<a class="tmk-all" href="catalog.html">Весь каталог →</a>' + departmentsWithItems.map((name, i) =>
-    '<button type="button" aria-expanded="false" aria-controls="tmk-sub-' + i + '">' + categoryIcon(name) + '<span>' + esc(name) + '</span><i aria-hidden="true">›</i></button>'
+  groups.innerHTML = '<a class="tmk-all" href="catalog.html">Весь каталог</a>' + departmentsWithItems.map((name, i) =>
+    '<button type="button" aria-expanded="false" aria-controls="tmk-sub-' + i + '">' + categoryIcon(name) + '<span>' + esc(name) + '</span></button>'
   ).join('');
   const buttons = Array.from(groups.querySelectorAll('button'));
   const mobile = matchMedia('(max-width: 700px)');
@@ -16,7 +16,7 @@
     panel.className = 'tmk-subpanel';
     panel.id = 'tmk-sub-' + i;
     panel.hidden = true;
-    panel.innerHTML = '<h2>' + esc(name) + '</h2><a class="tmk-all" href="' + catalogUrl('Все', name) + '">Весь раздел →</a><div class="tmk-sublinks">' +
+    panel.innerHTML = '<h2>' + esc(name) + '</h2><a class="tmk-all" href="' + catalogUrl('Все', name) + '">Весь раздел</a><div class="tmk-sublinks">' +
       Array.from(departmentCategories.get(name)).sort((a,b) => a.localeCompare(b,'ru')).map(cat =>
         '<a href="' + catalogUrl(cat,name) + '">' + esc(cat) + '</a>').join('') + '</div>';
     return panel;

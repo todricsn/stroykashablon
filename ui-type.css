@@ -1,0 +1,6 @@
+@font-face{font-family:Jost;src:url("assets/fonts/jost.ttf") format("truetype");font-style:normal;font-weight:100 900;font-display:swap}
+:root{--ui-type:Jost,Arial,sans-serif}
+body,body :is(button,input,select,textarea,label,summary,p,small,dt,dd,nav,form,output),body a:not(.product-title),body .tmk-header,body .tmk-contact,body .tmk-cart b,body .cart-trigger b,body .product-category,body .no-photo,body .suggest-copy strong,body .suggest-copy small,body #result-count,body .card-specs{font-family:var(--ui-type)!important}
+body .shop-rail__arrow{width:auto;min-width:44px;padding:0 10px;border-radius:8px;font-size:13px;font-weight:500}
+#sidebar-categories summary::after{content:'+';border:0;transform:none;width:auto;height:auto}
+#sidebar-categories details[open]>summary::after{content:'−';transform:none}
