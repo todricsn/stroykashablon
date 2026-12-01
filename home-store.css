@@ -30,3 +30,16 @@
  .quick-sections{grid-template-columns:repeat(2,minmax(0,1fr));margin:12px 0 0}
  .home-content .products{padding-top:22px}
 }
+.home-mast{background:#fff}
+.home-mast .catalog-menu{z-index:22}
+.home-search-row{padding:0 3% 14px}
+.home-search-row .search{max-width:680px;height:42px}
+.home-content>.hero{margin-top:24px;min-height:260px;grid-template-columns:1.15fr 1fr}
+.home-content>.hero h1{margin:0 0 22px}
+.home-content>.shop-tasks{order:1}
+@media(max-width:650px){
+ .home-search-row{padding:0 0 12px}
+ .home-content>.hero{margin-top:12px;min-height:0;grid-template-columns:1fr}
+ .home-content>.hero .hero-copy{padding:20px}
+ .home-content>.hero .hero-equipment{height:125px}
+}
