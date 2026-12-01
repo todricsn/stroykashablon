@@ -8,3 +8,49 @@
 #pagination .load-more{min-height:44px;padding:8px 26px;background:#fff;border:1px solid #252525;font:500 15px Oswald,sans-serif}
 #pagination .load-more:hover{background:#ffcf12}
 @media(max-width:650px){.card-specs div{display:block}.card-specs dt,.card-specs dd{display:inline;text-align:left}.card-specs dd::before{content:' · '}}
+
+/* Product tiles share the rounded surfaces and controls of the homepage rails. */
+.product-grid .product-card{
+ --tile-inset:clamp(10px,1vw,16px);
+ border:1px solid #e6e5e1;border-radius:16px;background:#fff;
+ padding:var(--tile-inset);min-width:0;gap:0;
+}
+.product-grid .product-card:focus-within{border-color:#9c9788}
+.product-grid .product-card .product-image{
+ border:0;border-radius:10px;background:#f5f5f3;box-shadow:none;
+ width:100%;height:auto;aspect-ratio:1.16;padding:10%;overflow:hidden;
+}
+.product-card .product-image>img{mix-blend-mode:multiply;object-fit:contain;max-height:100%}
+.product-grid .product-card .product-title{
+ margin:12px 0 8px;min-height:0;font:500 clamp(16px,1.3vw,20px)/1.32 Oswald,Arial,sans-serif;
+ text-transform:none;overflow-wrap:anywhere;letter-spacing:0;
+}
+.product-grid .product-card .product-title:hover{text-decoration:underline;text-underline-offset:3px}
+.product-grid .card-specs{margin:0 0 10px;gap:4px}
+.product-grid .card-specs div{display:block;border:0;overflow-wrap:anywhere}
+.product-grid .card-specs dt,.product-grid .card-specs dd{display:inline;font-size:12px}
+.product-grid .card-specs dt{color:#62615d}.product-grid .card-specs dd{color:#292929}
+.product-grid .card-specs dd::before{content:' · '}
+.product-grid .product-card .product-category{margin:auto 0 0;padding:5px 0 9px;color:#686762;font:12px/1.4 Arial,sans-serif}
+.product-grid .product-category b{font-weight:400}
+.product-grid .product-card .product-bottom{display:grid;grid-template-columns:1fr;gap:9px;border-top:1px solid #eeede9;padding-top:10px}
+.product-grid .product-card .price{font:600 clamp(18px,1.5vw,23px)/1.25 Oswald,sans-serif;color:#232323}
+.product-grid .product-card .price small{color:#676662;font:12px Arial,sans-serif}
+.product-grid .product-card .add{margin:0;width:100%;min-height:44px;border-radius:8px;justify-content:center;gap:8px;background:#ffcf12;color:#191918;font:600 14px/1.2 Arial,sans-serif;text-transform:none}
+.product-grid .product-card .add:hover{background:#f3be00}
+.product-grid .product-card .add.added{background:#242529;color:#fff}
+.product-grid .product-card .product-foot{display:none}
+@media(min-width:1000px){body[data-page=catalog] .product-grid .product-card .product-bottom{grid-template-columns:repeat(auto-fit,minmax(102px,1fr));align-items:center}}
+@media(max-width:650px){.product-grid .product-card{border-radius:12px}.product-grid .product-card .product-image{border-radius:7px}.product-grid .product-card .product-category{font-size:11px}}
+
+/* A square viewport independent of the source file's intrinsic dimensions. */
+.product-grid .product-card .product-image{position:relative;aspect-ratio:1;padding:0;flex:none}
+.product-grid .product-card .product-image>img{position:absolute;inset:7%;width:86%;height:86%;min-width:0;max-width:none;max-height:none;object-fit:contain}
+.product-grid .product-card .product-image:hover>img{transform:none}
+/* Optical bounds of the six supplier images used in the homepage selection. */
+.product-grid .product-card .product-image[data-photo-id="793219642742"]>img{inset:auto;width:100.78%;height:auto;left:-7.78%;top:2.63%}
+.product-grid .product-card .product-image[data-photo-id="521602291901"]>img{inset:auto;width:119.67%;height:auto;left:-10.07%;top:-1.46%}
+.product-grid .product-card .product-image[data-photo-id="574209836439"]>img{inset:auto;width:52.95%;height:auto;left:21.27%;top:2.87%}
+.product-grid .product-card .product-image[data-photo-id="695032707949"]>img{inset:auto;width:113.16%;height:auto;left:-8.84%;top:-3.34%}
+.product-grid .product-card .product-image[data-photo-id="929441500652"]>img{inset:auto;width:62.97%;height:auto;left:16.72%;top:4.48%}
+.product-grid .product-card .product-image[data-photo-id="389286075937"]>img{inset:auto;width:103.86%;height:auto;left:-0.89%;top:2.85%}
